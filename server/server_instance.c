@@ -765,10 +765,16 @@ void vkb_sv_vkDestroyDevice(vkb_srv_call *c)
         return;
     }
     /* its loss record's driver query (server_lostlog.c) ends first; one that does not leaves the device stopped */
-    if (vkb_lost_settle(t)) return;
+    if (vkb_lost_settle(t)) {
+        vkb_guard_device_release_charge(t);
+        return;
+    }
     /* A sync-fd export still blocked in the driver on this device: the device and its table are
      * left as they are (the table stays registered, so its id is not reused under that call). */
-    if (vkb_syncfd_device_destroy(t)) return;
+    if (vkb_syncfd_device_destroy(t)) {
+        vkb_guard_device_release_charge(t);
+        return;
+    }
     vkb_table_unregister(t);
     vkb_pldedup_device_destroy(t);
     vkb_timeline_device_quiesce(t); /* its queues' workers stop before anything of the device goes */

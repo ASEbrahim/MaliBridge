@@ -214,6 +214,7 @@ void vkb_proc_cleanup(vkb_srv_proc *p)
             if (t->is_device ? vkb_lost_settle(t) : vkb_lost_stopped(t)) {
                 /* stopped (server_lost.c): a driver thread of it faulted after its loss, a driver fault in its
                  * vkEndCommandBuffer was contained, or the memory fault watchdog ended its program: never touched again */
+                if (t->is_device) vkb_guard_device_release_charge(t);
                 VKB_WARN("process %d exited without destroying %s %u, which is left as it is (it was stopped after a driver fault)",
                          p->pid, t->is_device ? "device" : "instance", t->id);
                 pthread_mutex_lock(&tables_lock);
@@ -224,6 +225,7 @@ void vkb_proc_cleanup(vkb_srv_proc *p)
             }
             if (t->is_device && vkb_syncfd_device_destroy(t)) {
                 /* a sync-fd export still in the driver (server_syncfd.c): the device and t are left */
+                vkb_guard_device_release_charge(t);
                 VKB_WARN("process %d exited without destroying device %u, which is left alive (a sync-fd export in the driver)", p->pid,
                          t->id);
                 pthread_mutex_lock(&tables_lock);
@@ -262,15 +264,21 @@ int vkb_srv_instance_orphans(vkb_srv_table *inst)
         pthread_mutex_lock(&tables_lock);
         vkb_srv_table *t = tables[i];
         int mine = t && t->is_device && t->parent == inst;
-        if (mine && vkb_lost_stopped(t)) {
+        int stopped = mine && vkb_lost_stopped(t);
+        if (stopped) {
             ok = 0;
             mine = 0;
         }
         if (mine) __atomic_store_n(&tables[i], NULL, __ATOMIC_RELEASE);
         pthread_mutex_unlock(&tables_lock);
+        if (stopped) {
+            vkb_guard_device_release_charge(t);
+            continue;
+        }
         if (!mine) continue;
         if (vkb_lost_settle(t) || vkb_syncfd_device_destroy(t)) {
             /* a sync-fd export still in the driver: the device, and so the instance, are left alive */
+            vkb_guard_device_release_charge(t);
             pthread_mutex_lock(&tables_lock);
             __atomic_store_n(&tables[i], t, __ATOMIC_RELEASE);
             pthread_mutex_unlock(&tables_lock);
