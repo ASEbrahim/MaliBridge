@@ -240,6 +240,7 @@ int vkb_srv_crash_snap(vkb_crash_call *out, int max, int self, int *more);
 
 /* server_guard.c */
 void vkb_guard_device_init(vkb_srv_table *t);
+void vkb_guard_device_release_charge(vkb_srv_table *t); /* release a device's contained-crash charge when its owner is done with it */
 void vkb_guard_device_destroy(vkb_srv_table *t);
 int vkb_guard_mem_faults(const vkb_srv_table *t); /* memory faults contained on this device so far */
 void vkb_guard_fault(int sig, void *addr, int code, uintptr_t pc, void *uc); /* crash handler: jumps back into a guarded driver call, if any */

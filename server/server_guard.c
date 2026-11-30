@@ -2835,15 +2835,21 @@ int vkb_guard_mem_faults(const vkb_srv_table *t)
     return g && g->t == t ? __atomic_load_n(&g->mem_crashes, __ATOMIC_RELAXED) : 0;
 }
 
-void vkb_guard_device_destroy(vkb_srv_table *t)
+void vkb_guard_device_release_charge(vkb_srv_table *t)
 {
-    if (t->id >= MAX_TABLES) return;
+    if (!t || !t->is_device || t->id >= MAX_TABLES) return;
     int was = __atomic_exchange_n(&charged[t->id], 0, __ATOMIC_RELAXED);
     if (was > 0) {
         int left = __atomic_sub_fetch(&process_crashes, was, __ATOMIC_RELAXED);
         VKB_INFO("device %u gone: its %d contained crash(es) no longer count toward the limit of %d (%d from programs still running)",
                  t->id, was, PROCESS_MAX, left);
     }
+}
+
+void vkb_guard_device_destroy(vkb_srv_table *t)
+{
+    if (t->id >= MAX_TABLES) return;
+    vkb_guard_device_release_charge(t);
     vkb_guard *g = guards[t->id];
     if (!g || g->t != t) return;
     __atomic_store_n(&guards[t->id], NULL, __ATOMIC_RELEASE);
