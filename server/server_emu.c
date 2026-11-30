@@ -587,6 +587,12 @@ static VKAPI_ATTR void VKAPI_CALL clamp_GetPhysicalDeviceFeatures(VkPhysicalDevi
 void vkb_emu_report_features2(VkPhysicalDevice pd, VkPhysicalDeviceFeatures2 *f)
 {
     if (clamp_on(pd)) f->features.depthClamp = VK_TRUE;
+    for (VkBaseOutStructure *b = (VkBaseOutStructure *)f->pNext; b; b = b->pNext) {
+        if (b->sType == VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_PROTECTED_MEMORY_FEATURES)
+            ((VkPhysicalDeviceProtectedMemoryFeatures *)b)->protectedMemory = VK_FALSE;
+        else if (b->sType == VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_VULKAN_1_1_FEATURES)
+            ((VkPhysicalDeviceVulkan11Features *)b)->protectedMemory = VK_FALSE;
+    }
 }
 
 static VKAPI_ATTR void VKAPI_CALL clamp_GetPhysicalDeviceFeatures2(VkPhysicalDevice pd, VkPhysicalDeviceFeatures2 *f)
@@ -1377,6 +1383,21 @@ static const struct {
 void vkb_emu_device_clamp_features(vkb_srv_table *inst, VkPhysicalDevice pd, VkDeviceCreateInfo *ci,
                                    const VkExtensionProperties *avail, uint32_t avail_n)
 {
+    for (VkBaseOutStructure *b = (VkBaseOutStructure *)ci->pNext; b; b = b->pNext) {
+        if (b->sType == VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_PROTECTED_MEMORY_FEATURES) {
+            VkPhysicalDeviceProtectedMemoryFeatures *pm = (VkPhysicalDeviceProtectedMemoryFeatures *)b;
+            if (pm->protectedMemory) {
+                pm->protectedMemory = VK_FALSE;
+                VKB_INFO("vkCreateDevice: %s turned on protectedMemory; taken off", inst->proc ? inst->proc->comm : "?");
+            }
+        } else if (b->sType == VK_STRUCTURE_TYPE_PHYSICAL_DEVICE_VULKAN_1_1_FEATURES) {
+            VkPhysicalDeviceVulkan11Features *v11 = (VkPhysicalDeviceVulkan11Features *)b;
+            if (v11->protectedMemory) {
+                v11->protectedMemory = VK_FALSE;
+                VKB_INFO("vkCreateDevice: %s turned on Vulkan11.protectedMemory; taken off", inst->proc ? inst->proc->comm : "?");
+            }
+        }
+    }
     if (env_off("VKBRIDGE_FEATURE_CLAMP") || !inst->real.vkGetPhysicalDeviceFeatures2) return;
     const size_t hdr = sizeof(VkBaseOutStructure);
     uint32_t api = 0;
