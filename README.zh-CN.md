@@ -29,7 +29,7 @@
 <table align="center">
 <tr>
 <td align="center" valign="top" colspan="4"><a href="https://youtu.be/DtwWIQ4TWkI"><img src="docs/img/update-057-video.jpg" alt="视频：MaliBridge v0.5.7 更新说明" width="800"></a><br>
-<i>MaliBridge v0.5.7 更新说明（英文讲解，有中文字幕）。</i><br>
+<i>MaliBridge v0.5.7 更新说明（英文讲解）。</i><br>
 <a href="https://youtu.be/DtwWIQ4TWkI">YouTube</a></td>
 </tr>
 <tr>
