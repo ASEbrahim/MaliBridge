@@ -27,27 +27,27 @@ It runs on the device's own driver, with no custom GPU driver to install.</p>
 
 <table align="center">
 <tr>
-<td align="center" valign="top" colspan="4"><a href="https://youtu.be/j32-ADueh7g"><img src="docs/img/whatis-video.jpg" alt="Video: What is MaliBridge?" width="800"></a><br>
-<i>What is MaliBridge? v0.5.6.</i><br>
-<a href="https://youtu.be/j32-ADueh7g">YouTube</a></td>
+<td align="center" valign="top" colspan="4"><a href="https://youtu.be/DtwWIQ4TWkI"><img src="docs/img/update-057-video.jpg" alt="Video: MaliBridge v0.5.7 Update Notes! Elden Ring, Resident Evil Village, Witcher 3 DX12 and more!!" width="800"></a><br>
+<i>MaliBridge v0.5.7 Update Notes! Elden Ring, Resident Evil Village, Witcher 3 DX12 and more!!</i><br>
+<a href="https://youtu.be/DtwWIQ4TWkI">YouTube</a></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://youtu.be/5uNwzfRtVfM"><img src="docs/img/re2-video.jpg" alt="Video: Resident Evil 2 on a Galaxy Tab S11 Ultra" width="400"></a><br>
-<i>Resident Evil 2, Galaxy Tab S11 Ultra, v0.5.6.</i><br>
-<a href="https://youtu.be/5uNwzfRtVfM">YouTube</a></td>
-<td align="center" valign="top" width="25%"><a href="https://youtu.be/RAQajpT91L8"><img src="docs/img/re3-video.jpg" alt="Video: Resident Evil 3 on a Galaxy Tab S11 Ultra" width="400"></a><br>
-<i>Resident Evil 3, Galaxy Tab S11 Ultra, v0.5.6.</i><br>
-<a href="https://youtu.be/RAQajpT91L8">YouTube</a></td>
-<td align="center" valign="top" width="25%"><a href="https://youtu.be/G6H-xtBnkLE"><img src="docs/img/dmc5-video.jpg" alt="Video: Devil May Cry 5 on a Galaxy Tab S11 Ultra" width="400"></a><br>
-<i>Devil May Cry 5, Galaxy Tab S11 Ultra, v0.5.6.</i><br>
-<a href="https://youtu.be/G6H-xtBnkLE">YouTube</a></td>
-<td align="center" valign="top" width="25%"><a href="https://youtu.be/ByL7c7jNg3M"><img src="docs/img/stray-video.jpg" alt="Video: Stray on a Galaxy Tab S11 Ultra" width="400"></a><br>
-<i>Stray, Galaxy Tab S11 Ultra, v0.5.6.</i><br>
-<a href="https://youtu.be/ByL7c7jNg3M">YouTube</a></td>
+<td align="center" valign="top" width="25%"><a href="https://youtu.be/XMgH4qHb-xc"><img src="docs/img/re8-057-video.jpg" alt="Video: Resident Evil Village on a Galaxy Tab S11 Ultra" width="400"></a><br>
+<i>Resident Evil Village, Galaxy Tab S11 Ultra, 720p, settings changed during the video, v0.5.7.</i><br>
+<a href="https://youtu.be/XMgH4qHb-xc">YouTube</a></td>
+<td align="center" valign="top" width="25%"><a href="https://youtu.be/UC-PQ5cu5PA"><img src="docs/img/eldenring-057-video.jpg" alt="Video: Elden Ring on a Galaxy Tab S11 Ultra" width="400"></a><br>
+<i>Elden Ring vs Margit, Galaxy Tab S11 Ultra, 720p High, v0.5.7.</i><br>
+<a href="https://youtu.be/UC-PQ5cu5PA">YouTube</a></td>
+<td align="center" valign="top" width="25%"><a href="https://youtu.be/mUKfpkeGiMo"><img src="docs/img/witcher3-057-video.jpg" alt="Video: The Witcher 3 on a Galaxy Tab S11 Ultra" width="400"></a><br>
+<i>The Witcher 3 (DX12), Galaxy Tab S11 Ultra, mixed Low and High settings, v0.5.7.</i><br>
+<a href="https://youtu.be/mUKfpkeGiMo">YouTube</a></td>
+<td align="center" valign="top" width="25%"><a href="https://youtu.be/VB7nx8X08ZI"><img src="docs/img/liesofp-057-video.jpg" alt="Video: Lies of P on a Galaxy Tab S11 Ultra" width="400"></a><br>
+<i>Lies of P vs Laxasia, Galaxy Tab S11 Ultra, 720p Low with FSR 3, v0.5.7.</i><br>
+<a href="https://youtu.be/VB7nx8X08ZI">YouTube</a></td>
 </tr>
 </table>
 
-<p align="center">Older videos: <a href="https://www.youtube.com/watch?v=xTerCRrXkIU">TEKKEN 7</a> · <a href="https://youtu.be/nikeajHpf5s">Dark Souls III</a> · <a href="https://youtube.com/shorts/jAMXM8XYq8Y">ULTRAKILL</a> · <a href="https://youtu.be/rdEQbt02dK4">Sekiro</a><br>
+<p align="center">Older videos: <a href="https://youtu.be/j32-ADueh7g">What is MaliBridge? (v0.5.6)</a> · <a href="https://youtu.be/5uNwzfRtVfM">Resident Evil 2</a> · <a href="https://youtu.be/RAQajpT91L8">Resident Evil 3</a> · <a href="https://youtu.be/G6H-xtBnkLE">Devil May Cry 5</a> · <a href="https://youtu.be/ByL7c7jNg3M">Stray</a> · <a href="https://www.youtube.com/watch?v=xTerCRrXkIU">TEKKEN 7</a> · <a href="https://youtu.be/nikeajHpf5s">Dark Souls III</a> · <a href="https://youtube.com/shorts/jAMXM8XYq8Y">ULTRAKILL</a> · <a href="https://youtu.be/rdEQbt02dK4">Sekiro</a><br>
 <a href="https://www.youtube.com/@malibridge">More videos</a> · <a href="https://space.bilibili.com/3747573858831484">Bilibili</a></p>
 
 <p align="center"><img src="docs/img/ingame-v056.jpg" alt="Resident Evil 5, Devil May Cry 5 and Stray running with MaliBridge" width="900"><br>
@@ -62,23 +62,24 @@ It runs on the device's own driver, with no custom GPU driver to install.</p>
 
 **[Join the Discord](https://discord.gg/9xC67qTjDq)**: help, news and extras.
 
-**Current version: v0.5.6**, built on DroidDeck 0.7.1. Older versions are on the
+**Current version: v0.5.7**, a build that works with DroidDeck 0.7.11 and includes DroidDeck's newer changes up to December 1. Older versions are on the
 [Releases page](https://github.com/ASEbrahim/MaliBridge/releases).
 
 MaliBridge runs inside **DroidDeck Mali**, a build that works with DroidDeck (the app that runs the
 Steam client and PC games on Android). On my Galaxy Tab S10+ (Mali-G720), Resident Evil 5 runs close
-to 60 fps. On my Galaxy Tab S11 Ultra (Mali-G925), Resident Evil 2 runs at about 49 fps, Devil May
-Cry 5 at 45-52, Resident Evil 3 at 30-60 and Stray at 25 to 55 depending on the area, and lighter
-games like Half-Life 2 and Balatro run at 90 fps or more. Players have run it on about 70 phones,
+to 60 fps and Resident Evil Village at about 20-23 fps in the castle garden. On my Galaxy Tab S11 Ultra
+(Mali-G925), Deep Rock Galactic runs at about 60 to 95 fps in missions, Resident Evil 2 at about 60,
+Devil May Cry 5 at 45-52, Resident Evil 3 at 30-60 and Stray at 25 to 55 depending on the area, and
+lighter games like Half-Life 2 and Balatro run at 90 fps or more. Players have run it on about 70 phones,
 tablets and handhelds, and Resident Evil 3 works on the Pixel 10 Pro XL too. It is free.
 
 Check how your phone does and which settings ran best on phones like yours on
 [MaliBridge.com](https://malibridge.com/), or in the app's **MaliBridge** tab.
 
-**New in v0.5.6:** the flickering in Resident Evil 3 and Devil May Cry 5 on the Galaxy Tab S11 Ultra is
-fixed, games you added yourself start without the Steam client, and the app has the **MaliBridge** tab,
-**best settings in one tap** and **Performance switches** (see [Best settings](#best-settings-and-performance-tips)).
-The full list is in the [release notes](https://github.com/ASEbrahim/MaliBridge/releases/tag/v0.5.6).
+**New in v0.5.7:** a MaliBridge build of VKD3D-Proton that uses less memory and CPU. Elden Ring runs on the
+Mali-G925 and G720, Resident Evil Village boots and plays with no flickering, Overwatch 2 runs well, and Deep Rock
+Galactic (DirectX 12) plays at about 60-95 fps in missions on the Mali-G925. It works with DroidDeck 0.7.11 and includes DroidDeck's newer changes up to December 1.
+The full list is in the [release notes](https://github.com/ASEbrahim/MaliBridge/releases/tag/v0.5.7).
 
 ## Does my device work?
 
@@ -151,7 +152,7 @@ chips have Xclipse GPUs, and some of those phones work (the Galaxy A55 is in the
 phones updated to Android 17 (One UI 9), Steam used to stay on its loading screen; since v0.5.5.3 it
 reaches its sign-in screen in my tests on a Galaxy S26 FE (Android 17) and a Galaxy A56.
 
-On a device that isn't in the table, it's still a test: it depends on the GPU and its driver.
+On a device that isn't in the table, how well it runs depends on the GPU and its driver.
 Logs from your device help a lot (see [Getting help](#getting-help)).
 
 ## Quick start
@@ -182,7 +183,7 @@ They come from playing the games myself where I did, and from the frame rate oth
 |---|---|---|
 | Cuphead | **Excellent** | **Excellent**, about 120 fps on the Inkwell Isle Two map |
 | GRIS | **Excellent**, about 105 fps after Continue | **Excellent**, about 119 fps |
-| Phoenix Wright: Ace Attorney Trilogy | **Not rated yet** (menu only): about 118 fps on the title and menu | **Excellent**, about 118 fps (the 120 Hz display rate) |
+| Phoenix Wright: Ace Attorney Trilogy | **Excellent**, 110-160 fps in the first episode (shown at the 120 Hz display rate) | **Excellent**, about 118 fps (the 120 Hz display rate) |
 | Doki Doki Literature Club | **Excellent**, title screen 91-92 fps | **Excellent**, 112-114 fps in the story |
 | Balatro | **Excellent**, median 91 fps in play | **Excellent**, about 112 fps in a run |
 | ULTRAKILL | **Very playable**, 55-57 fps | **Excellent**, 111-116 fps at the start of 0-1 |
@@ -196,7 +197,7 @@ They come from playing the games myself where I did, and from the frame rate oth
 | Hollow Knight: Silksong | **Excellent**, a steady 62-66 fps in play | **Excellent**, 72-96 fps |
 | Celeste | **Excellent**, 57-59 fps | **Excellent**, 60 fps (its cap) in play |
 | Resident Evil 5 | **Very playable**, 55-61 fps at Chapter 1-1 (median 58.4) and close to 60 in the village crowd, at 720p with high settings | **Very playable**, 51-72 fps in Chapter 1-1 |
-| The Elder Scrolls V: Skyrim Special Edition | **Excellent**, about 60 fps (its cap) on Medium; smooth in third person, some stutter on first load | not tested |
+| The Elder Scrolls V: Skyrim Special Edition | **Excellent**, about 60 fps (its cap) on Medium; smooth in third person, some stutter on first load | **Playable**, a steady median 30 fps in play |
 | Don't Starve Together | **Excellent**, 60 fps (its cap) in a new world | **Excellent**, 60 fps |
 | ENDER LILIES | **Playable**, 42-44 fps | **Excellent**, 59-61 fps (its cap) in the first area; plain colours, as in Stray |
 | Helltaker | **Excellent**, 60 fps (its cap) in play | **Excellent**, about 59 fps, works perfectly |
@@ -205,31 +206,42 @@ They come from playing the games myself where I did, and from the frame rate oth
 | Stardew Valley | **Excellent**, 60 fps (its cap) in play on the farm | **Excellent**, 57-62 fps |
 | Inscryption | **Excellent**, 68-83 fps | **Very playable**, 55-57 fps at the first card table, with dips to about 20 |
 | Dark Souls Remastered | **Not rated yet** (menu only): 60 fps (its cap) on the title and main menu | **Very playable**, 10 minutes of play at a median of 53.7 fps, lowest 43.9, 60 fps (its cap) while the tablet is cool; cutscenes correct |
+| Dark Souls II: Scholar of the First Sin | not tested | **Not rated yet** (menu only): about 60 fps on the title; the app picks Proton Experimental for it by itself |
 | Devil May Cry 5 | not tested | **Very playable**, median 45 fps over 7 minutes of play; the flickering building is fixed in v0.5.6 |
 | SOMA | not tested | **Very playable**, median 49 fps in play |
+| Mirror's Edge | not tested | **Very playable**, median 60 fps in play, slowest 10% about 35 |
+| Call of Duty: World at War | not tested | **Very playable**, a steady median 51 fps in play |
+| Amnesia: The Bunker | not tested | **Very playable**, a steady median 51 fps over 24 minutes of play |
 | Resident Evil 7 | not tested | **Excellent**, median 57 fps over 9 minutes of play (slowest 10% about 47) |
 | Resident Evil 3 | not tested | **Very playable**, 30-60 fps at native 720p, not locked; the flickering boxes are fixed in v0.5.6 |
 | NieR:Automata | not tested | **Very playable**, median 58 fps over 11 minutes of play, with drops to the high 20s |
 | Portal 2 | **Playable**, about 45-50 fps in play with drops to around 30 | **Not rated yet** (menu only): 115 fps in the menu |
-| Muck | **Not rated yet** (menu only): 43 fps on the main menu over the 3D island | **Playable**, 45-48 fps on the island |
-| Resident Evil 2 | **Playable**, about 33 fps in the first hall (DX12), dips to the high teens | **Very playable**, median 49 fps in play (slowest 10% about 43) |
+| Muck | **Playable**, 49-57 fps walking on the island | **Playable**, 45-48 fps on the island |
+| Resident Evil 2 | **Playable**, median 50 fps in play, slowest 10% about 29 | **Very playable**, median 62 fps in play (slowest 10% about 53) |
+| Resident Evil Village | **Playable**, about 20-23 fps in the castle garden; no flicker since v0.5.7 | **Playable**, about 33-35 fps in the castle garden; dark blotches can still show (see known issues) |
+| Overwatch 2 | **Very playable**, about 40-60 fps, sometimes higher, with FSR 1.1 at 100% sharpness (see known issues) | not tested |
+| Neon White | not tested | **Playable**, a steady median 42 fps in play |
 | R.E.P.O. | **Not rated yet** (menu only): about 42 fps on the main menu after a 50 s warm-up | **Playable**, about 40 fps in single player |
 | Tekken 7 | not tested | **Very playable**, median 34 fps in play, slowest 10% about 29 (my own rating) |
 | Sekiro: Shadows Die Twice | **Kinda playable**, median 22 fps in play | **Playable**, median 32 fps over 15 minutes of play |
+| Ghostrunner | **Not rated yet** (menu only): about 13 fps on the title screen; it no longer loses the GPU in the first minutes (v0.5.7) | **Playable**, a steady median 34 fps in play |
+| Outlast | **Playable**, 29-44 fps walking at the asylum gate (median 38) | **Playable**, median 31 fps in play |
+| Resident Evil (HD Remaster) | not tested | **Playable**, a steady 30 fps in play |
 | Outer Wilds | **Barely runs**, about 10 fps in game (73 on the title): the tablet runs short of memory (12 GB, heavy swapping) | **Playable**, 35-45 fps on the starting planet, about 75-80 in space, high 20s on Brittle Hollow, about 17 looking at the black hole with the GPU half idle; CPU-bound |
 | Dark Souls III | **Barely runs**, 20-21 fps standing still and lower while moving, with short freezes (being looked into) | **Kinda playable**, median 28 fps in play (about 35 standing); short freezes while moving (known issue) |
 | Risk of Rain 2 | **Kinda playable**, at half resolution: 18-30 fps through a boss fight with crowds and effects (15-23 fps at 1280x720) | **Playable**, 30-43 fps at 1280x720; 20-28 fps in a crowded boss fight, measured while screen recording |
-| The Forest | **Not rated yet** (menu only): 60 fps on the menu; the first launch stalled once after 20 s, the second was fine | **Playable**, 30-45 fps at quarter, half and full resolution alike; CPU-bound, so resolution makes no difference. Crashed once on its very first launch, not since |
+| The Forest | **Kinda playable**, 21-25 fps walking out of the plane on Medium; one start with Steam in offline mode crashed, the online start was fine | **Playable**, 30-45 fps at quarter, half and full resolution alike; CPU-bound, so resolution makes no difference. Crashed once on its very first launch, not since |
 | Subnautica | **Playable**, 20-24 fps with Detail set to High | **Very playable**, 28-40 fps in play (while thermally throttled), 81 fps on the menu |
 | Poppy Playtime (Chapter 1) | **Not rated yet** (menu only): 62-64 fps on the Chapter 1 main menu | **Kinda playable**, 28-32 fps in the factory lobby; plain colours, as in Stray |
 | Lethal Company | **Playable**, 43-45 fps | **Kinda playable**, about 25 fps on the ship with drops (lower than the S10+; being rechecked) |
+| Deadlock | not tested | **Kinda playable**, median 23 fps in play |
 | The Witcher 3 (DX12) | **Barely runs**, long GPU stalls while loading | **Kinda playable**, about 28-30 fps; it no longer freezes in the cutscene before the menu (v0.5.6) |
-| Lies of P | not tested | **Kinda playable**, median 22 fps in play; can show a black screen (see known issues) |
-| Bright Memory: Infinite | **Barely runs**, about 22 fps standing still in DirectX 11 and lower while moving; the DirectX 12 mode doesn't run | not tested |
-| Stray | **Barely runs**, median 18.5 fps in play (limited by the CPU) | **Playable**, 25 to 55 fps depending on the area; plain colours (see known issues) |
-| ASTRONEER | **Not rated yet** (menu only): 27-29 fps on the 3D menu | **Kinda playable**, renders correctly (no white screen); about 20 fps on all-Low settings, about 17 on Ultra; CPU-bound; plain colours |
-| Elden Ring (DX12, offline) | not tested | **Barely runs**, a flat 12 fps in the world (being looked into) |
-| Deep Rock Galactic | **Kinda playable**, slow | **Known issue**: the title screen works, but the game can freeze after loading into the Space Rig. Being worked on |
+| Lies of P | not tested | **Kinda playable**, about 24 fps on average (720p; upscaling makes little difference); the black screen while loading in DirectX 12 should be gone since v0.5.7 |
+| Bright Memory: Infinite | **Kinda playable**, about 25-29 fps in DirectX 11; the DirectX 12 mode closes when the level loads | **Playable**, median 32 fps in play; DirectX 12 runs too, 30-40 fps in the first fight (FSR works) |
+| Stray | **Kinda playable**, about 20-23 fps in game (limited by the CPU) | **Playable**, 25 to 55 fps depending on the area; plain colours (see known issues) |
+| ASTRONEER | **Kinda playable**, 18-22 fps at the starting base (GPU-bound) | **Kinda playable**, renders correctly (no white screen); about 20 fps on all-Low settings, about 17 on Ultra; CPU-bound; plain colours |
+| Elden Ring (DX12, offline) | **Barely runs**, about 13-15 fps in Limgrave | **Kinda playable**, about 25 fps fighting Margit; it runs without the flicker, freezes and repeated frames it had before v0.5.7 (a few spots still can, see known issues) |
+| Deep Rock Galactic | **Kinda playable**, slow | **Very playable**, about 60 to 95 fps in missions at 720p (DirectX 12), lower in the Space Rig |
 
 Game results and settings are shared in the [Discord](https://discord.gg/9xC67qTjDq) and on
 [MaliBridge.com](https://malibridge.com/).
@@ -237,20 +249,22 @@ Game results and settings are shared in the [Discord](https://discord.gg/9xC67qT
 <details>
 <summary>How these numbers were measured</summary>
 
-Rows that say "median ... in play" are from my own sessions in November 2026 with v0.5.5 and v0.5.6
-builds: the median over the whole play, with menus and loading left out, the same way the
+Rows that say "median ... in play" are from my own sessions in November 2026 with builds from v0.5.5
+to v0.5.7: the median over the whole play, with menus and loading left out, the same way the
 [MaliBridge Library](https://malibridge.com/) shows them. Resident Evil 5 on the G925, Resident Evil 3,
 Stray on the G925 and The Witcher 3 are from my own play with v0.5.6 builds. The other rows are older,
 from v0.4 to v0.5.5 in October 2026, measured from the game's own frame counter or the screen's frame
-times, and I haven't run them again yet.
+times, and I haven't run them again yet. Resident Evil Village, Deep Rock Galactic, Lies of P, Elden Ring,
+Overwatch 2, Ghostrunner on the G720, Stray on the G720 and Bright Memory's G720 and DirectX 12 numbers are from
+my own play and tests with v0.5.7 builds in late November 2026.
 
 </details>
 
 **Player reports.** Games other players got running on their devices. The fps
-are their own readings. They're grouped by GPU, strongest first: open a group to see its games.
+are their own readings. They're grouped by GPU, strongest first: open a group to see its games. Players also sent logs from The Witcher, The Witcher 3 and Graveyard Keeper.
 
 <details>
-<summary><b>Mali-G1-Ultra (Dimensity 9500): Xiaomi 17T Pro, Redmi K90 Max and others</b> (30 games)</summary>
+<summary><b>Mali-G1-Ultra (Dimensity 9500): Xiaomi 17T Pro, Redmi K90 Max and others</b> (33 games)</summary>
 
 | Game | Device (GPU) | Result |
 |---|---|---|
@@ -262,6 +276,9 @@ are their own readings. They're grouped by GPU, strongest first: open a group to
 | Celeste | Xiaomi 17T Pro (Dimensity 9500) | [stable 60 fps](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19149991) |
 | Hollow Knight | Xiaomi 17T Pro (Dimensity 9500) | [60-80 fps; green-square texture artifacts (being looked into)](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19149991) |
 | Hollow Knight: Silksong | Xiaomi 17T Pro (Dimensity 9500) | [60-75 fps in game, 100 on the menu; green-square texture artifacts (being looked into)](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19149991) |
+| Persona 4 Golden | Dimensity 9500 phone (G1-Ultra) | about 50 fps |
+| Naruto Storm Connections | Mali-G1-Ultra tablet | about 40 fps with the 30 fps cap off |
+| Far Cry 3 | OPPO phone (Dimensity 9500) | about 39 fps |
 | Little Nightmares | Redmi K90 Max (Dimensity 9500) | [about 10 fps (the player first said 60, then corrected it)](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6330586020) |
 | Little Nightmares II | Redmi K90 Max (Dimensity 9500) | [about 10 fps (the player first said 60, then corrected it)](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6330586020) |
 | Mad Max | vivo X300 (Dimensity 9500) | steady 60 fps |
@@ -291,11 +308,12 @@ and SOMA closes when its first load ends.
 </details>
 
 <details>
-<summary><b>Mali-G2-Ultra (XRing O3): Xiaomi 18 Fold, Xiaomi Pad 9 Pro Max</b> (4 games)</summary>
+<summary><b>Mali-G2-Ultra (XRing O3): Xiaomi 18 Fold, Xiaomi Pad 9 Pro Max</b> (5 games)</summary>
 
 | Game | Device (GPU) | Result |
 |---|---|---|
 | Brotato | Xiaomi 18 Fold (XRing O3) | [about 77 fps](https://github.com/ASEbrahim/MaliBridge/issues/7) |
+| Kerbal Space Program | Xiaomi phone (XRing O3) | about 42 fps |
 | Portal 2 | Xiaomi Pad 9 Pro Max (XRing O3) | [40-50 fps at 1080p](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19137389) |
 | Human Fall Flat | Xiaomi Pad 9 Pro Max (XRing O3) | [works](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19136786) |
 | Titanfall 2 | Xiaomi M367FC (XRing O3, 12 GB) | [**Barely runs**: 57-83 fps, but Android closed it for memory after 3-5 minutes on an older version. Not checked on v0.5.6 yet](https://github.com/ASEbrahim/MaliBridge/issues/18) |
@@ -303,35 +321,48 @@ and SOMA closes when its first load ends.
 </details>
 
 <details>
-<summary><b>Immortalis-G925 (Dimensity 9400): vivo X200, iQOO Z10 Turbo Plus</b> (4 games)</summary>
+<summary><b>Immortalis-G925 (Dimensity 9400, XRing O1): vivo X200, iQOO Z10 Turbo Plus, Poco X8 Pro Max and others</b> (14 games)</summary>
 
 | Game | Device (GPU) | Result |
 |---|---|---|
 | Skyrim | iQOO Z10 Turbo Plus (G925) | about 61 fps |
+| Fallout: New Vegas | Mali-G925 tablet | about 58 fps |
+| Dying Light | Xiaomi XRing O1 phone (G925) | about 48 fps |
+| Mirror's Edge | Xiaomi phone (G925) | about 38 fps |
 | Goat Simulator | vivo X200 (G925) | about 35 fps |
+| World of Warcraft | Mali-G925 tablet | 34-70 fps |
+| Assassin's Creed IV Black Flag | Poco X8 Pro Max (G925) | about 33 fps |
+| Final Fantasy X | Mali-G925 tablet | about 29 fps |
+| Persona 5 Royal | Mali-G925 tablet | about 28 fps |
+| NieR:Automata | Poco X8 Pro Max (G925) | about 28 fps |
 | Euro Truck Simulator 2 | vivo X200 (G925) | [about 20 fps in play (Medium, 1600x720), smooth menus](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6314012693) |
+| Tomb Raider (2013) | TECNO phone (G925) | about 20 fps |
 | CarX Drift Racing Online | vivo X200 (G925) | [9-20 fps in play on the lowest settings, with stutter](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6314012693) |
+| Sleeping Dogs | Mali-G925 tablet | runs |
 
 </details>
 
 <details>
-<summary><b>Immortalis-G720 (Dimensity 9300): realme Neo7, vivo X100 Pro, Xiaomi 14T Pro</b> (4 games)</summary>
+<summary><b>Immortalis-G720 (Dimensity 9300): realme Neo7, vivo X100 Pro, Xiaomi 14T Pro</b> (6 games)</summary>
 
 | Game | Device (GPU) | Result |
 |---|---|---|
 | Cuphead | vivo X100 Pro (G720) | [about 100 fps in play](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19193192) |
 | Stardew Valley | realme Neo7 (G720) | [about 59 fps](https://github.com/ASEbrahim/MaliBridge/issues/5) |
 | Balatro | realme Neo7 (G720) | [55-72 fps; its missing text has since been fixed](https://github.com/ASEbrahim/MaliBridge/issues/5) |
+| Slay the Spire 2 | Mali-G720 tablet | about 55 fps |
+| Mafia II: Definitive Edition | Mali-G720 tablet | about 29 fps |
 | Alan Wake | Xiaomi 14T Pro (G720) | [20-50 fps on Low](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19146763) |
 
 </details>
 
 <details>
-<summary><b>Mali-G720 MC7/MC8 (Dimensity 8400/8500): POCO X7 Pro, POCO X8 Pro</b> (8 games)</summary>
+<summary><b>Mali-G720 MC7/MC8 (Dimensity 8400/8500): POCO X7 Pro, POCO X8 Pro</b> (10 games)</summary>
 
 | Game | Device (GPU) | Result |
 |---|---|---|
 | Indiana Jones and the Emperor's Tomb | POCO X8 Pro (G720 MC8) | [about 30 fps in play with the Stability FEX preset; the Performance presets stop it with an "invalid camera matrix" error](https://github.com/ASEbrahim/MaliBridge/issues/9#issuecomment-6328655497) |
+| Batman: Arkham Origins | Dimensity 8400 phone (G720) | about 29-37 fps |
 | Darksiders Genesis | POCO X7 Pro (G720 MC7) | [23-27 fps on Low at 1600x720, through a boss fight full of effects](https://github.com/ASEbrahim/MaliBridge/issues/62) |
 | Good Company | POCO X7 Pro (G720 MC7) | [runs; needs the PC keyboard to play](https://github.com/ASEbrahim/MaliBridge/issues/23) |
 | Hob | POCO X8 Pro (G720 MC8) | [playable, with some freezes being looked into](https://github.com/ASEbrahim/MaliBridge/issues/14) |
@@ -339,6 +370,7 @@ and SOMA closes when its first load ends.
 | Rain World | POCO X7 Pro (G720 MC7) | [works](https://github.com/ASEbrahim/MaliBridge/issues/23) |
 | Stardew Valley | POCO X7 Pro (G720 MC7) | [works](https://github.com/ASEbrahim/MaliBridge/issues/23) |
 | Tukoni: Forest Keepers | POCO X7 Pro (G720 MC7) | [works](https://github.com/ASEbrahim/MaliBridge/issues/23) |
+| Fallout: New Vegas | POCO X7 Pro (G720) | works |
 
 </details>
 
@@ -467,7 +499,9 @@ More player results, by device and game, are on the [MaliBridge Library](https:/
   Proton's.
 - **Steam menus: automatic** (the default) keeps Steam's menus from coming out black on older Mali
   GPUs. If Steam still shows a black screen, set **Steam menus: software**; games still use the GPU.
-- **Games MaliBridge sets up by itself:** Resident Evil 5, Don't Starve Together, Half-Life 2 and
+- **Run without proot (experimental)** is on the **Performance** page in **Setup**. It's off by default and
+  not tested with the Mali bridge yet. If a game has trouble with it on, turn it off again.
+- **Games MaliBridge sets up by itself:** Resident Evil 5, Dark Souls II, Don't Starve Together, Half-Life 2 and
   RimWorld on older phones, Indiana Jones and the Emperor's Tomb, Stray, SOMA and the two Amnesia
   games. You don't need launch options for them.
 
@@ -493,7 +527,8 @@ Safe mode, DXVK and Steam menus are in **Setup**, under the Mali bridge button. 
   game, shaders are compiled and things stutter. When Steam shows "Processing Vulkan shaders", let
   it finish. It gets smoother the more you play.
 - **Keep storage free.** You need 8-10 GB before any games, plus each game's size and a few
-  hundred MB of cache that grows as you play.
+  hundred MB of cache that grows as you play. The **Storage** page can clear the Proton logs and each
+  game's shader cache.
 - **If Steam keeps asking you to sign in or never gets past its loading screen,** sign in once,
   then switch Steam to offline mode (Steam menu, Go Offline). Installed games still start.
   Downloads and updates need you to be online.
@@ -513,6 +548,7 @@ Safe mode, DXVK and Steam menus are in **Setup**, under the Mali bridge button. 
   with the battery level, battery temperature, power draw in watts and Android's thermal state, from Android's
   own readings, so it works on any device. Power draw shows only on phones that report the battery's current,
   and the thermal state needs Android 10 or newer. In Steam sessions it starts off, since Steam's overlay is there.
+  To see it only while a game runs, turn on **Show HUD only during a game**.
 
 ## Getting help
 
@@ -542,10 +578,19 @@ The [install guide](INSTALL.md#if-something-goes-wrong) has more detail.
 
 ## Known issues
 
-- **Resident Evil Village on the Mali-G925** shows dark blotches, flicker and a stuck picture. Being
+- **Overwatch 2** can flicker or show pink patches in the menus after going in and out of hero customization. A fix
+  is coming.
+- **Elden Ring on the Mali-G925** can show repeated frames or a garbled picture at a few spots. If it happens to you,
+  tap Send logs and say where in the game it was.
+- **Elden Ring** can crash on about 1 in 5 first offline starts. Starting it again works.
+- **The very first start after installing** can take several minutes before Steam shows up. Let it finish once,
+  later starts are quicker.
+- **The first start of Overwatch 2 on 0.5.7** can be slow for a few minutes while its shaders are prepared once.
+- **Silent Hill 2** can crash after a while, and its default DirectX 12 start can stay black on the content warning
+  screen.
+- **Resident Evil Village on the Mali-G925** can still show dark blotches and a stuck picture. Being
   looked into.
 - **Resident Evil 4 on the Galaxy Tab S11 Ultra** can crash after a while.
-- **Lies of P on the Galaxy Tab S11 Ultra** can show a black screen.
 - **Resident Evil 5** needs DroidDeck-Proton 11-11.10. The app picks it for the game by itself; if you
   chose another Proton for it in Steam, your choice stays and the end screen tells you to switch. If
   its opening movie ever sticks, Back or Select skips it.
@@ -554,8 +599,9 @@ The [install guide](INSTALL.md#if-something-goes-wrong) has more detail.
 - **Half-Life** can slow down a lot with the flashlight on.
 - **Tiny Tina's Wonderlands on the Galaxy Tab S10+** can crash while it prepares its shaders the first
   time.
+- **Project DIVA AFT** can still show glitches on its character models.
 - **Short freezes while moving** in some games that stream their textures in as you walk (Dark
-  Souls III, Hob). Logs from a game that freezes help.
+  Souls III, Hob, Resident Evil Village). Logs from a game that freezes help.
 - **Green-square texture artifacts** in some games on Dimensity 9500 phones (Mali-G1-Ultra). Being
   looked into.
 - **OpenGL games on the Galaxy Tab S9 FE** (Mali-G68) can show broken textures, for example Euro
@@ -569,10 +615,10 @@ The [install guide](INSTALL.md#if-something-goes-wrong) has more detail.
   Logs help.
 - **Games closing when the phone runs low on memory.** Close other apps first and launch one game
   per session.
-- **Some Huawei phones on Android 10** (P30, P40 Pro) can stop at Steam setup. Logs help.
-- **Bright Memory: Infinite on the Mali-G720** barely runs in DirectX 11, and its DirectX 12 mode
-  doesn't run.
-- **Deep Rock Galactic on the Mali-G925** can freeze after loading into the Space Rig.
+- **Some Huawei phones on Android 10** (P30, P40 Pro) can stop at Steam setup. v0.5.7 should fix it, logs help if it still happens.
+- **Bright Memory: Infinite** in DirectX 12 runs out of memory when its level loads on a 12 GB Mali-G720.
+  In DirectX 11 on the Mali-G720, after the driver crashes once on a surface effect, some surfaces may
+  not draw.
 - **Stray, ENDER LILIES, Poppy Playtime and ASTRONEER on the Mali-G925** run with plain colours
   instead of their own colour grading. **Stray with `-dx12`** closes about 60 s after starting there;
   the default (DX11) is fine.
@@ -588,7 +634,7 @@ The [install guide](INSTALL.md#if-something-goes-wrong) has more detail.
 - Using less memory, so phones with less RAM can run the bigger games.
 - More fps in games held back by the GPU.
 - The short freezes while moving (Dark Souls III, Hob) and smoother first visits to new areas.
-- DirectX 12: Resident Evil Village's picture, Stray in DX12, Elden Ring, Bright Memory.
+- DirectX 12: Resident Evil Village's picture on the Mali-G925, Stray in DX12, more fps in Elden Ring, Bright Memory on the Mali-G720.
 - Phones where Steam's menus close over and over or stay black.
 - More devices: reports from Mali GPUs that aren't on MaliBridge.com yet are the fastest way to get there.
 
@@ -631,6 +677,11 @@ runs the Steam client and PC games on Android. It is not part of the official Dr
 - [etc2_encode](https://github.com/leegao/etc2_encode) by Lee Gao, MIT.
 - Code from Lee Gao's [SPIRV-Tools fork](https://github.com/leegao/SPIRV-Tools), Apache-2.0.
 - The Vulkan layer (since v0.5.5) is Lee Gao's work, from [pull request #13](https://github.com/ASEbrahim/MaliBridge/pull/13).
+
+DroidDeck Mali also ships my builds of [vkd3d-proton](https://github.com/HansKristian-Work/vkd3d-proton) (LGPL-2.1)
+and [dxil-spirv](https://github.com/HansKristian-Work/dxil-spirv) (MIT), and since v0.5.7 a build of
+[DXVK](https://github.com/doitsujin/dxvk) (zlib) with [dxbc-spirv](https://github.com/doitsujin/dxbc-spirv) (MIT) for Overwatch 2.
+Their licence notices are in the app, and the vkd3d-proton source with my changes is attached to each release that ships it.
 
 **Thanks** for ideas, findings and testing that shaped MaliBridge (no code copied unless listed
 above): Mondyro (the Dimensity 9500 texture fix, [#24](https://github.com/ASEbrahim/MaliBridge/issues/24)), Lee Gao ([compat_layer](https://github.com/leegao/compat_layer), bionic-vulkan-wrapper,

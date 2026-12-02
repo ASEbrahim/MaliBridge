@@ -28,27 +28,27 @@
 
 <table align="center">
 <tr>
-<td align="center" valign="top" colspan="4"><a href="https://youtu.be/j32-ADueh7g"><img src="docs/img/whatis-video.jpg" alt="视频：MaliBridge 是什么？" width="800"></a><br>
-<i>MaliBridge 是什么？v0.5.6。</i><br>
-<a href="https://youtu.be/j32-ADueh7g">YouTube</a></td>
+<td align="center" valign="top" colspan="4"><a href="https://youtu.be/DtwWIQ4TWkI"><img src="docs/img/update-057-video.jpg" alt="视频：MaliBridge v0.5.7 更新说明" width="800"></a><br>
+<i>MaliBridge v0.5.7 更新说明（英文讲解，有中文字幕）。</i><br>
+<a href="https://youtu.be/DtwWIQ4TWkI">YouTube</a></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://youtu.be/5uNwzfRtVfM"><img src="docs/img/re2-video.jpg" alt="视频：在 Galaxy Tab S11 Ultra 上玩《生化危机2》" width="400"></a><br>
-<i>《生化危机2》，Galaxy Tab S11 Ultra，v0.5.6。</i><br>
-<a href="https://youtu.be/5uNwzfRtVfM">YouTube</a></td>
-<td align="center" valign="top" width="25%"><a href="https://youtu.be/RAQajpT91L8"><img src="docs/img/re3-video.jpg" alt="视频：在 Galaxy Tab S11 Ultra 上玩《生化危机3》" width="400"></a><br>
-<i>《生化危机3》，Galaxy Tab S11 Ultra，v0.5.6。</i><br>
-<a href="https://youtu.be/RAQajpT91L8">YouTube</a></td>
-<td align="center" valign="top" width="25%"><a href="https://youtu.be/G6H-xtBnkLE"><img src="docs/img/dmc5-video.jpg" alt="视频：在 Galaxy Tab S11 Ultra 上玩《鬼泣5》" width="400"></a><br>
-<i>《鬼泣5》，Galaxy Tab S11 Ultra，v0.5.6。</i><br>
-<a href="https://youtu.be/G6H-xtBnkLE">YouTube</a></td>
-<td align="center" valign="top" width="25%"><a href="https://youtu.be/ByL7c7jNg3M"><img src="docs/img/stray-video.jpg" alt="视频：在 Galaxy Tab S11 Ultra 上玩Stray" width="400"></a><br>
-<i>Stray，Galaxy Tab S11 Ultra，v0.5.6。</i><br>
-<a href="https://youtu.be/ByL7c7jNg3M">YouTube</a></td>
+<td align="center" valign="top" width="25%"><a href="https://youtu.be/XMgH4qHb-xc"><img src="docs/img/re8-057-video.jpg" alt="视频：在 Galaxy Tab S11 Ultra 上玩《生化危机 村庄》" width="400"></a><br>
+<i>《生化危机 村庄》，Galaxy Tab S11 Ultra，720p，视频中途会改设置，v0.5.7。</i><br>
+<a href="https://youtu.be/XMgH4qHb-xc">YouTube</a></td>
+<td align="center" valign="top" width="25%"><a href="https://youtu.be/UC-PQ5cu5PA"><img src="docs/img/eldenring-057-video.jpg" alt="视频：在 Galaxy Tab S11 Ultra 上玩《艾尔登法环》" width="400"></a><br>
+<i>《艾尔登法环》打 Margit，Galaxy Tab S11 Ultra，720p 高画质，v0.5.7。</i><br>
+<a href="https://youtu.be/UC-PQ5cu5PA">YouTube</a></td>
+<td align="center" valign="top" width="25%"><a href="https://youtu.be/mUKfpkeGiMo"><img src="docs/img/witcher3-057-video.jpg" alt="视频：在 Galaxy Tab S11 Ultra 上玩《巫师 3》" width="400"></a><br>
+<i>《巫师 3》（DX12），Galaxy Tab S11 Ultra，低和高混合设置，v0.5.7。</i><br>
+<a href="https://youtu.be/mUKfpkeGiMo">YouTube</a></td>
+<td align="center" valign="top" width="25%"><a href="https://youtu.be/VB7nx8X08ZI"><img src="docs/img/liesofp-057-video.jpg" alt="视频：在 Galaxy Tab S11 Ultra 上玩《匹诺曹的谎言》" width="400"></a><br>
+<i>《匹诺曹的谎言》打 Laxasia，Galaxy Tab S11 Ultra，720p 低画质 + FSR 3，v0.5.7。</i><br>
+<a href="https://youtu.be/VB7nx8X08ZI">YouTube</a></td>
 </tr>
 </table>
 
-<p align="center">更早的视频：<a href="https://www.youtube.com/watch?v=xTerCRrXkIU">《铁拳7》</a> · <a href="https://youtu.be/nikeajHpf5s">《黑暗之魂3》</a> · <a href="https://youtube.com/shorts/jAMXM8XYq8Y">ULTRAKILL</a> · <a href="https://youtu.be/rdEQbt02dK4">《只狼》</a><br>
+<p align="center">更早的视频：<a href="https://youtu.be/j32-ADueh7g">MaliBridge 是什么？(v0.5.6)</a> · <a href="https://youtu.be/5uNwzfRtVfM">《生化危机2》</a> · <a href="https://youtu.be/RAQajpT91L8">《生化危机3》</a> · <a href="https://youtu.be/G6H-xtBnkLE">《鬼泣5》</a> · <a href="https://youtu.be/ByL7c7jNg3M">Stray</a> · <a href="https://www.youtube.com/watch?v=xTerCRrXkIU">《铁拳7》</a> · <a href="https://youtu.be/nikeajHpf5s">《黑暗之魂3》</a> · <a href="https://youtube.com/shorts/jAMXM8XYq8Y">ULTRAKILL</a> · <a href="https://youtu.be/rdEQbt02dK4">《只狼》</a><br>
 <a href="https://www.youtube.com/@malibridge">更多视频</a> · <a href="https://space.bilibili.com/3747573858831484">哔哩哔哩</a></p>
 
 <p align="center"><img src="docs/img/ingame-v056.jpg" alt="《生化危机5》《鬼泣5》和 Stray 通过 MaliBridge 运行" width="900"><br>
@@ -65,13 +65,13 @@
 
 **[加入 Discord](https://discord.gg/9xC67qTjDq)**：帮助、新消息和更多额外内容（中国大陆可能无法直接访问）。
 
-**当前版本：v0.5.6**，基于 DroidDeck 0.7.1。更早的版本见 [Releases 页面](https://github.com/ASEbrahim/MaliBridge/releases)。
+**当前版本：v0.5.7**，适配 DroidDeck 0.7.11，并包含 DroidDeck 到 12 月 1 日为止的新改动。更早的版本见 [Releases 页面](https://github.com/ASEbrahim/MaliBridge/releases)。
 
-MaliBridge 运行在 **DroidDeck Mali** 里。DroidDeck Mali 是一个可以配合 DroidDeck 使用的版本（DroidDeck 是在安卓上运行 Steam 客户端和 PC 游戏的应用）。在我的 Galaxy Tab S10+（Mali-G720）上，《生化危机5》接近 60 fps。在我的 Galaxy Tab S11 Ultra（Mali-G925）上，《生化危机2》约 49 fps，《鬼泣5》45-52 fps，《生化危机3》30-60 fps，Stray 根据区域在 25 到 55 fps 之间，《半条命2》和 Balatro 这样较轻的游戏能到 90 fps 以上。玩家已经在大约 70 台手机、平板和掌机上运行过它，《生化危机3》在 Pixel 10 Pro XL 上也能玩。MaliBridge 是免费的。
+MaliBridge 运行在 **DroidDeck Mali** 里。DroidDeck Mali 是一个可以配合 DroidDeck 使用的版本（DroidDeck 是在安卓上运行 Steam 客户端和 PC 游戏的应用）。在我的 Galaxy Tab S10+（Mali-G720）上，《生化危机5》接近 60 fps，《生化危机 村庄》在城堡花园里约 20-23 fps。在我的 Galaxy Tab S11 Ultra（Mali-G925）上，《深岩银河》（Deep Rock Galactic）任务中约 60 到 95 fps，《生化危机2》约 60 fps，《鬼泣5》45-52 fps，《生化危机3》30-60 fps，Stray 根据区域在 25 到 55 fps 之间，《半条命2》和 Balatro 这样较轻的游戏能到 90 fps 以上。玩家已经在大约 70 台手机、平板和掌机上运行过它，《生化危机3》在 Pixel 10 Pro XL 上也能玩。MaliBridge 是免费的。
 
 在 [MaliBridge.com](https://malibridge.com/) 或应用的 **MaliBridge** 页面里，可以查看你的手机表现如何，以及和你类似的手机上跑得最好的设置。
 
-**v0.5.6 新内容：** Galaxy Tab S11 Ultra 上《生化危机3》和《鬼泣5》的闪烁修好了，你自己添加的游戏不需要 Steam 客户端也能启动，应用里加入了 **MaliBridge** 页面、**一键最佳设置**和**性能开关**（见[最佳设置](#最佳设置与性能建议)）。完整列表见[发布说明](https://github.com/ASEbrahim/MaliBridge/releases/tag/v0.5.6)。
+**v0.5.7 新内容：** MaliBridge 版的 VKD3D-Proton，占用更少的内存和 CPU。《艾尔登法环》能在 Mali-G925 和 G720 上运行了，《生化危机 村庄》能启动并游玩、不再闪烁，《守望先锋 2》运行得很好，《深岩银河》（DirectX 12）在 Mali-G925 上任务中约 60-95 fps。适配 DroidDeck 0.7.11，并包含 DroidDeck 到 12 月 1 日为止的新改动。完整列表见[发布说明](https://github.com/ASEbrahim/MaliBridge/releases/tag/v0.5.7)。
 
 ## 我的设备能用吗？
 
@@ -136,7 +136,7 @@ MaliBridge 运行在 **DroidDeck Mali** 里。DroidDeck Mali 是一个可以配�
 
 **非 Mali 芯片：** 骁龙使用 Adreno GPU，请直接使用官方 DroidDeck。三星较新的 Exynos 芯片使用 Xclipse GPU，其中一些手机可以用（表里有 Galaxy A55）。升级到 Android 17（One UI 9）的三星手机上，Steam 以前会一直停在加载画面；从 v0.5.5.3 起，我测试时 Steam 在 Galaxy S26 FE（Android 17）和 Galaxy A56 上都能进入登录界面。
 
-不在表里的设备依然只算测试：结果取决于 GPU 及其驱动。欢迎发送日志（见[获取帮助](#获取帮助)）。
+不在表里的设备，运行得怎么样取决于 GPU 及其驱动。欢迎发送日志（见[获取帮助](#获取帮助)）。
 
 ## 快速开始
 
@@ -164,7 +164,7 @@ MaliBridge 运行在 **DroidDeck Mali** 里。DroidDeck Mali 是一个可以配�
 |---|---|---|
 | Cuphead | **极佳** | **极佳**，Inkwell Isle Two 地图上约 120 fps |
 | GRIS | **极佳**，继续游戏后约 105 fps | **极佳**，约 119 fps |
-| Phoenix Wright: Ace Attorney Trilogy | **尚未评级**（仅菜单）：标题和菜单约 118 fps | **极佳**，约 118 fps（120 Hz 屏幕刷新率） |
+| Phoenix Wright: Ace Attorney Trilogy | **极佳**，第一章中 110-160 fps（按 120 Hz 屏幕刷新率显示） | **极佳**，约 118 fps（120 Hz 屏幕刷新率） |
 | Doki Doki Literature Club | **极佳**，标题画面 91-92 fps | **极佳**，剧情中 112-114 fps |
 | Balatro | **极佳**，游戏中中位数 91 fps | **极佳**，一局游戏中约 112 fps |
 | ULTRAKILL | **很流畅**，55-57 fps | **极佳**，0-1 开头 111-116 fps |
@@ -178,7 +178,7 @@ MaliBridge 运行在 **DroidDeck Mali** 里。DroidDeck Mali 是一个可以配�
 | Hollow Knight: Silksong | **极佳**，游戏中稳定 62-66 fps | **极佳**，72-96 fps |
 | Celeste | **极佳**，57-59 fps | **极佳**，游戏中 60 fps（上限） |
 | Resident Evil 5 | **很流畅**，720p 高画质下第 1-1 章 55-61 fps（中位数 58.4），村子人群里接近 60 | **很流畅**，第 1-1 章 51-72 fps |
-| The Elder Scrolls V: Skyrim Special Edition | **极佳**，Medium 下约 60 fps（上限）；第三人称流畅，首次加载时有些卡顿 | 未测试 |
+| The Elder Scrolls V: Skyrim Special Edition | **极佳**，Medium 下约 60 fps（上限）；第三人称流畅，首次加载时有些卡顿 | **可玩**，游戏中中位数稳定在 30 fps |
 | Don't Starve Together | **极佳**，新世界里 60 fps（上限） | **极佳**，60 fps |
 | ENDER LILIES | **可玩**，42-44 fps | **极佳**，第一个区域 59-61 fps（上限）；颜色较平淡，和 Stray 一样 |
 | Helltaker | **极佳**，游戏中 60 fps（上限） | **极佳**，约 59 fps，运行完美 |
@@ -187,45 +187,56 @@ MaliBridge 运行在 **DroidDeck Mali** 里。DroidDeck Mali 是一个可以配�
 | Stardew Valley | **极佳**，在农场里游玩时 60 fps（上限） | **极佳**，57-62 fps |
 | Inscryption | **极佳**，68-83 fps | **很流畅**，第一张牌桌 55-57 fps，偶尔掉到 20 左右 |
 | Dark Souls Remastered | **尚未评级**（仅菜单）：标题和主菜单 60 fps（上限） | **很流畅**，玩了 10 分钟，中位数 53.7 fps，最低 43.9，平板不热时 60 fps（上限）；过场动画正常 |
+| Dark Souls II: Scholar of the First Sin | 未测试 | **尚未评级**（仅菜单）：标题画面约 60 fps；应用会自动为它选好 Proton Experimental |
 | Devil May Cry 5 | 未测试 | **很流畅**，玩了 7 分钟，中位数 45 fps；v0.5.6 修好了闪烁的建筑 |
 | SOMA | 未测试 | **很流畅**，游戏中中位数 49 fps |
+| Mirror's Edge | 未测试 | **很流畅**，游戏中中位数 60 fps，最慢的 10% 约 35 |
+| Call of Duty: World at War | 未测试 | **很流畅**，游戏中中位数稳定在 51 fps |
+| Amnesia: The Bunker | 未测试 | **很流畅**，玩了 24 分钟，中位数稳定在 51 fps |
 | Resident Evil 7 | 未测试 | **极佳**，玩了 9 分钟，中位数 57 fps（最慢的 10% 约 47） |
 | Resident Evil 3 | 未测试 | **很流畅**，原生 720p 下 30-60 fps，没有锁帧；v0.5.6 修好了方块闪烁 |
 | NieR:Automata | 未测试 | **很流畅**，玩了 11 分钟，中位数 58 fps，会掉到二十多 fps |
 | Portal 2 | **可玩**，游戏中约 45-50 fps，偶尔掉到 30 左右 | **尚未评级**（仅菜单）：菜单 115 fps |
-| Muck | **尚未评级**（仅菜单）：3D 岛屿背景的主菜单 43 fps | **可玩**，岛上 45-48 fps |
-| Resident Evil 2 | **可玩**，第一个大厅约 33 fps（DX12），会掉到十几 fps | **很流畅**，游戏中中位数 49 fps（最慢的 10% 约 43） |
+| Muck | **可玩**，在岛上行走时 49-57 fps | **可玩**，岛上 45-48 fps |
+| Resident Evil 2 | **可玩**，游戏中中位数 50 fps，最慢的 10% 约 29 | **很流畅**，游戏中中位数 62 fps（最慢的 10% 约 53） |
+| Resident Evil Village | **可玩**，城堡花园里约 20-23 fps；从 v0.5.7 起不再闪烁 | **可玩**，城堡花园里约 33-35 fps；仍可能出现黑斑（见已知问题） |
+| Overwatch 2 | **很流畅**，约 40-60 fps，有时更高（FSR 1.1，锐度 100%）（见已知问题） | 未测试 |
+| Neon White | 未测试 | **可玩**，游戏中中位数稳定在 42 fps |
 | R.E.P.O. | **尚未评级**（仅菜单）：预热 50 秒后主菜单约 42 fps | **可玩**，单人模式约 40 fps |
 | Tekken 7 | 未测试 | **很流畅**，游戏中中位数 34 fps，最慢的 10% 约 29（我自己的评级） |
 | Sekiro: Shadows Die Twice | **勉强可玩**，游戏中中位数 22 fps | **可玩**，玩了 15 分钟，中位数 32 fps |
+| Ghostrunner | **尚未评级**（仅菜单）：标题画面约 13 fps；开始几分钟内不再丢失 GPU（v0.5.7） | **可玩**，游戏中中位数稳定在 34 fps |
+| Outlast | **可玩**，在疯人院门口行走时 29-44 fps（中位数 38） | **可玩**，游戏中中位数 31 fps |
+| Resident Evil (HD Remaster) | 未测试 | **可玩**，游戏中稳定 30 fps |
 | Outer Wilds | **勉强运行**，游戏中约 10 fps（标题 73）：平板内存不足（12 GB，大量交换） | **可玩**，起始星球 35-45 fps，太空中约 75-80，Brittle Hollow 二十多 fps，看向黑洞时约 17（GPU 一半空闲）；受 CPU 限制 |
 | Dark Souls III | **勉强运行**，站立不动 20-21 fps，移动时更低，并有短暂卡顿（正在处理） | **勉强可玩**，游戏中中位数 28 fps（站立约 35）；移动时短暂卡顿（已知问题） |
 | Risk of Rain 2 | **勉强可玩**，半分辨率下，人多、特效多的 Boss 战 18-30 fps（1280x720 下 15-23 fps） | **可玩**，1280x720 下 30-43 fps；拥挤的 Boss 战 20-28 fps（录屏时测量） |
-| The Forest | **尚未评级**（仅菜单）：菜单 60 fps；第一次启动在 20 秒后卡住过一次，第二次正常 | **可玩**，四分之一、一半和全分辨率下都是 30-45 fps；受 CPU 限制，所以分辨率没有影响。第一次启动时崩溃过一次，之后没有再出现 |
+| The Forest | **勉强可玩**，中画质下走出飞机时 21-25 fps；Steam 离线模式下有一次启动崩溃，在线启动正常 | **可玩**，四分之一、一半和全分辨率下都是 30-45 fps；受 CPU 限制，所以分辨率没有影响。第一次启动时崩溃过一次，之后没有再出现 |
 | Subnautica | **可玩**，细节设为 High 时 20-24 fps | **很流畅**，游戏中 28-40 fps（温控降频时），菜单 81 fps |
 | Poppy Playtime (Chapter 1) | **尚未评级**（仅菜单）：第一章主菜单 62-64 fps | **勉强可玩**，工厂大厅 28-32 fps；颜色较平淡，和 Stray 一样 |
 | Lethal Company | **可玩**，43-45 fps | **勉强可玩**，飞船上约 25 fps，有掉帧（比 S10+ 低，正在复查） |
+| Deadlock | 未测试 | **勉强可玩**，游戏中中位数 23 fps |
 | The Witcher 3 (DX12) | **勉强运行**，加载时 GPU 长时间卡住 | **勉强可玩**，约 28-30 fps；从 v0.5.6 起不会再在进入菜单前的过场动画里卡死 |
-| Lies of P | 未测试 | **勉强可玩**，游戏中中位数 22 fps；可能黑屏（见已知问题） |
-| Bright Memory: Infinite | **勉强运行**，DirectX 11 下站立不动约 22 fps，移动时更低；DirectX 12 模式无法运行 | 未测试 |
-| Stray | **勉强运行**，游戏中中位数 18.5 fps（受 CPU 限制） | **可玩**，根据区域在 25 到 55 fps 之间；颜色较平淡（见已知问题） |
-| ASTRONEER | **尚未评级**（仅菜单）：3D 菜单 27-29 fps | **勉强可玩**，画面正常（没有白屏）；全低画质约 20 fps，Ultra 约 17；受 CPU 限制；颜色较平淡 |
-| Elden Ring（DX12，离线） | 未测试 | **勉强运行**，进入世界后一直是 12 fps（正在处理） |
-| Deep Rock Galactic | **勉强可玩**，较慢 | **已知问题**：标题画面正常，但进入 Space Rig 后游戏可能会卡住。正在处理 |
+| Lies of P | 未测试 | **勉强可玩**，平均约 24 fps（720p；开超分辨率区别不大）；DirectX 12 下加载时的黑屏从 v0.5.7 起应该不会再出现 |
+| Bright Memory: Infinite | **勉强可玩**，DirectX 11 下约 25-29 fps；DirectX 12 模式在关卡加载时关闭 | **可玩**，游戏中中位数 32 fps；DirectX 12 也能运行，第一场战斗 30-40 fps（开 FSR 也能用） |
+| Stray | **勉强可玩**，游戏中约 20-23 fps（受 CPU 限制） | **可玩**，根据区域在 25 到 55 fps 之间；颜色较平淡（见已知问题） |
+| ASTRONEER | **勉强可玩**，在初始基地 18-22 fps（受 GPU 限制） | **勉强可玩**，画面正常（没有白屏）；全低画质约 20 fps，Ultra 约 17；受 CPU 限制；颜色较平淡 |
+| Elden Ring（DX12，离线） | **勉强运行**，Limgrave 约 13-15 fps | **勉强可玩**，打 Margit 时约 25 fps；v0.5.7 之前的闪烁、卡死和重复画面都没有了（少数几个地方还会出现，见已知问题） |
+| Deep Rock Galactic | **勉强可玩**，较慢 | **很流畅**，720p 下任务中约 60 到 95 fps（DirectX 12），Space Rig 里低一些 |
 
 游戏的成绩和设置会在 [Discord](https://discord.gg/9xC67qTjDq) 和 [MaliBridge.com](https://malibridge.com/) 上分享。
 
 <details>
 <summary>这些数字是怎么测的</summary>
 
-写着“游戏中中位数”的行，来自我自己在 2026 年 11 月用 v0.5.5 和 v0.5.6 的版本的游玩记录：整段游玩的中位数，不算菜单和加载，和 [MaliBridge Library](https://malibridge.com/) 上的算法一样。G925 上的 Resident Evil 5、Resident Evil 3、G925 上的 Stray 和 The Witcher 3 来自我自己用 v0.5.6 的版本的游玩。其他行是 2026 年 10 月用 v0.4 到 v0.5.5 测的较早数据（游戏自己的帧数统计或屏幕的帧时间），我还没有重新测。
+写着“游戏中中位数”的行，来自我自己在 2026 年 11 月用 v0.5.5 到 v0.5.7 的版本的游玩记录：整段游玩的中位数，不算菜单和加载，和 [MaliBridge Library](https://malibridge.com/) 上的算法一样。G925 上的 Resident Evil 5、Resident Evil 3、G925 上的 Stray 和 The Witcher 3 来自我自己用 v0.5.6 的版本的游玩。其他行是 2026 年 10 月用 v0.4 到 v0.5.5 测的较早数据（游戏自己的帧数统计或屏幕的帧时间），我还没有重新测。《生化危机 村庄》、Deep Rock Galactic、Lies of P、Elden Ring、Overwatch 2、G720 上的 Ghostrunner 和 Stray，以及 Bright Memory 在 G720 和 DirectX 12 下的数字，来自我 2026 年 11 月下旬用 v0.5.7 的版本自己的游玩和测试。
 
 </details>
 
-**玩家反馈。** 其他玩家在自己设备上跑起来的游戏。fps 是他们自己读到的数字。按 GPU 分组，性能强的在前：点开一组即可看到其中的游戏。
+**玩家反馈。** 其他玩家在自己设备上跑起来的游戏。fps 是他们自己读到的数字。按 GPU 分组，性能强的在前：点开一组即可看到其中的游戏。玩家还发来了《巫师》、《巫师 3》和《守墓人》（Graveyard Keeper）的日志。
 
 <details>
-<summary><b>Mali-G1-Ultra（天玑 9500）：小米 17T Pro、Redmi K90 Max 等</b>（30 款游戏）</summary>
+<summary><b>Mali-G1-Ultra（天玑 9500）：小米 17T Pro、Redmi K90 Max 等</b>（33 款游戏）</summary>
 
 | 游戏 | 设备（GPU） | 结果 |
 |---|---|---|
@@ -237,6 +248,9 @@ MaliBridge 运行在 **DroidDeck Mali** 里。DroidDeck Mali 是一个可以配�
 | Celeste | 小米 17T Pro（天玑 9500） | [稳定 60 fps](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19149991) |
 | Hollow Knight | 小米 17T Pro（天玑 9500） | [60-80 fps；有绿色方块贴图问题（正在处理）](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19149991) |
 | Hollow Knight: Silksong | 小米 17T Pro（天玑 9500） | [游戏中 60-75 fps，菜单 100；有绿色方块贴图问题（正在处理）](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19149991) |
+| 《女神异闻录4 黄金版》 | 天玑 9500 手机（G1-Ultra） | 约 50 fps |
+| 《孤岛惊魂 3》 | OPPO 手机（天玑 9500） | 约 39 fps |
+| Naruto Storm Connections | Mali-G1-Ultra 平板 | 关掉 30 fps 上限后约 40 fps |
 | Little Nightmares | Redmi K90 Max（天玑 9500） | [约 10 fps（玩家起初说 60，后来更正）](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6330586020) |
 | Little Nightmares II | Redmi K90 Max（天玑 9500） | [约 10 fps（玩家起初说 60，后来更正）](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6330586020) |
 | Mad Max | vivo X300（天玑 9500） | 稳定 60 fps |
@@ -265,54 +279,69 @@ MaliBridge 运行在 **DroidDeck Mali** 里。DroidDeck Mali 是一个可以配�
 </details>
 
 <details>
-<summary><b>Mali-G2-Ultra（玄戒 O3）：小米 18 Fold、小米平板 9 Pro Max</b>（4 款游戏）</summary>
+<summary><b>Mali-G2-Ultra（玄戒 O3）：小米 18 Fold、小米平板 9 Pro Max</b>（5 款游戏）</summary>
 
 | 游戏 | 设备（GPU） | 结果 |
 |---|---|---|
 | Brotato | 小米 18 Fold（玄戒 O3） | [约 77 fps](https://github.com/ASEbrahim/MaliBridge/issues/7) |
 | Portal 2 | 小米平板 9 Pro Max（玄戒 O3） | [1080p 40-50 fps](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19137389) |
+| 《坎巴拉太空计划》 | 小米手机（玄戒 O3） | 约 42 fps |
 | Human Fall Flat | 小米平板 9 Pro Max（玄戒 O3） | [可以运行](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19136786) |
 | Titanfall 2 | 小米 M367FC（玄戒 O3，12 GB） | [**勉强能运行**：57-83 fps，但在较旧的版本上 3-5 分钟后安卓因内存不足将其关闭。还没有在 v0.5.6 上确认](https://github.com/ASEbrahim/MaliBridge/issues/18) |
 
 </details>
 
 <details>
-<summary><b>Immortalis-G925（天玑 9400）：vivo X200、iQOO Z10 Turbo Plus</b>（4 款游戏）</summary>
+<summary><b>Immortalis-G925（天玑 9400、玄戒 O1）：vivo X200、iQOO Z10 Turbo Plus、Poco X8 Pro Max 等</b>（14 款游戏）</summary>
 
 | 游戏 | 设备（GPU） | 结果 |
 |---|---|---|
 | Skyrim | iQOO Z10 Turbo Plus（G925） | 约 61 fps |
+| 《辐射：新维加斯》 | Mali-G925 平板 | 约 58 fps |
+| 《消逝的光芒》 | 小米玄戒 O1 手机（G925） | 约 48 fps |
+| 《镜之边缘》 | 小米手机（G925） | 约 38 fps |
 | Goat Simulator | vivo X200（G925） | 约 35 fps |
+| 《魔兽世界》 | Mali-G925 平板 | 34-70 fps |
+| 《刺客信条 IV 黑旗》 | Poco X8 Pro Max（G925） | 约 33 fps |
+| 《最终幻想 X》 | Mali-G925 平板 | 约 29 fps |
+| 《女神异闻录5 皇家版》 | Mali-G925 平板 | 约 28 fps |
+| 《尼尔：机械纪元》 | Poco X8 Pro Max（G925） | 约 28 fps |
 | Euro Truck Simulator 2 | vivo X200（G925） | [游戏中约 20 fps（中画质，1600x720），菜单流畅](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6314012693) |
+| 《古墓丽影》（2013） | TECNO 手机（G925） | 约 20 fps |
 | CarX Drift Racing Online | vivo X200（G925） | [最低画质游戏中 9-20 fps，有卡顿](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6314012693) |
+| 《热血无赖》 | Mali-G925 平板 | 可以运行 |
 
 </details>
 
 <details>
-<summary><b>Immortalis-G720（天玑 9300）：realme Neo7、vivo X100 Pro、小米 14T Pro</b>（4 款游戏）</summary>
+<summary><b>Immortalis-G720（天玑 9300）：realme Neo7、vivo X100 Pro、小米 14T Pro</b>（6 款游戏）</summary>
 
 | 游戏 | 设备（GPU） | 结果 |
 |---|---|---|
 | Cuphead | vivo X100 Pro（G720） | [游戏中约 100 fps](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19193192) |
 | Stardew Valley | realme Neo7（G720） | [约 59 fps](https://github.com/ASEbrahim/MaliBridge/issues/5) |
 | Balatro | realme Neo7（G720） | [55-72 fps；之前缺失的文字已修复](https://github.com/ASEbrahim/MaliBridge/issues/5) |
+| 《杀戮尖塔 2》 | Mali-G720 平板 | 约 55 fps |
+| 《四海兄弟 II 最终版》 | Mali-G720 平板 | 约 29 fps |
 | Alan Wake | 小米 14T Pro（G720） | [低画质 20-50 fps](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19146763) |
 
 </details>
 
 <details>
-<summary><b>Mali-G720 MC7/MC8（天玑 8400/8500）：POCO X7 Pro、POCO X8 Pro</b>（8 款游戏）</summary>
+<summary><b>Mali-G720 MC7/MC8（天玑 8400/8500）：POCO X7 Pro、POCO X8 Pro</b>（10 款游戏）</summary>
 
 | 游戏 | 设备（GPU） | 结果 |
 |---|---|---|
 | Indiana Jones and the Emperor's Tomb | POCO X8 Pro（G720 MC8） | [使用 Stability FEX 预设时游戏中约 30 fps；Performance 预设会因 “invalid camera matrix” 错误停止](https://github.com/ASEbrahim/MaliBridge/issues/9#issuecomment-6328655497) |
 | Darksiders Genesis | POCO X7 Pro（G720 MC7） | [1600x720 低画质 23-27 fps，打过一场特效很多的 Boss 战](https://github.com/ASEbrahim/MaliBridge/issues/62) |
+| 《蝙蝠侠：阿卡姆起源》 | 天玑 8400 手机（G720） | 约 29-37 fps |
 | Good Company | POCO X7 Pro (G720 MC7) | [可以运行；需要用 PC 键盘操作](https://github.com/ASEbrahim/MaliBridge/issues/23) |
 | Hob | POCO X8 Pro（G720 MC8） | [可玩，有些卡顿，正在处理](https://github.com/ASEbrahim/MaliBridge/issues/14) |
 | Japanese Rural Life Adventure | POCO X7 Pro (G720 MC7) | [可以玩](https://github.com/ASEbrahim/MaliBridge/issues/23) |
 | Rain World | POCO X7 Pro (G720 MC7) | [可以玩](https://github.com/ASEbrahim/MaliBridge/issues/23) |
 | Stardew Valley | POCO X7 Pro (G720 MC7) | [可以玩](https://github.com/ASEbrahim/MaliBridge/issues/23) |
 | Tukoni: Forest Keepers | POCO X7 Pro (G720 MC7) | [可以玩](https://github.com/ASEbrahim/MaliBridge/issues/23) |
+| 《辐射：新维加斯》 | POCO X7 Pro（G720） | 可以运行 |
 
 </details>
 
@@ -427,7 +456,8 @@ MaliBridge 运行在 **DroidDeck Mali** 里。DroidDeck Mali 是一个可以配�
 - **性能开关**（默认开启）在**性能**页面，单个游戏在该游戏的 **Components** 页面。它应该能降低部分受 GPU 限制的游戏的输入延迟，并让 Steam 性能叠加层占用更少。如果某个游戏开启后变差，就为那个游戏关掉，并发送日志。
 - **DXVK: automatic**（默认）会在 GPU 太旧、跑不了 Proton 自带 DXVK 的手机上换用较旧的 DXVK。
 - **Steam menus: automatic**（默认）可以避免较旧的 Mali GPU 上 Steam 菜单黑屏。如果 Steam 还是黑屏，改成 **Steam menus: software**，游戏仍然使用 GPU。
-- **MaliBridge 会自动设置的游戏：** 《生化危机5》、《饥荒联机版》（Don't Starve Together）、较旧手机上的《半条命2》和《环世界》、Indiana Jones and the Emperor's Tomb，以及 Stray、SOMA 和两款 Amnesia。这些游戏不需要设置启动选项。
+- **不使用 proot 运行（实验性）** 在 **配置**（Setup）的**性能**页面里。默认关闭，也还没有在 Mali 桥接上测试过。打开后如果游戏出现问题，请重新关闭。
+- **MaliBridge 会自动设置的游戏：** 《生化危机5》、《黑暗之魂2》、《饥荒联机版》（Don't Starve Together）、较旧手机上的《半条命2》和《环世界》、Indiana Jones and the Emperor's Tomb，以及 Stray、SOMA 和两款 Amnesia。这些游戏不需要设置启动选项。
 
 Safe mode、DXVK 和 Steam menus 都在 **配置**（Setup）页面的 **Mali bridge** 按钮下面。[安装指南（英文）](INSTALL.md#how-demanding-each-game-is)按负载高低给游戏分了组。
 
@@ -438,7 +468,7 @@ Safe mode、DXVK 和 Steam menus 都在 **配置**（Setup）页面的 **Mali br
 - **给设备降温。** 手机发热后会自己降频；我在两台平板上都看到过玩一阵后帧率下降。取下保护壳，不要边快充边玩，长时间游玩时把帧率上限调低一些。
 - **先关掉其他应用。** 内存不足时安卓会关闭游戏，较重的游戏需要更多内存：较轻的游戏 8 GB 够用，大型游戏需要 12 GB 以上。可用内存很少的手机，同一款游戏会慢很多。
 - **第一次启动会比较慢。** 第一次打开 Steam，以及第一次启动每个游戏时，都会编译着色器，画面会卡顿。Steam 显示 “Processing Vulkan shaders” 时，等它处理完。之后会流畅很多。
-- **留够存储空间。** 游戏之外需要 8-10 GB，再加上每个游戏本身的大小，以及随游玩增长的几百 MB 缓存。
+- **留够存储空间。** 游戏之外需要 8-10 GB，再加上每个游戏本身的大小，以及随游玩增长的几百 MB 缓存。**存储**页面可以清理 Proton 日志和每个游戏的着色器缓存。
 - **如果 Steam 一直要求登录，或者停在加载画面，** 先登录一次，然后把 Steam 切到离线模式（Steam 菜单里的 Go Offline）。已安装的游戏仍然可以启动；下载和更新需要联网。
 - **如果游戏关闭或画面不对，** 先停止会话，然后点 **Send logs to MaliBridge**（见下）。每次会话只启动一次游戏，这样日志里只会有一次尝试。
 - **游戏跑得不好，就到 [Discord](https://discord.gg/9xC67qTjDq) 问一下**；其他玩家会在那里分享自己的设置。
@@ -450,7 +480,7 @@ Safe mode、DXVK 和 Steam menus 都在 **配置**（Setup）页面的 **Mali br
   所有设备都能用；隐藏温度传感器的三星平板也能用。手机不让应用读取的数值（常见的是 CPU 温度或 GPU 功耗）显示为 0。
 - **性能 HUD**（DroidDeck Mali 自带）：侧边菜单 → **显示** → **性能 HUD**。显示帧数，以及电量、电池温度、功耗（瓦）和
   安卓的温控状态，数据来自安卓本身，所以所有设备都能用。功耗只在会报告电池电流的手机上显示，温控状态需要安卓 10 或更新版本。
-  Steam 会话中默认关闭，因为已有 Steam 的叠加层。
+  Steam 会话中默认关闭，因为已有 Steam 的叠加层。想只在游戏运行时显示，可以打开 **仅在游戏期间显示 HUD**。
 
 ## 获取帮助
 
@@ -475,24 +505,29 @@ Safe mode、DXVK 和 Steam menus 都在 **配置**（Setup）页面的 **Mali br
 
 ## 已知问题
 
-- **Mali-G925 上的《生化危机 村庄》**会出现黑斑、闪烁和画面卡住。正在处理。
+- **《守望先锋 2》**进出英雄自定义后，菜单可能闪烁或出现粉色色块。修复马上就来。
+- **Mali-G925 上的《艾尔登法环》**在少数几个地方可能出现重复画面或画面错乱。如果你遇到了，请点 Send logs，并说明是在游戏里的哪个地方。
+- **《艾尔登法环》**第一次离线启动时，大约每 5 次有 1 次会闪退。再启动一次就好。
+- **安装后的第一次启动**可能要好几分钟 Steam 才会出现。让它完成一次，之后的启动会快很多。
+- **0.5.7 上第一次启动《守望先锋 2》**时，着色器需要准备一次，前几分钟可能会比较慢。
+- **《寂静岭 2》**玩一段时间后可能会闪退，默认的 DirectX 12 启动可能停在内容警告画面上一直黑屏。
+- **Mali-G925 上的《生化危机 村庄》**仍可能出现黑斑和画面卡住。正在处理。
 - **Galaxy Tab S11 Ultra 上的《生化危机4》**玩一段时间后可能会闪退。
-- **Galaxy Tab S11 Ultra 上的《匹诺曹的谎言》（Lies of P）**可能黑屏。
 - **《生化危机5》**需要 DroidDeck-Proton 11-11.10，应用会自动帮它选好；如果你在 Steam 里给它选了别的 Proton，会保留你的选择，结束画面会提示你换过来。如果开场动画卡住，按 Back 或 Select 可以跳过。
 - 部分手机上**《极限竞速：地平线6》**启动时仍然会关闭。
 - 部分手机上**从 Epic 添加的《无主之地2》**可能在启动时关闭。
 - **《半条命》**打开手电筒后可能会明显变慢。
 - **Galaxy Tab S10+ 上的《小缇娜的奇幻之地》**第一次准备着色器时可能会崩溃。
-- 一些边走边加载贴图的游戏（《黑暗之魂3》、Hob）在**移动时会短暂卡顿**。卡顿的游戏的日志会有帮助。
+- **Project DIVA AFT** 的角色模型可能仍有显示问题。
+- 一些边走边加载贴图的游戏（《黑暗之魂3》、Hob、《生化危机 村庄》）在**移动时会短暂卡顿**。卡顿的游戏的日志会有帮助。
 - 天玑 9500 手机（Mali-G1-Ultra）的部分游戏有**绿色方块贴图问题**。正在处理。
 - **Galaxy Tab S9 FE（Mali-G68）上的 OpenGL 游戏**可能出现贴图错误，例如 OpenGL 模式下的《欧洲卡车模拟2》。
 - **Just Cause 2、Mafia II 和 Space Marine** 可能一直停在 Steam 的 “Updating executable” 步骤（[#27](https://github.com/ASEbrahim/MaliBridge/issues/27)）。
 - 部分小米、POCO 和 vivo 手机上 **Steam 菜单反复关闭**，以及 POCO X8 Pro 上游戏回到 Steam（[#55](https://github.com/ASEbrahim/MaliBridge/issues/55)）。出现后马上发送日志就行。
 - 在**部分 vivo 和 iQOO 手机**上，Steam 的菜单可能比较慢，打开菜单时会白屏闪一下。日志会有帮助。
 - **手机内存不足时游戏被关闭。** 先关掉其他应用，每次会话只启动一个游戏。
-- **部分 Android 10 的华为手机**（P30、P40 Pro）可能卡在 Steam 安装步骤。日志会有帮助。
-- **Mali-G720 上的《Bright Memory: Infinite》**在 DirectX 11 下勉强运行，DirectX 12 模式无法运行。
-- **Mali-G925 上的 Deep Rock Galactic** 进入 Space Rig 后可能会卡住。
+- **部分 Android 10 的华为手机**（P30、P40 Pro）可能卡在 Steam 安装步骤。v0.5.7 应该已经修复，如果还会出现，日志会有帮助。
+- **《Bright Memory: Infinite》**在 12 GB 的 Mali-G720 上用 DirectX 12 时，关卡加载时会内存不足。在 Mali-G720 上用 DirectX 11 时，驱动在某个表面效果上崩溃过一次之后，部分表面可能不显示。
 - **Mali-G925 上的 Stray、ENDER LILIES、Poppy Playtime 和 ASTRONEER** 颜色较平淡，没有游戏自己的调色效果。**Stray 加 `-dx12` 启动**时，在那上面大约 60 秒后关闭；默认的 DX11 没有问题。
 - **《生化危机2》**菜单上可能出现 “Failed to send play data to RE NET”。按 OK 即可，游戏正常运行。
 - **《黑暗之魂3》在较慢的设备上**可能提示 “Frame rate unsuitable for online play” 并回到标题画面。这是游戏自己的规则（低于约 20 fps），在这些设备上请离线游玩。
@@ -503,7 +538,7 @@ Safe mode、DXVK 和 Steam menus 都在 **配置**（Setup）页面的 **Mali br
 - 减少内存占用，让内存较小的手机也能跑较大的游戏。
 - 提高受 GPU 限制的游戏的帧率。
 - 移动时的短暂卡顿（《黑暗之魂3》、Hob），以及第一次进入新区域时更流畅。
-- DirectX 12：《生化危机 村庄》的画面问题、DX12 下的 Stray、《艾尔登法环》、Bright Memory。
+- DirectX 12：Mali-G925 上《生化危机 村庄》的画面问题、DX12 下的 Stray、《艾尔登法环》更高的帧率、Mali-G720 上的 Bright Memory。
 - Steam 菜单反复关闭或一直黑屏的手机。
 - 更多设备：来自 MaliBridge.com 上还没有的 Mali GPU 的反馈，是最快的途径。
 
@@ -517,9 +552,6 @@ Safe mode、DXVK 和 Steam menus 都在 **配置**（Setup）页面的 **Mali br
 
 **带反作弊的网络游戏能玩吗？**
 我没有测试过。很多反作弊系统在 Proton 下根本无法运行，所以基本无法游玩。
-
-**能在 GameNative、Winlator 等应用里用吗？**
-不能。MaliBridge 内置在 Releases 页面的 DroidDeck Mali 里。
 
 **免费吗？是官方的吗？**
 免费。它不是官方 DroidDeck 的一部分：DroidDeck Mali 是一个可以配合 DroidDeck 使用的版本，由一个单独的项目制作。
@@ -547,6 +579,6 @@ MaliBridge 采用 GPL-3.0-or-later 许可，并在第 7 节附加了两条条款
 
 **关于名称。** 欢迎在许可范围内 fork，但 “MaliBridge” 这个名字只指本项目；请给你的 fork 起一个自己的名字。
 
-DroidDeck Mali 基于 [DroidDeck](https://github.com/Droid-Deck/DroidDeck)（GPL-3.0），但不是官方 DroidDeck 的一部分。第三方代码和致谢名单见[英文 README](README.md#credits-and-licence)。
+DroidDeck Mali 基于 [DroidDeck](https://github.com/Droid-Deck/DroidDeck)（GPL-3.0），但不是官方 DroidDeck 的一部分。它还带有我构建的 [vkd3d-proton](https://github.com/HansKristian-Work/vkd3d-proton)（LGPL-2.1）和 [dxil-spirv](https://github.com/HansKristian-Work/dxil-spirv)（MIT），从 v0.5.7 起还带有给《守望先锋 2》用的 [DXVK](https://github.com/doitsujin/dxvk)（zlib）和 [dxbc-spirv](https://github.com/doitsujin/dxbc-spirv)（MIT），许可声明在应用里，带我的改动的源代码附在每个包含它们的版本里。第三方代码和致谢名单见[英文 README](README.md#credits-and-licence)。
 
 </details>
