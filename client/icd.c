@@ -563,6 +563,8 @@ VKAPI_ATTR VkResult VKAPI_CALL vkb_ep_vkCreateDevice(VkPhysicalDevice physicalDe
         dev->obj.table = vkb_dec_u32(&c.d);
         vkb_call_end(&c);
     }
+    if (r == VK_SUCCESS && (!dev->obj.remote || !dev->obj.table))
+        r = VK_ERROR_INITIALIZATION_FAILED;
     if (r != VK_SUCCESS) {
         for (uint32_t i = 0; i < dev->enabled_ext_count; i++) free((void *)dev->enabled_exts[i]);
         free(dev->enabled_exts);
