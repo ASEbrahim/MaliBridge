@@ -1363,6 +1363,8 @@ for c in wire_cmds:
                     post.append(f'if ({p.name}) vkb_enc_raw(e, {p.name}, sizeof(*{p.name}));')
             call_args.append(p.name)
     vw('if (d->err) { vkb_srv_bad_message(c); return; }')
+    if c in ('vkGetDeviceQueue', 'vkGetDeviceQueue2'):
+        vw('if (!device || !c->table || !c->table->is_device || c->table->device != device) { vkb_srv_bad_message(c); return; }')
     fn = f'c->dt->{c}'
     g = physdev_guard(c)
     if g:
