@@ -676,6 +676,8 @@ void vkb_sv_vkCreateDevice(vkb_srv_call *c)
         dev = VK_NULL_HANDLE;
         r = inst->real.vkCreateDevice(pd, ci, NULL, &dev);
     }
+    if (r == VK_SUCCESS && dev == VK_NULL_HANDLE)
+        r = VK_ERROR_INITIALIZATION_FAILED;
     uint32_t id = 0;
     if (r == VK_SUCCESS) {
         vkb_srv_table *t = calloc(1, sizeof(*t));
