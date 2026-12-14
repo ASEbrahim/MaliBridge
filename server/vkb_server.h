@@ -216,6 +216,7 @@ typedef struct vkb_srv_stuck_req {
 int vkb_srv_stuck(double min_s, vkb_srv_stuck_req *out, int max); /* server_conn.c: requests stuck that wait by no design */
 int vkb_srv_end_proc(int pid, const char *why);                   /* server_conn.c: a program's session ended, the driver untouched */
 void vkb_lost_fault(int sig, const void *addr, uintptr_t pc, const char *lib, const char *lib_name, uintptr_t lib_off);
+void vkb_lost_park(int sig); /* stop a driver thread inside the crash handler (server_guard.c vkb_guard_worker_abort) */
 void vkb_crash_log_raw(const char *line, size_t n); /* server_main.c: a line from the crash handler */
 int vkb_crash_frames(char *out, size_t cap, void *ucontext); /* server_crashsym.c: "crash-frame #NN pc ... (BuildId: ...)" lines */
 void vkb_crashctx_test_init(vkb_srv_table *t); /* VKBRIDGE_TEST_CRASH_CMD (host tests) */
@@ -245,6 +246,10 @@ int vkb_guard_mem_faults(const vkb_srv_table *t); /* memory faults contained on 
 void vkb_guard_fault(int sig, void *addr, int code, uintptr_t pc, void *uc); /* crash handler: jumps back into a guarded driver call, if any */
 /* crash handler, an uncontained fault: the pipeline compiles in flight become crash suspects for the next start (stuck-pipelines x=1) */
 void vkb_guard_crash_suspects(int sig, const char *lib, int in_call);
+/* crash handler, SIGABRT on one of the driver's own threads while a guarded compile is in flight (the shader compiler's
+ * LLVM fatal error): the compiles become crash suspects, the thread is stopped (vkb_lost_park) and the devices go lost
+ * (stopped by the watchdog thread). Returns at once when it does not apply; never returns while the thread is parked. */
+void vkb_guard_worker_abort(int sig, const void *addr, uintptr_t pc, const char *lib, const char *lib_name, uintptr_t lib_off);
 /* fn(arg) armed like a driver compile (the startup probe): a fault in it, or a run past limit_s
  * (0: VKBRIDGE_COMPILE_TIMEOUT_S, < 0: none), jumps back; *sig: the fault's signal. */
 enum { VKB_GUARD_DONE = 0, VKB_GUARD_CRASHED = 1, VKB_GUARD_TIMED_OUT = 2 };

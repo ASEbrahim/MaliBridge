@@ -675,6 +675,20 @@ static void *watch_main(void *arg)
     }
 }
 
+/* The stop itself: all signals blocked, asleep until the watchdog lets the thread die (park_release). */
+static void park_until_release(int sig)
+{
+    sigset_t all;
+    sigfillset(&all);
+    pthread_sigmask(SIG_BLOCK, &all, NULL);
+    while (!__atomic_load_n(&park_release, __ATOMIC_ACQUIRE)) {
+        struct timespec ts = {1, 0};
+        nanosleep(&ts, NULL);
+    }
+    sigdelset(&all, sig);
+    pthread_sigmask(SIG_SETMASK, &all, NULL); /* dies of its own signal next */
+}
+
 /* From the crash handler (server_main.c on_crash), before anything else. Returns at once unless
  * this is a driver thread's fault after a loss; then only when the watchdog lets it die. */
 void vkb_lost_fault(int sig, const void *addr, uintptr_t pc, const char *lib, const char *lib_name, uintptr_t lib_off)
@@ -711,15 +725,21 @@ void vkb_lost_fault(int sig, const void *addr, uintptr_t pc, const char *lib, co
                      (long)syscall(SYS_gettid), name, sig, addr, (void *)pc, lib_name ? lib_name : "?", (unsigned long)lib_off,
                      n ? ids : "(none left)");
     vkb_crash_log_raw(line, k > 0 && k < (int)sizeof(line) ? (size_t)k : sizeof(line) - 1);
-    sigset_t all;
-    sigfillset(&all);
-    pthread_sigmask(SIG_BLOCK, &all, NULL);
-    while (!__atomic_load_n(&park_release, __ATOMIC_ACQUIRE)) {
-        struct timespec ts = {1, 0};
-        nanosleep(&ts, NULL);
-    }
-    sigdelset(&all, sig);
-    pthread_sigmask(SIG_SETMASK, &all, NULL); /* dies of its own signal next */
+    park_until_release(sig);
+}
+
+/* server_guard.c vkb_guard_worker_abort: a driver thread's abort() while a guarded compile was in flight, contained.
+ * The thread is stopped the way vkb_lost_fault stops a faulting one - counted for the watchdog, all signals blocked,
+ * asleep until it is released - so the server lives; the devices whose compiles they were are taken as lost and
+ * stopped by the caller in a normal context (vkb_lost_stop starts that watchdog). Returns at once when the park is
+ * off or full (the thread then dies as before); when the watchdog releases the thread it returns and the crash
+ * handler lets it die of its own signal. */
+void vkb_lost_park(int sig)
+{
+    env_once();
+    if (park_off || latch_off) return;
+    if (__atomic_add_fetch(&parked_threads, 1, __ATOMIC_RELAXED) > PARK_MAX) return;
+    park_until_release(sig);
 }
 
 /* run_request (server_conn.c): a request on a stopped device is refused without reaching the driver. */

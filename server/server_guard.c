@@ -27,11 +27,21 @@
  * VKBRIDGE_NO_CRASH_GUARD=1 turns it off (to get debuggerd's tombstone of the first fault).
  *
  * Only faults on the calling thread are caught. The crashes seen so far were there (the handler
- * named the thread's current command); one on a driver worker thread still kills the process
+ * named the thread's current command). One on a driver worker thread used to kill the process
  * (a player log: the driver's "mali-compiler" thread). What it can still do: the compiles in
  * flight are written to stuck-pipelines as crash suspects (vkb_guard_crash_suspects, x=1), so the
  * next start gives them their stand-in at once; a later run asks the driver once more (built: off
  * the list; crashed again: the stand-in for good).
+ *
+ * An abort() on a driver worker thread while a guarded compile is in flight is contained
+ * (vkb_guard_worker_abort): the shader compiler's "LLVM ERROR: Cannot select: intrinsic ..." ->
+ * report_fatal_error -> abort() (shapez 2 on a Mali-G925 r49p1 beta, 2026-12-12 and 2026-12-14:
+ * the same two modules, the same frame, at every start). The thread is stopped inside the crash
+ * handler (vkb_lost_park, server_lost.c), its compiles are crash suspects, and the devices whose
+ * compiles they were are taken as lost and stopped by the watchdog thread: their programs see
+ * VK_ERROR_DEVICE_LOST and end, the server and every other program live. VKBRIDGE_WORKER_ABORT=0
+ * turns it off (the server dies as before); VKBRIDGE_NO_CRASH_GUARD=1 turns it off with the rest.
+ * An abort on the calling thread itself is still not contained.
  *
  * Compiles that never end. The Mali-G925's compiler (Android 16, 2026-10-14) spun at 100% of a
  * core inside vkCreateGraphicsPipelines when Stray (DXVK) created its first ~25 game pipelines;
@@ -93,6 +103,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <sys/stat.h>
+#include <sys/prctl.h>
 #include <sys/syscall.h>
 #include <time.h>
 #include <unistd.h>
@@ -167,12 +178,15 @@ static int charge(uint32_t id)
 }
 static int guard_off = -1;
 static int test_crash = -1;
+static int worker_abort_off = -1; /* VKBRIDGE_WORKER_ABORT=0: a driver thread's abort is not contained */
 
 static void guard_env(void)
 {
     if (guard_off < 0) {
         const char *s = vkb_srv_env_global("VKBRIDGE_NO_CRASH_GUARD");
         guard_off = s && *s && *s != '0';
+        s = vkb_srv_env_global("VKBRIDGE_WORKER_ABORT");
+        worker_abort_off = guard_off || (s && *s == '0');
         /* =spin: marked pipelines spin instead (compile watchdog); =spinfc2: only until their
          * float_controls2 is stripped (the first fallback then compiles); =slow: they take
          * VKBRIDGE_TEST_SLOW_S (3) seconds, then compile (the compute retry); =gs: every pipeline
@@ -187,6 +201,7 @@ static void guard_env(void)
         s = getenv("VKBRIDGE_TEST_CRASH_PIPELINE");
         test_crash = s && *s && *s != '0' ? (!strcmp(s, "spin") ? 2 : !strcmp(s, "spinfc2") ? 3 : !strcmp(s, "slow") ? 4 : !strcmp(s, "gs") ? 5 : !strcmp(s, "clip") ? 6 : !strcmp(s, "worker") ? 7 : !strcmp(s, "workerself") ? 8 : 1) : 0;
         if (guard_off) VKB_INFO("driver crash containment off (VKBRIDGE_NO_CRASH_GUARD)");
+        if (worker_abort_off && !guard_off) VKB_INFO("a driver thread's abort is not contained (VKBRIDGE_WORKER_ABORT=0)");
         if (test_crash) VKB_WARN("VKBRIDGE_TEST_CRASH_PIPELINE: marked pipelines fault on purpose");
     }
 }
@@ -975,6 +990,15 @@ static void crash_given(const uint64_t *key, uint32_t n, int mode, const uint64_
 static void add_stuck_x(const uint64_t *key, uint32_t n, int mode, int tries, int crash, const char *note)
 {
     if (!n) return;
+    /* a driver thread's abort was contained and this device stopped (vkb_guard_worker_abort): the compiles that were
+     * in flight are crash suspects already (x=1, written by the crash handler), and what this run made of them
+     * afterwards - a cut-off call, fallbacks that never reached the driver - says nothing about them */
+    if (note && vkb_lost_stopped(vkb_srv_current_table())) {
+        static int told;
+        if (!__atomic_exchange_n(&told, 1, __ATOMIC_RELAXED))
+            VKB_WARN("compile watchdog: a pipeline that timed out on a device stopped after a driver thread's abort is not noted as stuck (%s)", note);
+        return;
+    }
     /* the device's cache wedged the driver (a contained crash, then this): not this pipeline's doing, nothing noted
      * (server_pcache.c set the cache aside; the next run builds it as any other) */
     if (note && vkb_pcache_aside(vkb_srv_current_table())) {
@@ -1301,12 +1325,37 @@ static void on_timeout_sig(int sig)
     siglongjmp(a->jb, 1);
 }
 
+/* A driver thread's abort while guarded compiles were in flight (vkb_guard_worker_abort): the devices whose compiles
+ * they were, for the watchdog thread to take as lost and stopped in a normal context (the handler itself does no
+ * such thing: no lock, no thread, no stdio beyond the crash line). */
+#define WORKER_ABORT_DEVS 8
+static volatile uint32_t worker_abort_dev[WORKER_ABORT_DEVS];
+static volatile int worker_abort_n; /* how many of worker_abort_dev are set; 0: nothing pending */
+
+static void worker_abort_settle(void)
+{
+    int n = __atomic_load_n(&worker_abort_n, __ATOMIC_ACQUIRE);
+    if (!n) return;
+    __atomic_store_n(&worker_abort_n, 0, __ATOMIC_RELEASE);
+    if (n > WORKER_ABORT_DEVS) n = WORKER_ABORT_DEVS;
+    for (int i = 0; i < n; i++) {
+        uint32_t id = __atomic_load_n(&worker_abort_dev[i], __ATOMIC_RELAXED);
+        vkb_srv_table *t = id ? vkb_table_get(id) : NULL;
+        if (t) {
+            VKB_ERR("device %u (pid %d): taken as lost and stopped after a driver thread's abort while compiling for it",
+                    id, t->proc ? t->proc->pid : 0);
+            vkb_lost_stop(t, "the driver's shader compiler aborted on one of its own threads while compiling for this device");
+        } else VKB_WARN("a driver thread's abort was contained, but device %u is gone already: nothing to stop", id);
+    }
+}
+
 static void *watch_main(void *arg)
 {
     (void)arg;
     for (;;) {
         struct timespec ts = {0, 250000000};
         nanosleep(&ts, NULL);
+        worker_abort_settle();
         double now = mono_s();
         pthread_mutex_lock(&watch_lock);
         for (int i = 0; i < WATCH_SLOTS; i++) {
@@ -1440,7 +1489,10 @@ static watch_slot *watch_begin(guard_arm *arm, const char *call, uint32_t device
  */
 void vkb_guard_crash_suspects(int sig, const char *lib, int in_call)
 {
-    if (sig != SIGSEGV && sig != SIGBUS && sig != SIGILL && sig != SIGFPE) return;
+    /* An abort (the driver's LLVM compiler calling report_fatal_error, "LLVM ERROR: Cannot select: intrinsic ...")
+     * is the same claim as a SIGSEGV in the compiler: this compile is at fault. Remember it, so the next start
+     * hands it a stand-in instead of dying at the same spot again (MaliBridge#112, DroidDeck#4116). */
+    if (sig != SIGSEGV && sig != SIGBUS && sig != SIGILL && sig != SIGFPE && sig != SIGABRT) return;
     if (!crash_path[0] || guard_off > 0) return;
     if (lib && strstr(lib, "vkbridge")) return;
     pthread_t self = pthread_self();
@@ -1488,6 +1540,67 @@ void vkb_guard_crash_suspects(int sig, const char *lib, int in_call)
                      "gives them the stand-in at once%s (stages %s)\n",
                      marked, again ? "; one asked again after an earlier crash keeps it for good" : "", said);
     vkb_crash_log_raw(msg, k > 0 && k < (int)sizeof(msg) ? (size_t)k : sizeof(msg) - 1);
+}
+
+/*
+ * From the crash handler (server_main.c on_crash), for an abort() the driver raised on one of its OWN threads while
+ * a guarded compile was in flight: the shader compiler's "LLVM ERROR: Cannot select: intrinsic ..." ->
+ * report_fatal_error -> abort() (shapez 2 on a Mali-G925 r49p1 beta, 2026-12-12 and 2026-12-14: the same two
+ * modules, the same frame, at every start; DroidDeck#4116, MaliBridge#112). The arm is per thread, so nothing
+ * could catch it: the server - the session's only Vulkan - died with every program in it.
+ *
+ * What is done here is what a handler may do (plain reads of the slots, open/write/close, atomics, the crash line):
+ *   1. the compiles in flight are written down as crash suspects (vkb_guard_crash_suspects), so the next start
+ *      gives them their stand-in at once;
+ *   2. the devices whose compiles they were are left for the watchdog thread to take as lost and stopped
+ *      (worker_abort_settle): their programs see VK_ERROR_DEVICE_LOST and end, the other programs go on;
+ *   3. the thread is stopped for good inside the handler (vkb_lost_park, server_lost.c: all signals blocked, asleep
+ *      until the lost devices' watchdog lets it die) - the process lives. The call that was waiting for it stays in
+ *      the driver until the compile watchdog interrupts it (its limit); the fallback it then tries is refused at
+ *      once, the device being stopped.
+ *
+ * Returns at once when this is not such an abort (the handler goes on: the process dies as before). While the
+ * thread is parked it does not return; when the watchdog releases it, it returns and the handler lets it die.
+ * VKBRIDGE_WORKER_ABORT=0 (and VKBRIDGE_NO_CRASH_GUARD=1): not contained at all.
+ */
+void vkb_guard_worker_abort(int sig, const void *addr, uintptr_t pc, const char *lib, const char *lib_name, uintptr_t lib_off)
+{
+    if (sig != SIGABRT) return;
+    if (worker_abort_off < 0) guard_env();
+    if (worker_abort_off > 0) return;
+    if (tls_arm) return; /* the calling thread of a guarded call: not contained, as before */
+    char name[17] = "";
+    prctl(PR_GET_NAME, name, 0, 0, 0);
+    name[16] = 0;
+    if (strncmp(name, "mali-", 5) != 0) return; /* the driver's threads; never one of the server's */
+    if (lib && strstr(lib, "vkbridge")) return; /* an abort in our own code is our bug */
+    uint32_t devs[WORKER_ABORT_DEVS];
+    int n = 0, inflight = 0;
+    for (int i = 0; i < WATCH_SLOTS; i++) {
+        if (!slots[i].used) continue;
+        inflight++;
+        uint32_t d = slots[i].device;
+        if (!d) continue; /* vkb_guard_run's own calls (the probe, the BC transcoders): no device */
+        int seen = 0;
+        for (int k = 0; k < n; k++) seen |= devs[k] == d;
+        if (!seen && n < WORKER_ABORT_DEVS) devs[n++] = d;
+    }
+    if (!n) return; /* no guarded compile in flight for a device: not a compile's abort */
+    vkb_guard_crash_suspects(sig, lib, 0);
+    for (int k = 0; k < n; k++) __atomic_store_n(&worker_abort_dev[k], devs[k], __ATOMIC_RELAXED);
+    __atomic_store_n(&worker_abort_n, n, __ATOMIC_RELEASE);
+    char ids[160];
+    int o = 0;
+    ids[0] = 0;
+    for (int k = 0; k < n && o >= 0 && o < (int)sizeof(ids) - 24; k++) o += snprintf(ids + o, sizeof(ids) - (size_t)o, "%s%u", k ? ", " : "", devs[k]);
+    char line[700];
+    int len = snprintf(line, sizeof(line),
+                       "vkbridge-server E driver thread %ld \"%s\" aborted (signal %d, address %p, pc %p %s+0x%lx) while %d guarded compile(s) were "
+                       "in flight on device %s: the thread is stopped and the server goes on; those compiles are crash suspects; that device is "
+                       "taken as lost and stopped, its program ends, the other programs go on\n",
+                       (long)syscall(SYS_gettid), name, sig, addr, (void *)pc, lib_name ? lib_name : "?", (unsigned long)lib_off, inflight, ids);
+    vkb_crash_log_raw(line, len > 0 && len < (int)sizeof(line) ? (size_t)len : sizeof(line) - 1);
+    vkb_lost_park(sig);
 }
 
 /* Before the arm goes out of scope: a signal already on its way finds timed_out unset on the next
@@ -1552,6 +1665,10 @@ __attribute__((noinline)) static VkResult armed_gfx(vkb_guard *g, VkDevice devic
     arm.timed_out = 0;
     watch_slot *volatile w = NULL;
     *timed = 0;
+    if (vkb_lost_stopped(g->t)) { /* stopped while this call was in flight (vkb_guard_worker_abort): not the driver again */
+        for (uint32_t i = 0; out && i < n; i++) out[i] = VK_NULL_HANDLE;
+        return VK_ERROR_DEVICE_LOST;
+    }
     if (sigsetjmp(arm.jb, 1)) {
         double el = w ? mono_s() - w->start : 0;
         watch_end(w);
@@ -1585,6 +1702,7 @@ static VkResult try_fallback(vkb_guard *g, VkDevice device, VkPipelineCache cach
     fb_build b;
     uint32_t ns = 0;
     *timed = 0;
+    if (vkb_lost_stopped(g->t)) return VK_ERROR_DEVICE_LOST; /* a contained abort stopped the device: no fallback compile */
     if (!fb_stages(g, device, info->pStages, info->stageCount, h, mode, &b, &ns)) return VK_ERROR_INITIALIZATION_FAILED;
     VkGraphicsPipelineCreateInfo ci = *info;
     ci.stageCount = ns;
@@ -1781,6 +1899,13 @@ static VkResult gfx_guarded(VkDevice device, VkPipelineCache cache, uint32_t n, 
 {
     vkb_guard *g = find(device);
     if (!g) return VK_ERROR_INITIALIZATION_FAILED;
+    if (vkb_lost_stopped(g->t)) {
+        /* stopped: a driver thread's abort was contained (vkb_guard_worker_abort), or a contained fault's watchdog
+         * stopped it (server_lost.c). Never reached again - the call in flight is cut off by the compile watchdog,
+         * and what it tries next must not enter the driver a second time. */
+        for (uint32_t i = 0; out && i < n; i++) out[i] = VK_NULL_HANDLE;
+        return VK_ERROR_DEVICE_LOST;
+    }
     if (g->poisoned) {
         for (uint32_t i = 0; out && i < n; i++) out[i] = VK_NULL_HANDLE;
         return VK_ERROR_DEVICE_LOST;
@@ -1978,6 +2103,10 @@ __attribute__((noinline)) static VkResult armed_compute(vkb_guard *g, VkDevice d
     arm.timed_out = 0;
     watch_slot *volatile w = NULL;
     *timed = 0;
+    if (vkb_lost_stopped(g->t)) { /* stopped while this call was in flight (vkb_guard_worker_abort): not the driver again */
+        for (uint32_t i = 0; out && i < n; i++) out[i] = VK_NULL_HANDLE;
+        return VK_ERROR_DEVICE_LOST;
+    }
     if (sigsetjmp(arm.jb, 1)) {
         double el = w ? mono_s() - w->start : 0;
         watch_end(w);
@@ -2007,6 +2136,7 @@ static VkResult compute_relaxed(vkb_guard *g, VkDevice device, VkPipelineCache c
     fb_build b;
     uint32_t ns = 0;
     int timed = 0;
+    if (vkb_lost_stopped(g->t)) return VK_ERROR_DEVICE_LOST; /* a contained abort stopped the device: no fallback compile */
     if (!fb_stages(g, device, &info->stage, 1, h, FB_RELAXED, &b, &ns)) return VK_ERROR_INITIALIZATION_FAILED;
     VkComputePipelineCreateInfo ci = *info;
     ci.stage = b.st[0];
@@ -2024,6 +2154,10 @@ static VkResult compute_guarded(VkDevice device, VkPipelineCache cache, uint32_t
 {
     vkb_guard *g = find(device);
     if (!g) return VK_ERROR_INITIALIZATION_FAILED;
+    if (vkb_lost_stopped(g->t)) { /* stopped: see gfx_guarded */
+        for (uint32_t i = 0; out && i < n; i++) out[i] = VK_NULL_HANDLE;
+        return VK_ERROR_DEVICE_LOST;
+    }
     if (g->poisoned) {
         for (uint32_t i = 0; out && i < n; i++) out[i] = VK_NULL_HANDLE;
         return VK_ERROR_DEVICE_LOST;
@@ -2130,6 +2264,10 @@ static VkResult module_guarded(VkDevice device, const VkShaderModuleCreateInfo *
 {
     vkb_guard *g = find(device);
     if (!g) return VK_ERROR_INITIALIZATION_FAILED;
+    if (vkb_lost_stopped(g->t)) { /* stopped: see gfx_guarded */
+        if (out) *out = VK_NULL_HANDLE;
+        return VK_ERROR_DEVICE_LOST;
+    }
     if (g->poisoned) {
         if (out) *out = VK_NULL_HANDLE;
         return VK_ERROR_DEVICE_LOST;

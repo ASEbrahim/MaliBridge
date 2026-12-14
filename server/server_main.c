@@ -115,6 +115,11 @@ static void on_crash(int sig, siginfo_t *si, void *uc)
      * on (server_lost.c). Returns when that does not apply, or when its watchdog lets it die. */
     vkb_lost_fault(sig, si ? si->si_addr : NULL, pc, found ? di.dli_fname : NULL, found ? (lib ? lib + 1 : di.dli_fname) : NULL,
                    found ? (unsigned long)(pc - (uintptr_t)di.dli_fbase) : 0ul);
+    /* A driver thread's abort() while a guarded compile was in flight (server_guard.c): the thread is stopped instead
+     * of taking the server down, its compiles are crash suspects, its device goes lost. Returns when it does not
+     * apply, or when the watchdog let the thread die after all; while the thread is parked it does not return. */
+    vkb_guard_worker_abort(sig, si ? si->si_addr : NULL, pc, found ? di.dli_fname : NULL, found ? (lib ? lib + 1 : di.dli_fname) : NULL,
+                           found ? (unsigned long)(pc - (uintptr_t)di.dli_fbase) : 0ul);
     /* Dying: the pipeline compiles in flight are written down as suspects first, so the next start gives them
      * the stand-in (server_guard.c; a player log: the driver's "mali-compiler" thread, which no arm covers). */
     vkb_guard_crash_suspects(sig, found ? di.dli_fname : NULL, vkb_srv_current_cmd != NULL);
@@ -401,13 +406,15 @@ JNIEXPORT jint JNICALL Java_com_droiddeck_launcher_gpu_VkBridgeNative_nativeStar
         VKB_ERR("in-app server serves %s, asked for %s (or its socket is gone)", jni_socket, sock ? sock : "(none)");
     } else if (jni_state == 0 && sock) {
         jni_state = -1;
-        /* Before the self-test: the startup probe's faults are contained too (server_probe.c).
-         * SIGABRT is left alone: an abort is not a compiler fault worth unwinding, and debuggerd's
-         * tombstone of it is what helps. */
+        /* Before the self-test: the startup probe's faults are contained too (server_probe.c). SIGABRT is caught
+         * as well: an abort on the calling thread is not unwound (it dies with debuggerd's tombstone, as before),
+         * but one on a driver thread while a guarded compile is in flight is contained (server_guard.c
+         * vkb_guard_worker_abort) - the app's process is the server here, and it must survive that. */
         catch_crash(SIGSEGV);
         catch_crash(SIGBUS);
         catch_crash(SIGILL);
         catch_crash(SIGFPE);
+        catch_crash(SIGABRT);
         if (server_init(NULL, cache)) {
             int lfd = listen_on(sock);
             pthread_t t;
