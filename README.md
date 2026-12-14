@@ -58,7 +58,8 @@ It runs on the device's own driver, with no custom GPU driver to install.</p>
 
 > [!IMPORTANT]
 > Get DroidDeck Mali from this page's [Releases](https://github.com/ASEbrahim/MaliBridge/releases). Copies on other sites
-> can be old or changed. Official [DroidDeck](https://github.com/Droid-Deck/DroidDeck) doesn't include MaliBridge.
+> can be old or changed. Official [DroidDeck](https://github.com/Droid-Deck/DroidDeck) also bundles MaliBridge, since 0.7.0
+> (0.8.0085 ships v0.5.6.1).
 
 **[Join the Discord](https://discord.gg/9xC67qTjDq)**: help, news and extras.
 
@@ -133,7 +134,7 @@ ship different driver versions, so a report is still useful.
 | Mali-G925 | Xiaomi Pad 7S Pro (XRing O1) | r49p1 | **Works** | Steam runs |
 | Immortalis-G925 | iQOO Z10 Turbo Plus |  | **Works, with notes** | Skyrim about 61 fps; the on-screen controller did not respond in the menu |
 | Mali-G1-Ultra | Xiaomi 17T Pro (Dimensity 9500) | r54p1 | **Works, with notes** | [Player report](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19149991): 20+ games run (Hollow Knight, Hades, Dead Cells, Celeste); green-square texture artifacts in some games |
-| Mali-G1-Ultra | OPPO Find X9 Pro (Dimensity 9500) | r54p1 | **Works, with notes** | [Player reports](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6312412336): Balatro, Slay the Spire; green-square texture artifacts in some games |
+| Mali-G1-Ultra | OPPO Find X9 Pro (Dimensity 9500) | r54p1 | **Works, with notes** | [Player reports](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6312412336): Balatro, Slay the Spire; green-square texture artifacts in some games. Megabonk about 60 fps on official DroidDeck 0.8.0's MaliBridge. Steam's menus are slow there because Steam's browser composites on the CPU; [DroidDeck moves it to the GPU on Mali-G1](https://github.com/Droid-Deck/DroidDeck/pull/4162) from its next release |
 | Mali-G1-Ultra | Redmi K90 Max (Dimensity 9500) | r54p1 | **Works, with notes** | [Player report](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6330586020): Little Nightmares and II about 10 fps (corrected by the player); Reshaping Creatures 5-9 fps |
 | Mali-G1-Ultra | vivo X300 (Dimensity 9500) | r54p1 | **Works, with notes** | Mad Max steady 60 fps, Hollow Knight about 60 fps; Steam menus are slow |
 | Mali-G1-Ultra | Samsung Galaxy Tab S12+ | r54p1 | **Works, with notes** | Batman: Arkham Asylum runs; in one cutscene lights show through walls |
@@ -285,6 +286,7 @@ are their own readings. They're grouped by GPU, strongest first: open a group to
 | Slay the Spire | Dimensity 9500 phone (G1-Ultra) | [60-70 fps](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6312412336) |
 | Balatro | Dimensity 9500 phone (G1-Ultra) | [about 55 fps](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6312412336) |
 | Megabonk | Xiaomi 17T Pro (Dimensity 9500) | [50-60 fps at the start, dropping as enemies pile up](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19149991) |
+| Megabonk | OPPO Find X9 Pro (Dimensity 9500) | about 60 fps over the first 3 minutes (official DroidDeck 0.8.0); with Steam's frame limit at 45, 88% of frames arrive on an even rhythm, against 41% uncapped at 120 Hz |
 | Portal | Xiaomi 17T Pro (Dimensity 9500) | [50-115 fps, with spikes](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19149991) |
 | Chants of Sennaar | Xiaomi 17T Pro (Dimensity 9500) | [40+ fps](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19149991) |
 | Constance | Xiaomi 17T Pro (Dimensity 9500) | [stable 40 fps; green-square texture artifacts (being looked into)](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19149991) |
