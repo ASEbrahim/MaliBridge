@@ -11,7 +11,7 @@ It runs on the device's own driver, with no custom GPU driver to install.</p>
   <a href="https://discord.gg/9xC67qTjDq"><img alt="Discord" src="https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
   <a href="https://ko-fi.com/asebrahim"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-support-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white"></a>
   <a href="https://www.patreon.com/c/ASEbrahim"><img alt="Patreon" src="https://img.shields.io/badge/Patreon-early%20access-F96854?style=for-the-badge&logo=patreon&logoColor=white"></a>
-  <a href="https://polar.sh/checkout/polar_c_3bSvuiH14GRPv2sjHfzyvnZt86GJt38IAqAAs1QPIoh"><img alt="Alipay / WeChat" src="https://img.shields.io/badge/Alipay%20%2F%20WeChat-early%20access-1677FF?style=for-the-badge&logo=alipay&logoColor=white"></a>
+  <a href="https://buy.polar.sh/polar_cl_AH2mqAKs36GAn5OVsBjyaxKrSxMWu95Z9ua011ZBN5V"><img alt="Alipay / WeChat" src="https://img.shields.io/badge/Alipay%20%2F%20WeChat-early%20access-1677FF?style=for-the-badge&logo=alipay&logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -167,7 +167,7 @@ Logs from your device help a lot (see [Getting help](#getting-help)).
 The [install guide](INSTALL.md) has every step, what you need (Android version, RAM, storage), the
 settings to check, and which games to try first.
 
-**Support me on [Ko-fi](https://ko-fi.com/asebrahim), or get early access (supporter builds before the public release) on [Patreon](https://www.patreon.com/c/ASEbrahim) or [Alipay / WeChat](https://polar.sh/checkout/polar_c_3bSvuiH14GRPv2sjHfzyvnZt86GJt38IAqAAs1QPIoh).** Come say hi on [Discord](https://discord.gg/9xC67qTjDq), and see it running on [YouTube](https://www.youtube.com/@malibridge) and [Bilibili](https://space.bilibili.com/3747573858831484).
+**Support me on [Ko-fi](https://ko-fi.com/asebrahim), or get early access (supporter builds before the public release) on [Patreon](https://www.patreon.com/c/ASEbrahim) or [Alipay / WeChat](https://buy.polar.sh/polar_cl_AH2mqAKs36GAn5OVsBjyaxKrSxMWu95Z9ua011ZBN5V).** Come say hi on [Discord](https://discord.gg/9xC67qTjDq), and see it running on [YouTube](https://www.youtube.com/@malibridge) and [Bilibili](https://space.bilibili.com/3747573858831484).
 
 <a id="status"></a>
 ## Games that run
