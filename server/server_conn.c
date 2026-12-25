@@ -214,6 +214,7 @@ void vkb_proc_cleanup(vkb_srv_proc *p)
             if (t->is_device ? vkb_lost_settle(t) : vkb_lost_stopped(t)) {
                 /* stopped (server_lost.c): a driver thread of it faulted after its loss, a driver fault in its
                  * vkEndCommandBuffer was contained, or the memory fault watchdog ended its program: never touched again */
+                if (t->is_device && vkb_lost_stopped(t)) vkb_guard_device_retire_charge(t);
                 VKB_WARN("process %d exited without destroying %s %u, which is left as it is (it was stopped after a driver fault)",
                          p->pid, t->is_device ? "device" : "instance", t->id);
                 pthread_mutex_lock(&tables_lock);

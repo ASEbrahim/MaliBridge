@@ -5969,6 +5969,7 @@ void vkb_sv_vkGetDeviceQueue(vkb_srv_call *c)
     memset(&pQueue_v, 0, sizeof(pQueue_v));
     VkQueue *pQueue = has_pQueue ? &pQueue_v : NULL;
     if (d->err) { vkb_srv_bad_message(c); return; }
+    if (!device || !c->table || !c->table->is_device || c->table->device != device) { vkb_srv_bad_message(c); return; }
     if (!c->dt->vkGetDeviceQueue) { vkb_srv_missing(c, "vkGetDeviceQueue"); return; }
     c->dt->vkGetDeviceQueue(device, queueFamilyIndex, queueIndex, pQueue);
     vkb_enc_u8(e, pQueue != NULL);
@@ -5996,6 +5997,7 @@ void vkb_sv_vkGetDeviceQueue2(vkb_srv_call *c)
     memset(&pQueue_v, 0, sizeof(pQueue_v));
     VkQueue *pQueue = has_pQueue ? &pQueue_v : NULL;
     if (d->err) { vkb_srv_bad_message(c); return; }
+    if (!device || !c->table || !c->table->is_device || c->table->device != device) { vkb_srv_bad_message(c); return; }
     if (!c->dt->vkGetDeviceQueue2) { vkb_srv_missing(c, "vkGetDeviceQueue2"); return; }
     c->dt->vkGetDeviceQueue2(device, pQueueInfo, pQueue);
     vkb_enc_u8(e, pQueue != NULL);

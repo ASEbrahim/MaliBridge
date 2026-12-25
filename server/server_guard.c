@@ -2835,6 +2835,13 @@ int vkb_guard_mem_faults(const vkb_srv_table *t)
     return g && g->t == t ? __atomic_load_n(&g->mem_crashes, __ATOMIC_RELAXED) : 0;
 }
 
+void vkb_guard_device_retire_charge(vkb_srv_table *t)
+{
+    if (!t || t->id >= MAX_TABLES) return;
+    int was = __atomic_exchange_n(&charged[t->id], 0, __ATOMIC_RELAXED);
+    if (was > 0) __atomic_sub_fetch(&process_crashes, was, __ATOMIC_RELAXED);
+}
+
 void vkb_guard_device_destroy(vkb_srv_table *t)
 {
     if (t->id >= MAX_TABLES) return;
