@@ -3,8 +3,7 @@
 MaliBridge runs inside **DroidDeck Mali**, a version of the DroidDeck app (it runs the Steam client
 and PC games on Android) with MaliBridge built in. Get it from the
 [Releases page](https://github.com/ASEbrahim/MaliBridge/releases/latest). It installs as its own app,
-next to the official DroidDeck if you have it. The current version is v0.5.7. It works with DroidDeck 0.7.11 and includes
-DroidDeck's newer changes up to December 1.
+next to the official DroidDeck if you have it. The current version is v0.5.9, built on DroidDeck 0.9.0.
 
 It runs well on my Galaxy Tab S10+ and S11 Ultra, and players run it on lots of other Mali phones and
 tablets. Not sure about your device? Check the [Does my device work?](README.md#does-my-device-work)
@@ -18,7 +17,9 @@ The app picks a working DroidDeck-Proton for each game by itself. The steps belo
 - An Android phone or tablet with an **Arm Mali GPU** (see the
   [device table](README.md#does-my-device-work)). Snapdragon devices have Adreno GPUs: use the
   official DroidDeck instead.
-- 64-bit Android 8.0 or newer.
+- 64-bit Android 8.0 or newer. Phones with a very old Mali driver (many Huawei phones on Android 10) don't run games yet.
+- Many games should run without developer options on Android 12 and newer. Games with their own launcher (EA, Rockstar,
+  Ubisoft) and some copy-protected ones may still need them.
 - 8 GB of RAM or more. Heavier games need 12 GB or more.
 - About 8-10 GB of free storage before games (the Linux runtime, Steam and Proton), plus your games.
 - A Steam account with the games you want to play.
@@ -28,14 +29,23 @@ The app picks a working DroidDeck-Proton for each game by itself. The steps belo
 1. You can keep the official DroidDeck. DroidDeck Mali installs next to it as a separate app,
    with its own Steam login and games. If you have an older MaliBridge build (before v0.5.1, shown
    as plain "DroidDeck"), you can uninstall it once the new one works.
-2. Download the `DroidDeck-MaliBridge-v0.5.7.apk` file from the newest release and open it. Android asks
+2. Download the `DroidDeck-MaliBridge-v0.5.9.apk` file from the newest release and open it. Android asks
    you to allow installs from your browser or file manager. Allow it.
-3. Open **DroidDeck Mali** and check **Setup**: **Mali bridge** should read **on** (it is on by default in DroidDeck Mali; tap it if it says off).
+3. Open **DroidDeck Mali** and check **Settings > Overview**: **Mali bridge** should read **on** (it is on by default in DroidDeck Mali; tap it if it says off).
    The button is only shown on Mali devices, and only while no session is running.
    Below it, leave **Safe mode: on** for now (see [Safe mode and performance mode](#safe-mode-and-performance-mode)).
 4. Start a **Steam session**. The first start downloads the Linux runtime and the Steam client,
    which takes a few minutes.
 5. Sign in to Steam.
+6. If the app asks to try games without developer options, tap **Try**. If a game has trouble, turn off
+   **Run without proot** in Settings > Performance > Advanced compatibility > Compatibility settings (tap **Open**).
+
+## Updating
+
+1. Save in your games and stop the session.
+2. Install the new APK over the old one, or update from the app's **Updates** page. Don't uninstall the old one, that would
+   delete your games.
+3. Your games, settings and Steam login stay. The first start can take a few minutes.
 
 ## Settings to check
 
@@ -65,14 +75,14 @@ Start with something light. These run well:
 
 | Game | Mali-G720 (Tab S10+) | Mali-G925 (Tab S11 Ultra) |
 |---|---|---|
-| Hollow Knight | Excellent, 87-124 fps | Excellent |
+| Hollow Knight | Excellent, about 50-70 fps | Excellent |
 | Hollow Knight: Silksong | Excellent, 62-66 fps | Excellent, 72-96 fps |
 | Stardew Valley | Excellent, 60 fps | Excellent, 57-62 fps |
 | Risk of Rain Returns | Excellent, 59-60 fps | Excellent, 59-60 fps |
 | Half-Life 2 | Excellent, 59-74 fps | Excellent, 94-103 fps |
-| Celeste | Excellent, 57-59 fps | not tested |
-| Portal | Excellent, 80 fps | not tested |
-| Inscryption | Excellent, 68-83 fps | not tested |
+| Celeste | Excellent, 57-59 fps | Excellent, 60 fps |
+| Portal | Excellent, about 65 fps | Excellent, about 106 fps |
+| Inscryption | Excellent, 68-83 fps | Excellent, 55-57 fps |
 
 The [full list](README.md#games-that-run) has every game I've tested.
 
@@ -84,9 +94,9 @@ A rough guide from my testing, mostly on the Mali-G720. A newer GPU (the G925 ru
 | Group | Games | What to expect |
 |---|---|---|
 | Easy | Stardew Valley, Celeste, Hollow Knight, Hollow Knight: Silksong, Inscryption, Doki Doki Literature Club, Portal, Hades, Cuphead, Dead Cells | Smooth on default settings. Good first tests. |
-| Medium | Half-Life 2, Portal 2, ULTRAKILL, ENDER LILIES, Lethal Company, Skyrim Special Edition, Dark Souls Remastered, Garry's Mod | Playable, about 40-75 fps on the G720, with some drops (Portal 2 dips to around 30). Portal 2 and Half-Life 2 need the compatibility tool set by hand (see above); Skyrim on Medium. Dark Souls Remastered and Garry's Mod so far only on the G925 (about 54 and 82-104 fps). |
+| Medium | Half-Life 2, Portal 2, ULTRAKILL, ENDER LILIES, Lethal Company, Skyrim Special Edition, Dark Souls Remastered, Garry's Mod | Playable, about 40-75 fps on the G720, with some drops (Portal 2 dips to around 30). Portal 2 and Half-Life 2 need the compatibility tool set by hand (see above); Skyrim on Medium. Garry's Mod runs at about 49-54 fps on the G720 and 82-104 on the G925. Dark Souls Remastered was played only on the G925 so far (about 54 fps). |
 | Hard | Subnautica, Risk of Rain 2 | Run, about 20-30 fps on the G720. Lower the resolution if needed; 12 GB of RAM or more helps. |
-| Very hard | The Witcher 3 (DX12), Stray, Deep Rock Galactic, Elden Ring | Start, but run slowly on the G720. On the G925, Deep Rock Galactic runs at about 60-95 fps in missions, Stray at 25-55 (with plain colour grading, see the README) and Elden Ring at about 25 fps fighting Margit. |
+| Very hard | The Witcher 3 (DX12), Stray, Deep Rock Galactic, Elden Ring | Start, but run slowly on the G720. On the G925, Deep Rock Galactic runs at about 60-95 fps in missions, Stray at 35-60 and Elden Ring at 18-27 fps. |
 
 The README's games table has the measured frame rates for each game.
 
@@ -99,22 +109,18 @@ cache, so the first run stutters less. Skipping it is fine too.
 
 The bridge has two modes, switched with **Safe mode** under the Mali bridge button:
 
-- **Safe mode: on** (the default) is the most compatible. Wherever the bridge has not confirmed
-  that your GPU and driver handle something correctly, it uses its own workaround. Start here,
-  especially on a device that isn't marked "works well" in the [device table](README.md#does-my-device-work).
-- **Safe mode: off** is performance mode. It uses the driver's own paths wherever the bridge's
-  start-up checks passed on your GPU, and gives a slow shader compile 20 s instead of 10 s before
-  the bridge steps in.
+- **Safe mode: on** (the default) is the most compatible. Start here,
+  especially on a device that isn't marked "Works" in the [device table](README.md#does-my-device-work).
+- **Safe mode: off** is performance mode. It can be a bit faster on some devices.
 
-On my two tablets the difference was small: 0-2% in most games I measured (the README has the
-numbers). Safe mode matters most on GPUs I haven't tested. The switch applies from the next
+On my two tablets the difference was small: 0-2% in most games I measured. Safe mode matters most on GPUs I haven't tested. The switch applies from the next
 session, and the session logs say which mode was used. If a game misbehaves in performance mode,
 try it in safe mode before reporting it, and say which mode you used.
 
 ## If something goes wrong
 
 Let the game close, then tap **Stop** in the side menu. Then tap **Send logs to MaliBridge** (in
-**Setup > Diagnostics**, on the session's end screen, or in the side menu). It gives you a short code
+**Settings > Overview**, on the session's end screen, or in the side menu). It gives you a short code
 like `ML-7F3K`. Stopping the session first matters: if Android closed the game because it ran out of
 memory, that is only written to the logs when the session ends. Launch the game once per session, so
 the logs show a single attempt. Post the code in **#help** on [Discord](https://discord.gg/9xC67qTjDq)
@@ -124,10 +130,8 @@ or in a [GitHub issue](https://github.com/ASEbrahim/MaliBridge/issues) and inclu
 - what you did and what happened, for example "Steam never appeared" or "the game closed
   right after starting".
 
-The logs include the bridge's start-up self-test (`== vkbridge:` lines). On a working device it
-ends with `OK: 13 of 13 checks passed`. They also include `malibridge-report.md`, a summary of the
-session: your GPU and driver, the mode, the result of each start-up check, and the warnings and
-slow shader compiles per game. The app tells you what is sent before you agree.
+The logs include `malibridge-report.md`, a summary of the session: your GPU and driver, the mode, the
+games you ran and their warnings. The app tells you what is sent before you agree.
 
 ## FAQ
 
@@ -142,7 +146,8 @@ shows the GPU too. Then look up the chip in the
 [Does my device work?](README.md#does-my-device-work) table. It runs well on the Galaxy Tab S10+ and
 S11 Ultra and on lots of other Mali devices; how well depends on the GPU and its driver, so try it
 and send logs if something doesn't work (see "If something goes wrong"). Snapdragon chips have Adreno GPUs, which the
-official DroidDeck supports; recent Exynos chips (Xclipse) and the Pixel 10 (PowerVR) are not Mali.
+official DroidDeck supports; the Pixel 10 and 11 (PowerVR) and
+some Samsung phones with Xclipse GPUs aren't Mali. They run games too, but that's early.
 
 **How much storage does it need?**
 Plan on about **8-10 GB before any games**: the Linux runtime (about 5 GB), the Steam client
@@ -171,8 +176,8 @@ Check the compatibility tool first (the question above). If that is right, stop 
 send the logs. The logs show whether the game reached the GPU at all.
 
 **Steam stays on "Waiting for Steam's first frame".**
-Stop the session and send the logs. The self-test lines (`== vkbridge:`) usually show what is
-missing on your device.
+Stop the session and send the logs. They usually show what is missing on your
+device.
 
 **Does it work in other apps?**
 No. MaliBridge is built into DroidDeck Mali from the Releases page.
@@ -195,7 +200,7 @@ and licensed under GPL-3.0-or-later; any reuse of the code must follow that lice
 | Device | GPU | Status |
 |---|---|---|
 | Samsung Galaxy Tab S10+ | Immortalis-G720 MC12 (Dimensity 9300+), driver r44p1 | tested in depth: works well |
-| Samsung Galaxy Tab S11 Ultra | Immortalis-G925 MC12 (Dimensity 9400), driver r49p1, Android 16 | tested in depth: works well; games run 1.4-2x faster than on the S10+ |
+| Samsung Galaxy Tab S11 Ultra | Immortalis-G925 MC12 (Dimensity 9400+), driver r49p1, Android 16 | tested in depth: works well; games run 1.4-2x faster than on the S10+ |
 
 For other chips, see the [device table](README.md#does-my-device-work) and the players' results on
 [MaliBridge.com](https://malibridge.com/). Reports from any Mali GPU are very welcome.
