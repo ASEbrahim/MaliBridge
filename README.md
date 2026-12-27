@@ -581,7 +581,7 @@ myself where I did, and from the frame rate otherwise: from about 18 fps kinda p
 | The Witcher 3 (DX12) | **Barely runs**, long GPU stalls while loading | **Playable**, about 28-30 fps (about 29 in White Orchard with my settings); it no longer freezes in the cutscene before the menu (v0.5.6), and no more gray water or 40 s freeze since v0.5.8 |
 | Lies of P | not tested | **Very playable**, about 28 to 34 fps (720p); the black screen while loading in DirectX 12 should be gone since v0.5.7, and it uses about 1.2 GB less memory since v0.5.8 |
 | Overwatch 2 | **Very playable**, about 40-60 fps, sometimes higher, with FSR 1.1 at 100% sharpness (see known issues) | not tested |
-| Forza Horizon 4 | **Excellent**, about 60 fps in players' logs | **Excellent**, about 70 fps in players' logs; it can still crash |
+| Forza Horizon 4 | **Not rated yet**: it starts, fps while driving not measured yet | **Not rated yet**: it starts, fps while driving not measured yet; it can still crash |
 | Call of Duty: Black Ops III | **Very playable**, about 27 fps in players' logs; it starts by itself since v0.5.8 | not tested |
 | Devil May Cry 5 | not tested | **Very playable**, median 45 fps over 7 minutes of play; the flickering building is fixed in v0.5.6 |
 | Monster Hunter Rise | not tested | **Playable**, about 30 fps in players' logs |
