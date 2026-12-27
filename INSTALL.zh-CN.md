@@ -89,7 +89,7 @@ README 的游戏表格里有每个游戏实测的帧数。
 
 ## 出现问题时
 
-让游戏关闭，然后在侧边菜单点**停止**。再点**将日志发送给 MaliBridge**（在**配置 > 概览**、会话结束画面或侧边菜单里）。它会给你一个短代码，例如 `ML-7F3K`。先停止会话很重要：如果安卓因为内存不足关掉了游戏，只有会话结束时才会写进日志。每次会话只启动一次游戏，这样日志里只会有一次尝试。把代码贴到 [Discord](https://discord.gg/9xC67qTjDq) 的 **#help** 频道或 [GitHub issue](https://github.com/ASEbrahim/MaliBridge/issues) 里，并写上：
+让游戏关闭，然后在侧边菜单点**停止**。再点**将日志发送给 MaliBridge**（在**配置 > 概览**、会话结束画面或侧边菜单里）。它会给你一个短代码，例如 `ML-XXXX`。先停止会话很重要：如果安卓因为内存不足关掉了游戏，只有会话结束时才会写进日志。每次会话只启动一次游戏，这样日志里只会有一次尝试。把代码贴到 [Discord](https://discord.gg/9xC67qTjDq) 的 **#help** 频道或 [GitHub issue](https://github.com/ASEbrahim/MaliBridge/issues) 里，并写上：
 
 - 你的设备型号，以及
 - 你做了什么、发生了什么，比如“Steam 一直没出现”或“游戏一启动就关闭”。

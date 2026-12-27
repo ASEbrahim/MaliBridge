@@ -981,7 +981,7 @@ Close the game, tap **Send logs to MaliBridge** and post the code in **#help** o
 
 **Send logs to MaliBridge.** Let the game close, tap **Stop** in the side menu,
 then tap **Send logs to MaliBridge** (in **Settings > Overview**, on the session's end screen, or in
-the side menu). It gives you a short code like `ML-7F3K`: post it in **#help** on Discord or in a
+the side menu). It gives you a short code like `ML-XXXX`: post it in **#help** on Discord or in a
 [GitHub issue](https://github.com/ASEbrahim/MaliBridge/issues). What it sends, as the app says before
 you agree: your device model, the names of the games you ran, and the session's logs. Account names,
 passwords and tokens are removed first. The logs are kept for 90 days and only the developer sees

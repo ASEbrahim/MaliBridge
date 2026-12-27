@@ -917,7 +917,7 @@ Mali-G71、G72 和 G51 的手机也有人试过，但我还没看到有游戏在
 **将日志发送给 MaliBridge（Send logs to MaliBridge）。**
 
 1. 让游戏关闭，然后在侧边菜单点 **停止**（Stop）。
-2. 点 **将日志发送给 MaliBridge**（在 **配置 > 概览**、会话结束画面或侧边菜单里）。它会给你一个短代码，例如 `ML-7F3K`。
+2. 点 **将日志发送给 MaliBridge**（在 **配置 > 概览**、会话结束画面或侧边菜单里）。它会给你一个短代码，例如 `ML-XXXX`。
 3. 把代码贴到 Discord 的 **#help** 频道或 [GitHub Issues](https://github.com/ASEbrahim/MaliBridge/issues) 里。
 
 上传的内容（同意前应用会这样说明）：你的设备型号、你运行过的游戏名称，以及这次会话的日志。账户名、密码和令牌会先被移除。日志保存 90 天，只有开发者能看到。

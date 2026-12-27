@@ -121,7 +121,7 @@ try it in safe mode before reporting it, and say which mode you used.
 
 Let the game close, then tap **Stop** in the side menu. Then tap **Send logs to MaliBridge** (in
 **Settings > Overview**, on the session's end screen, or in the side menu). It gives you a short code
-like `ML-7F3K`. Stopping the session first matters: if Android closed the game because it ran out of
+like `ML-XXXX`. Stopping the session first matters: if Android closed the game because it ran out of
 memory, that is only written to the logs when the session ends. Launch the game once per session, so
 the logs show a single attempt. Post the code in **#help** on [Discord](https://discord.gg/9xC67qTjDq)
 or in a [GitHub issue](https://github.com/ASEbrahim/MaliBridge/issues) and include:
