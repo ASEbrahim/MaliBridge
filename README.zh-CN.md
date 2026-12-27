@@ -441,11 +441,11 @@ ZeroFG 的作者是 hy300leosquizz 和 ZeroFG 贡献者，去 [GitHub](https://g
 |---|---|---|---|
 | Mali-G2-Ultra | 玄戒 O3、最新的天玑 | 3 | 120 多款游戏；《杀戮尖塔 2》约 43 fps，《女神异闻录 4 黄金版》60 |
 | Mali-G1-Ultra | 天玑 9500 | 25 | 190 款游戏；《丝之歌》约 80 fps，《空洞骑士》约 65，《女神异闻录 5 皇家版》约 55 |
-| Mali-G925 / Immortalis | 天玑 9400、9400+、玄戒 O1 | 37 | 460 多款游戏；《极限竞速：地平线 4》约 70 fps，《丝之歌》约 70，《求生之路 2》约 45 |
+| Mali-G925 / Immortalis | 天玑 9400、9400+、玄戒 O1 | 37 | 460 多款游戏；《丝之歌》约 70 fps，《求生之路 2》约 45 |
 | Mali-G720 / Immortalis | 天玑 9300、8400、8500 | 40 | 300 多款游戏；《空洞骑士》约 57 fps，《守望先锋 2》约 40，《使命召唤：黑色行动 III》约 27 |
 | Mali-G715 / Immortalis | 天玑 9200、Tensor G3 和 G4（Pixel 8、9、10a） | 16 | 80 多款游戏；Hades 约 80 fps，Portal 约 65，Portal 2 约 50 |
 | Mali-G710 | 天玑 9000、Tensor G2（Pixel 7） | 6 | 13 款游戏；RimWorld 约 12-18 fps |
-| Mali-G615 | 天玑 8300、8350、7300、7400 | 34 | 130 多款游戏；Portal 2 约 54 fps，《丝之歌》约 45，《生化危机 2》约 30 |
+| Mali-G615 | 天玑 8300、8350、7300、7400 | 34 | 130 多款游戏；Portal 2 约 54 fps，《丝之歌》约 45，《生化危机 2》约 21 |
 | Mali-G610 | 天玑 8000、8100、7200 | 17 | 48 款游戏；《军团要塞 2》约 49 fps，《空洞骑士》约 31 |
 | Mali-G625 | 天玑 7500 级别 | 1 | Limbus Company 和《星露谷物语》约 30 fps |
 | Mali-G68 | Exynos 1280 和 1380、天玑 1080 | 11 | 25 款游戏；《半条命》约 48 fps，Garry's Mod 约 25 |
@@ -454,7 +454,7 @@ ZeroFG 的作者是 hy300leosquizz 和 ZeroFG 贡献者，去 [GitHub](https://g
 | Mali-G76 | 麒麟 990 | 3 | 《星露谷物语》约 45 fps |
 | Mali-G57 | Helio G99、天玑 6000 系列、紫光展锐 T820 | 24 | 50 多款游戏；《以撒的结合》约 59 fps，《辐射：新维加斯》约 36 |
 | Mali-G52 | Helio G80 级别 | 2 | 《以撒的结合》约 54 fps，Downwell 约 57 |
-| PowerVR D 系列 | Tensor G5（Pixel 10 系列） | 4 | 14 款游戏；《奥日与黑暗森林》约 58 fps，《生化危机 3》约 33 |
+| PowerVR D 系列 | Tensor G5（Pixel 10 系列） | 4 | 14 款游戏；《奥日与黑暗森林》约 58 fps |
 | PowerVR C 系列 | Pixel 11 | 1 | 《正当防卫 2》约 35 fps |
 | 三星 Xclipse 540 和 960 | Exynos 1580 和 2600 | 3 | 《杀戮尖塔 2》约 62 fps，《空洞骑士》约 56 |
 | 华为 Maleoon 910 和 920 | 麒麟 9000S 及更新 | 还没有 | 目前还不能用。日志很有帮助 |

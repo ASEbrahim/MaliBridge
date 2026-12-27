@@ -441,11 +441,11 @@ GPU too.
 |---|---|---|---|
 | Mali-G2-Ultra | XRing O3, newest Dimensity | 3 | 120+ games; Slay the Spire 2 about 43 fps, Persona 4 Golden 60 |
 | Mali-G1-Ultra | Dimensity 9500 | 25 | 190 games; Silksong about 80 fps, Hollow Knight about 65, Persona 5 Royal about 55 |
-| Mali-G925 / Immortalis | Dimensity 9400, 9400+, XRing O1 | 37 | 460+ games; Forza Horizon 4 about 70 fps, Silksong about 70, Left 4 Dead 2 about 45 |
+| Mali-G925 / Immortalis | Dimensity 9400, 9400+, XRing O1 | 37 | 460+ games; Silksong about 70 fps, Left 4 Dead 2 about 45 |
 | Mali-G720 / Immortalis | Dimensity 9300, 8400, 8500 | 40 | 300+ games; Hollow Knight about 57 fps, Overwatch 2 about 40, Black Ops III about 27 |
 | Mali-G715 / Immortalis | Dimensity 9200, Tensor G3 and G4 (Pixel 8, 9, 10a) | 16 | 80+ games; Hades about 80 fps, Portal about 65, Portal 2 about 50 |
 | Mali-G710 | Dimensity 9000, Tensor G2 (Pixel 7) | 6 | 13 games; RimWorld about 12-18 fps |
-| Mali-G615 | Dimensity 8300, 8350, 7300, 7400 | 34 | 130+ games; Portal 2 about 54 fps, Silksong about 45, Resident Evil 2 about 30 |
+| Mali-G615 | Dimensity 8300, 8350, 7300, 7400 | 34 | 130+ games; Portal 2 about 54 fps, Silksong about 45, Resident Evil 2 about 21 |
 | Mali-G610 | Dimensity 8000, 8100, 7200 | 17 | 48 games; Team Fortress 2 about 49 fps, Hollow Knight about 31 |
 | Mali-G625 | Dimensity 7500 class | 1 | Limbus Company and Stardew Valley about 30 fps |
 | Mali-G68 | Exynos 1280 and 1380, Dimensity 1080 | 11 | 25 games; Half-Life about 48 fps, Garry's Mod about 25 |
@@ -454,7 +454,7 @@ GPU too.
 | Mali-G76 | Kirin 990 | 3 | Stardew Valley about 45 fps |
 | Mali-G57 | Helio G99, Dimensity 6000 series, Unisoc T820 | 24 | 50+ games; The Binding of Isaac about 59 fps, Fallout: New Vegas about 36 |
 | Mali-G52 | Helio G80 class | 2 | The Binding of Isaac about 54 fps, Downwell about 57 |
-| PowerVR D-Series | Tensor G5 (Pixel 10 family) | 4 | 14 games; Ori and the Blind Forest about 58 fps, Resident Evil 3 about 33 |
+| PowerVR D-Series | Tensor G5 (Pixel 10 family) | 4 | 14 games; Ori and the Blind Forest about 58 fps |
 | PowerVR C-Series | Pixel 11 | 1 | Just Cause 2 about 35 fps |
 | Samsung Xclipse 540 and 960 | Exynos 1580 and 2600 | 3 | Slay the Spire 2 about 62 fps, Hollow Knight about 56 |
 | Huawei Maleoon 910 and 920 | Kirin 9000S and newer | none yet | Not working yet. Logs help a lot |
