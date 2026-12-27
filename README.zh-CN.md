@@ -444,7 +444,7 @@ ZeroFG 的作者是 hy300leosquizz 和 ZeroFG 贡献者，去 [GitHub](https://g
 | Mali-G925 / Immortalis | 天玑 9400、9400+、玄戒 O1 | 37 | 460 多款游戏；《极限竞速：地平线 4》约 70 fps，《丝之歌》约 70，《求生之路 2》约 45 |
 | Mali-G720 / Immortalis | 天玑 9300、8400、8500 | 40 | 300 多款游戏；《空洞骑士》约 57 fps，《守望先锋 2》约 40，《使命召唤：黑色行动 III》约 27 |
 | Mali-G715 / Immortalis | 天玑 9200、Tensor G3 和 G4（Pixel 8、9、10a） | 16 | 80 多款游戏；Hades 约 80 fps，Portal 约 65，Portal 2 约 50 |
-| Mali-G710 | 天玑 9000、Tensor G2（Pixel 7） | 6 | 13 款游戏；RimWorld 约 58 fps |
+| Mali-G710 | 天玑 9000、Tensor G2（Pixel 7） | 6 | 13 款游戏；RimWorld 约 12-18 fps |
 | Mali-G615 | 天玑 8300、8350、7300、7400 | 34 | 130 多款游戏；Portal 2 约 54 fps，《丝之歌》约 45，《生化危机 2》约 30 |
 | Mali-G610 | 天玑 8000、8100、7200 | 17 | 48 款游戏；《军团要塞 2》约 49 fps，《空洞骑士》约 31 |
 | Mali-G625 | 天玑 7500 级别 | 1 | Limbus Company 和《星露谷物语》约 30 fps |
@@ -492,7 +492,7 @@ Mali-G71、G72 和 G51 的手机也有人试过，但我还没看到有游戏在
 | Mali-G615 | 天玑 8350 手机 |  | **可用** | [玩家反馈](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6322050101)：《Rivals of Aether》约 55 fps |
 | Mali-G615 | 小米手机（G615 MC2） | r44p1 | **可用** | 《最终幻想 Resonance》约 46 fps |
 | Mali-G615 | Infinix 手机（G615 MC6，11.5 GB 内存） | r44p1 | **可用，有说明** | 《铁拳7》9-30 fps；手机的可用内存不足 |
-| Mali-G710 | 一加 Ace 2V（天玑 9000） | r32p1 | **可用，有说明** | [玩家反馈](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6335790759)：《RimWorld》能玩 1-2 小时；《半条命2》能启动。需要手动选择 DXVK 1.10.3 |
+| Mali-G710 | 一加 Ace 2V（天玑 9000） | r32p1 | **可用，有说明** | [玩家反馈](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6335790759)：《RimWorld》玩了 1-2 小时后崩溃（10 月）；《半条命2》能启动。需要手动选择 DXVK 1.10.3 |
 | Immortalis-G715 | 小米 13T Pro（天玑 9200+） | r38p1 | **可用，有说明** | [玩家反馈](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19352669)：《死亡细胞》39-47 fps，《BALL x PIT》约 35 fps，《哈迪斯》约 17 fps；Steam 菜单 20-25 fps |
 | Immortalis-G715 | vivo X90s（天玑 9200+） | r38p1 | **可用，有说明** | [玩家反馈](https://github.com/ASEbrahim/MaliBridge/issues/51#issuecomment-6571868319)：从 v0.5.5 开始 Steam 不再黑屏；可以玩，但有点卡 |
 | Immortalis-G715 | Pixel 8 / 8 Pro（Tensor G3） | r54 | **可用** | [玩家反馈](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6306332804)：《茶杯头》60-100 fps，《哈迪斯》30-60 fps，《冤罪杀机》15-25 fps |
@@ -785,7 +785,7 @@ Mali-G71、G72 和 G51 的手机也有人试过，但我还没看到有游戏在
 | 游戏 | 设备（GPU） | 结果 |
 |---|---|---|
 | Half-Life 2 | 一加，天玑 9000（G710） | [手动选择 DXVK 1.10.3 后可以启动](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6307774367) |
-| RimWorld | 一加 Ace 2V（G710） | [用 DXVK 1.10.3 玩了 1-2 小时](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6335790759) |
+| RimWorld | 一加 Ace 2V（G710） | [用 DXVK 1.10.3 玩了 1-2 小时后崩溃（10 月）](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6335790759) |
 
 </details>
 

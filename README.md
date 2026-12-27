@@ -444,7 +444,7 @@ GPU too.
 | Mali-G925 / Immortalis | Dimensity 9400, 9400+, XRing O1 | 37 | 460+ games; Forza Horizon 4 about 70 fps, Silksong about 70, Left 4 Dead 2 about 45 |
 | Mali-G720 / Immortalis | Dimensity 9300, 8400, 8500 | 40 | 300+ games; Hollow Knight about 57 fps, Overwatch 2 about 40, Black Ops III about 27 |
 | Mali-G715 / Immortalis | Dimensity 9200, Tensor G3 and G4 (Pixel 8, 9, 10a) | 16 | 80+ games; Hades about 80 fps, Portal about 65, Portal 2 about 50 |
-| Mali-G710 | Dimensity 9000, Tensor G2 (Pixel 7) | 6 | 13 games; RimWorld about 58 fps |
+| Mali-G710 | Dimensity 9000, Tensor G2 (Pixel 7) | 6 | 13 games; RimWorld about 12-18 fps |
 | Mali-G615 | Dimensity 8300, 8350, 7300, 7400 | 34 | 130+ games; Portal 2 about 54 fps, Silksong about 45, Resident Evil 2 about 30 |
 | Mali-G610 | Dimensity 8000, 8100, 7200 | 17 | 48 games; Team Fortress 2 about 49 fps, Hollow Knight about 31 |
 | Mali-G625 | Dimensity 7500 class | 1 | Limbus Company and Stardew Valley about 30 fps |
@@ -494,7 +494,7 @@ ship different driver versions, so a report is still useful.
 | Mali-G615 | Dimensity 8350 phone |  | **Works** | [Player report](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6322050101): Rivals of Aether about 55 fps |
 | Mali-G615 | Xiaomi phone (G615 MC2) | r44p1 | **Works** | Final Fantasy Resonance about 46 fps |
 | Mali-G615 | Infinix phone (G615 MC6, 11.5 GB RAM) | r44p1 | **Works, with notes** | Tekken 7 9-30 fps; the phone ran out of free memory |
-| Mali-G710 | OnePlus Ace 2V (Dimensity 9000) | r32p1 | **Works, with notes** | [Player report](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6335790759): RimWorld plays for 1-2 hours; Half-Life 2 starts. Needs DXVK 1.10.3 picked by hand |
+| Mali-G710 | OnePlus Ace 2V (Dimensity 9000) | r32p1 | **Works, with notes** | [Player report](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6335790759): RimWorld played for 1-2 hours before it crashed (October); Half-Life 2 starts. Needs DXVK 1.10.3 picked by hand |
 | Immortalis-G715 | Xiaomi 13T Pro (Dimensity 9200+) | r38p1 | **Works, with notes** | [Player report](https://github.com/ASEbrahim/MaliBridge/discussions/2#discussioncomment-19352669): Dead Cells 39-47 fps, BALL x PIT about 35 fps, Hades about 17 fps; Steam's menus 20-25 fps |
 | Immortalis-G715 | vivo X90s (Dimensity 9200+) | r38p1 | **Works, with notes** | [Player report](https://github.com/ASEbrahim/MaliBridge/issues/51#issuecomment-6571868319): Steam's black screen is gone since v0.5.5; playable but a bit laggy |
 | Immortalis-G715 | Pixel 8 / 8 Pro (Tensor G3) | r54 | **Works** | [Player reports](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6306332804): Cuphead 60-100 fps, Hades 30-60, Dishonored 15-25 |
@@ -811,7 +811,7 @@ and SOMA closes when its first load ends.
 | Game | Device (GPU) | Result |
 |---|---|---|
 | Half-Life 2 | OnePlus, Dimensity 9000 (G710) | [starts with DXVK 1.10.3 picked by hand](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6307774367) |
-| RimWorld | OnePlus Ace 2V (G710) | [plays for 1-2 hours with DXVK 1.10.3](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6335790759) |
+| RimWorld | OnePlus Ace 2V (G710) | [played for 1-2 hours with DXVK 1.10.3 before it crashed (October)](https://github.com/Droid-Deck/DroidDeck/issues/218#issuecomment-6335790759) |
 
 </details>
 
