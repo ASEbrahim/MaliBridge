@@ -1,10 +1,10 @@
 # 安装 MaliBridge
 
-MaliBridge 运行在 **DroidDeck Mali** 里，这是内置了 MaliBridge 的 DroidDeck 版本（DroidDeck 是在安卓上运行 Steam 客户端和 PC 游戏的应用）。请从 [Releases 页面](https://github.com/ASEbrahim/MaliBridge/releases/latest)下载。它会作为单独的应用安装，如果你有官方 DroidDeck，两个可以同时存在。当前版本是 v0.5.9，基于 DroidDeck 0.9.0。
+MaliBridge 运行在 **DroidDeck Mali** 里，这是内置了 MaliBridge 的 DroidDeck 版本（DroidDeck 是在安卓上运行 Steam 客户端和 PC 游戏的应用）。请从 [Releases 页面](https://github.com/ASEbrahim/MaliBridge/releases/latest)下载。它会作为单独的应用安装，如果你有官方 DroidDeck，两个可以同时存在。当前版本是 v0.5.9.1，基于 DroidDeck 0.9.0。
 
 它在我的 Galaxy Tab S10+ 和 S11 Ultra 上运行得很好，玩家也在很多其他 Mali 手机和平板上使用它。不确定你的设备行不行？看看[我的设备能用吗？](README.zh-CN.md#我的设备能用吗)里的表格和 [MaliBridge.com](https://malibridge.com/) 上的结果。
 
-**简单来说：** 安装，启动 Steam 会话（Mali 桥接默认开启），然后启动游戏。应用会为每个游戏自己选一个能用的 DroidDeck-Proton。下面的步骤有详细说明。
+**简单来说：** 安装，启动 Steam 会话（Mali 桥接默认开启），然后启动游戏。应用会为每个游戏自己选一个 Proton。下面的步骤有详细说明。
 
 ## 你需要什么
 
@@ -18,10 +18,10 @@ MaliBridge 运行在 **DroidDeck Mali** 里，这是内置了 MaliBridge 的 Dro
 ## 安装
 
 1. 你可以保留官方 DroidDeck。DroidDeck Mali 会作为单独的应用装在它旁边，有自己的 Steam 登录和游戏。如果你有较旧的 MaliBridge 版本（v0.5.1 之前，名称只显示 “DroidDeck”），等新版本能正常使用后就可以卸载它。
-2. 从最新版本下载 `DroidDeck-MaliBridge-v0.5.9.apk` 并打开。安卓会让你允许浏览器或文件管理器安装应用，请允许。
+2. 从最新版本下载 `DroidDeck-MaliBridge-v0.5.9.1.apk` 并打开。安卓会让你允许浏览器或文件管理器安装应用，请允许。
 3. 打开 **DroidDeck Mali**，查看 **配置 > 概览**：**Mali 桥接**应该显示**开**（在 DroidDeck Mali 里默认开启，如果显示关就点一下）。这个按钮只在 Mali 设备上显示，而且只在没有会话运行时显示。它下面的**安全模式：开**先保持不变（见[安全模式和性能模式](#安全模式和性能模式)）。
-4. 启动 **Steam 会话**。第一次启动会下载 Linux 运行环境和 Steam 客户端，需要几分钟。
-5. 登录 Steam。
+4. 启动 **Steam 会话**。第一次启动应该会下载 Linux 运行环境、DroidDeck 的 Proton（约 630 MB）和 Steam，需要几分钟。请保持应用打开。如果可用空间不到 10 GB，或者正在使用移动数据，应用会先问你。
+5. 登录 Steam。如果 Steam 询问是否安装 Proton，每次询问时都请点**安装**，并等到 Steam 重启。之后应该就能开始游戏。
 6. 如果应用问要不要试试不用开发者选项，点**试试**。如果某个游戏有问题，就在 配置 > 性能 > 高级兼容性 > 兼容性设置（点**打开**）里关掉**不使用 proot 运行**。
 
 ## 更新
@@ -30,10 +30,12 @@ MaliBridge 运行在 **DroidDeck Mali** 里，这是内置了 MaliBridge 的 Dro
 2. 把新的 APK 直接安装在旧版本上，或者在应用的**更新**页面升级。不要卸载旧版本，那样会删掉你的游戏。
 3. 你的游戏、设置和 Steam 登录都会保留。第一次启动可能要几分钟。
 
+**设置过程中卡住了？** 直接覆盖安装 v0.5.9.1，再点一次**游玩 Steam**。如果可用空间不到 10 GB，应用会先提醒你。你觉得没问题的话，就点**仍然游玩**。
+
 ## 要检查的设置
 
-- **兼容性工具。** 应用会为每个游戏自己选一个能用的 DroidDeck-Proton。如果你在 Steam 里自己选了一个（游戏的 属性 → 兼容性），会保留你的选择。列表里也有 Valve 官方的 “Proton (ARM64)” 和 “Steam Linux Runtime”，但它们在 DroidDeck 里无法启动：它们需要安卓不允许的沙盒。
-- **同时有 Linux 版本的游戏**（《传送门 2》、《半条命 2》等）：如果 Steam 选了 Linux 版本，它在这里还不能启动。请像上面那样，手动给它们选一个 DroidDeck-Proton。
+- **兼容性工具。** 应用会为每个游戏自己选一个 Proton。如果你在 Steam 里自己选了一个（游戏的 属性 → 兼容性），会保留你的选择。如果你还没有 DroidDeck 的 Proton，应用应该会自动下载它（约 630 MB）。如果下载不成功，应用会使用 Valve 的 Proton。如果你已经有 DroidDeck 的，请保留它。请只选带“(兼容)”标记的条目，例如 “Proton Experimental ARM64 (兼容)”。没有标记的 Valve 条目和 “Steam Linux Runtime” 在这里无法启动。
+- **同时有 Linux 版本的游戏**（《传送门 2》、《半条命 2》等）：如果 Steam 选了 Linux 版本，它在这里可能无法启动。请像上面那样，手动给它们选一个带“(兼容)”标记的 Proton。
 - **游戏内的画质设置。** 表格里的大多数游戏都用默认设置运行。我改过的有：
 
   | 游戏 | 设置 |
@@ -114,7 +116,7 @@ README 的游戏表格里有每个游戏实测的帧数。
 那是用另一个密钥签名的 DroidDeck Mali（早期版本，或者来自别处的版本）。请卸载 DroidDeck Mali（不是官方 DroidDeck）再重新安装。这会删掉 DroidDeck Mali 的 Steam 登录和游戏。v0.5.1 之前的版本只显示为 “DroidDeck”，已经不需要了，可以卸载。之后的 MaliBridge 版本可以像平常一样互相覆盖安装。
 
 **我该选哪个 Proton？**
-不用选：应用会为每个游戏自己选一个能用的 DroidDeck-Proton。Valve 官方的 “Proton (ARM64)” 和 “Steam Linux Runtime” 在 DroidDeck 里无法启动。同时有 Linux 版本的游戏（《传送门 2》、《半条命 2》等），如果 Steam 选了 Linux 版本，请手动选一个 DroidDeck-Proton。
+不用选，应用会为每个游戏自己选一个。如果你还是想自己选，请选带“(兼容)”标记的条目。同时有 Linux 版本的游戏（《传送门 2》、《半条命 2》等），如果 Steam 选了 Linux 版本，请手动选一个带这个标记的 Proton。
 
 **按下“开始游戏”后游戏马上关闭，怎么办？**
 先检查兼容性工具（上一个问题）。如果没有问题，就停止会话并发送日志。日志会显示游戏有没有用到 GPU。

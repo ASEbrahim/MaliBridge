@@ -12,12 +12,12 @@
 
 <p align="center">
   <img src="docs/img/malibridge-logo.png" alt="MaliBridge logo" height="44" align="middle">&nbsp;&nbsp;
-  <b>基于 <a href="https://github.com/Droid-Deck/DroidDeck">DroidDeck</a></b>&nbsp;&nbsp;
-  <a href="https://github.com/Droid-Deck/DroidDeck"><img src="docs/img/droiddeck-logo.png" alt="DroidDeck logo" height="44" align="middle"></a>
+  <b>基于 <a href="https://gitlab.com/droiddeck/DroidDeck">DroidDeck</a></b>&nbsp;&nbsp;
+  <a href="https://gitlab.com/droiddeck/DroidDeck"><img src="docs/img/droiddeck-logo.png" alt="DroidDeck logo" height="44" align="middle"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ASEbrahim/MaliBridge/releases/latest"><img alt="下载" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-v0.5.9-2ea44f?style=for-the-badge&logo=android&logoColor=white"></a>
+  <a href="https://github.com/ASEbrahim/MaliBridge/releases/latest"><img alt="下载" src="https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-v0.5.9.1-2ea44f?style=for-the-badge&logo=android&logoColor=white"></a>
   <a href="https://github.com/ASEbrahim/MaliBridge/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/ASEbrahim/MaliBridge/total?style=for-the-badge&label=downloads&color=blue"></a>
   <a href="https://discord.gg/9xC67qTjDq"><img alt="Discord" src="https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
   <a href="#交流与支持"><img alt="支持" src="https://img.shields.io/badge/Support-early%20access-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white"></a>
@@ -34,6 +34,22 @@
 
 > 这是英文 README 的中文翻译。如有出入，以[英文版](README.md)为准，那里更新得最快。
 
+<p align="center"><b>v0.5.9.1 新内容</b><br>
+新手机又能完成设置了，应用应该也会自动装好 DroidDeck 的 Proton。更多游戏可以直接在应用里使用 Nexus Mods 上的模组，《只狼》的每个模组都可以单独开关。战网（Battle.net）又能打开了，部分从设备存储里添加的游戏可能会变快，《生化危机 2》和《生化危机 4》可能会稍微快一点。如果你的设置卡住了，直接覆盖安装，再点一次“游玩 Steam”。请叫它 MaliBridge 或 DroidDeck MaliBridge。<a href="https://github.com/ASEbrahim/MaliBridge/releases/tag/v0.5.9.1">全部新内容</a></p>
+
+<p align="center"><a href="https://youtu.be/OGmHXUAus38"><img src="docs/img/update-059-video.jpg" alt="视频：MaliBridge v0.5.9 更新" width="800"></a></p>
+<p align="center"><b>视频里用的全部设置：</b> <a href="https://malibridge.com/settings">malibridge.com/settings</a></p>
+<table align="center">
+<tr>
+<td align="center" valign="top" width="50%"><a href="https://youtu.be/LQ5mBSlpeP0"><img src="docs/img/eldenring-runs-video.jpg" alt="视频：《艾尔登法环》" width="400"></a><br><i>《艾尔登法环》<br>在我的三星平板上</i></td>
+<td align="center" valign="top" width="50%"><a href="https://youtu.be/GD2e6PFCIiY"><img src="docs/img/sekiro-mods-video.jpg" alt="视频：《只狼》模组" width="400"></a><br><i>《只狼》模组<br>在我的三星平板上</i></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><a href="https://youtu.be/JUoHC59XowE"><img src="docs/img/reddead2-video.jpg" alt="视频：《荒野大镖客：救赎 2》" width="400"></a><br><i>《荒野大镖客：救赎 2》<br>在我的三星平板上</i></td>
+<td align="center" valign="top" width="50%"><a href="https://youtu.be/IFwgoIdgQW0"><img src="docs/img/requiem-12gb-video.jpg" alt="视频：《生化危机：安魂曲》，12 GB" width="400"></a><br><i>《生化危机：安魂曲》<br>12 GB 内存的三星平板</i></td>
+</tr>
+</table>
+
 ## [0.5.9 亮点](#v059-新内容)
 
 - **《荒野大镖客：救赎 2》**：现在可玩，开 ZeroFG 后很流畅
@@ -47,8 +63,6 @@
 
 **提示：** FSR 和帧生成比低画质更有用。
 
-<p align="center"><a href="https://youtu.be/OGmHXUAus38"><img src="docs/img/update-059-video.jpg" alt="视频：MaliBridge v0.5.9 更新" width="800"></a></p>
-<p align="center"><b>视频里用的全部设置：</b> <a href="https://malibridge.com/settings">malibridge.com/settings</a></p>
 <table align="center">
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://youtu.be/4jYCvr9dT1o"><img src="docs/img/cyberpunk-059-video.jpg" alt="视频：《赛博朋克 2077》" width="400"></a><br><i>《赛博朋克 2077》</i></td>
@@ -57,19 +71,13 @@
 <td align="center" valign="top" width="25%"><a href="https://youtu.be/W3yL-D3JH8U"><img src="docs/img/eldenring-059-video.jpg" alt="视频：《艾尔登法环》" width="400"></a><br><i>《艾尔登法环》</i></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://youtu.be/YDlDy54BrlE"><img src="docs/img/gta-059-video.jpg" alt="视频：GTA V" width="400"></a><br><i>GTA V</i></td>
 <td align="center" valign="top" width="25%"><a href="https://youtu.be/ZDUZUPgXY7Y"><img src="docs/img/re3-059-video.jpg" alt="视频：《生化危机 3》" width="400"></a><br><i>《生化危机 3》</i></td>
-<td align="center" valign="top" width="25%"><a href="https://youtu.be/UIVXuWU2cLc"><img src="docs/img/re2-059-video.jpg" alt="视频：《生化危机 2》" width="400"></a><br><i>《生化危机 2》</i></td>
 <td align="center" valign="top" width="25%"><a href="https://youtu.be/VA-uAaDr2Is"><img src="docs/img/nier-059-video.jpg" alt="视频：《尼尔：机械纪元》" width="400"></a><br><i>《尼尔：机械纪元》</i></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://youtu.be/_OE-jRiKDU8"><img src="docs/img/liesofp-059-video.jpg" alt="视频：《匹诺曹的谎言》" width="400"></a><br><i>《匹诺曹的谎言》</i></td>
-<td align="center" valign="top" width="25%"><a href="https://youtu.be/7CCO-5GQ0p8"><img src="docs/img/sekiro-058-video.jpg" alt="视频：《只狼》" width="400"></a><br><i>《只狼》</i></td>
 <td align="center" valign="top" width="25%"><a href="https://youtu.be/8Ib5GmSTJYg"><img src="docs/img/update-058-video.jpg" alt="视频：一个视频里的 10 款游戏，v0.5.8" width="400"></a><br><i>一个视频里的 10 款游戏，v0.5.8</i></td>
 <td align="center" valign="top" width="25%"><a href="https://youtu.be/j32-ADueh7g"><img src="docs/img/whatis-video.jpg" alt="视频：MaliBridge 是什么？" width="400"></a><br><i>MaliBridge 是什么？</i></td>
 </tr>
 </table>
-<p align="center">都是在我的 Galaxy Tab S11 Ultra 和 Tab S10+ 上拍的。新视频是用 v0.5.9 完成之前的测试版和抢先体验版拍的。<br>
+<p align="center">都是在我的 Galaxy Tab S11 Ultra 和 Tab S10+ 上拍的。v0.5.9 的视频是用 v0.5.9 完成之前的测试版和抢先体验版拍的。<br>
 更多视频：<a href="https://youtu.be/9x2eQnHzUZk">《光与影：33号远征队》（有剧透）</a> · <a href="https://youtu.be/_Ds2skRPqbs">《寂静岭 2》</a> · <a href="https://youtu.be/EeXuRGuZ9dI">《幽灵行者》</a> · <a href="https://youtu.be/XMgH4qHb-xc">《生化危机 村庄》</a> · <a href="https://youtu.be/mUKfpkeGiMo">《巫师 3》</a><br>
 <a href="https://www.youtube.com/@malibridge">全部视频</a> · <a href="https://space.bilibili.com/3747573858831484">哔哩哔哩</a></p>
 
@@ -146,6 +154,95 @@ Pixel 10 和 11（PowerVR）以及少数三星 Xclipse 设备也能运行游戏�
 | 《艾尔登法环》 | 18-27 fps，神授塔内约 35 | 15-20 fps |
 | 《光与影：33号远征队》 | 20-26 fps，战斗 |  |
 | 《赛博朋克 2077》 | 19-26 fps，战斗和开车 |  |
+
+</details>
+
+## v0.5.9.1 新内容
+
+这是 v0.5.9 之后的一次较小的更新。这些游戏我只能在自己的设备上试，所以你的游戏运行得怎么样，请告诉我。每一项都在[发布页](https://github.com/ASEbrahim/MaliBridge/releases/tag/v0.5.9.1)上。
+
+- **初次设置：** 新手机又能完成设置了，应用应该也会自动装好 DroidDeck 的 Proton
+- **Nexus Mods：** 可以在应用里安装模组。使用模组时请只离线游玩。《只狼》、《艾尔登法环》和《黑暗之魂 III》的每个模组都有自己的开关
+  - 《只狼》：我用一个模组玩过，使用的是存档的副本
+  - 《艾尔登法环》：模组能加载，我还没有从应用里带模组玩过
+  - 《黑暗之魂 III》：应该也是一样，我还没有试过
+  - 《上古卷轴 5：天际》、《辐射 3》、《辐射：新维加斯》、《辐射 4》和《星露谷物语》：文件应该会放到正确的文件夹。很多模组还需要在同一页面安装加载器，例如 SKSE 或 SMAPI。这些我还没有试过
+  - 其他游戏：模组可能会放错文件夹，或者需要目前还不能启动的加载器。Seamless Co-op 目前还不能用
+- **自己添加的游戏：** 从设备存储里添加的《生化危机 4》应该会快很多。我在 Tab S10+ 上做测试时重现了这个问题，从约 4.5 fps 提高到约 27 fps。那次测试只把游戏的文件检查放到了设备存储上，并不是整个游戏。从那里添加的其他游戏如果之前被查找文件拖慢，也可能会变快
+- **恢复正常：** 战网（Battle.net）、不通过 Steam 启动的 Steam 游戏、《星露谷物语》的 Linux 版、DirectX 9 和 .NET 等 Windows 组件，以及 GOG、Epic、育碧、Rockstar 和 Xbox 的附加组件（用它们登录我还没有试过）。Steam 在 Android 11 上又能打开了，我看到了登录页面
+
+<details>
+<summary><b>v0.5.9.1 对天玑 8000 系列的改进</b></summary>
+
+这次更新里有很多内容是为天玑 8000 到 8500 准备的。我没有这些手机，也还没有看到 v0.5.9.1 在上面运行，所以请告诉我结果，并把日志发给我。
+
+- **从设备存储里添加的《生化危机 4》。** 有几位玩家的日志显示它在天玑 8400 上最低只有 3 到 6 fps。在我的测试里有效的修复，在这些手机上应该也会有帮助
+- 天玑 8400 和 8500 上的**《生化危机 4》**应该不再有图形错误。v0.5.9 在那里为它关闭了 Performance Plus，现在又打开了。在两台天玑 8400 手机上，玩家自己打开它后错误就消失了
+- 天玑 8400 和 8500 上的**《生化危机 7》**第一次启动时应该也不再有图形错误
+- **初次设置。** 新手机又能完成设置了
+- 天玑 8300 上的**《往日不再》**可能不会再在几分钟后关闭
+- 天玑 8400 和 8500 上的**《生化危机 3》、《生化危机 村庄》和《赛博朋克 2077》**缺少的画面可能会更少
+- 天玑 8000、8100 和 8200 上的**《生化危机 2》、《生化危机 3》、《生化危机 4》和《生化危机：安魂曲》**可能不会再出现黑色世界
+- **《匹诺曹的谎言》**在天玑 8000、8100、8200、8400 和 8500 上应该能完成加载
+- **《歧路旅人 0》**读取存档时可能不会再关闭
+- **《最终幻想 VII 重制版》**的图形错误可能会更少
+- **《极限竞速：地平线4》和《瑞奇与叮当：时空跳转》**在天玑 8400 和 8500 上关闭的情况可能会更少。《极限竞速：地平线4》第一次启动会更久
+- 使用较新驱动的天玑 8400 和 8500 上，**《丝之歌》和 Drunken Goddess Reflux** 应该能显示视频
+- 天玑 8300 上的**《看门狗》、《神秘海域》和《漫威蜘蛛侠：重制版》**关闭或出错的情况可能会更少
+- 通过 Proton 运行的**《战争雷霆》**从第二次启动起可能不再有黑色世界
+- **《女神异闻录 3 Reload》**应该会稍微流畅一点
+- **《生化危机 4》、《生化危机：安魂曲》和《生化危机 村庄》**在内存不到 13 GB 时占用更少，《生化危机 4》的处理器工作也更少
+- 天玑 8000、8100、8200 和 8300 上，**《守望先锋》**的卡顿应该会更少，**《艾尔登法环》**应该会占用更少内存
+- 天玑 8000、8100、8200 和 8300 上，内存 10 GB 或更多时，**GTA V** 应该不会再提示显存不足
+
+</details>
+
+<details>
+<summary><b>v0.5.9.1 的更多内容</b></summary>
+
+- **《生化危机 2》**（DirectX 12）：内存 14 GB 或更多的设备上更快，需要 DroidDeck 的 Proton
+- **《生化危机 4》：** 内存不到 13 GB 时占用更少，如果阴影缓存之前是关的，也会更快
+- **《生化危机：安魂曲》：** 在 Valve 的 Proton 上也能启动，内存不到 13 GB 时占用更少，还可以一键关掉它自带的帧生成
+- **《生化危机 村庄》：** 试玩版里消失的墙壁回来了
+- **《生化危机 3》：** 梯子那里不再闪光
+- **《赛博朋克 2077》：** 夜里地面上不再有暗条
+- **RPG Maker VX Ace** 游戏可以启动了，我试过一款
+- **存储：** 启动游戏时会删除这款游戏的旧文件。可用空间不到 5 GB 时，一周没有玩过的游戏的临时文件应该也会清理。**存储**页面应该会有一个按钮，用来清理一个月没有玩过的游戏。你的存档会保留
+- **GE-Proton 和 Proton-CachyOS** 应该只有在你点击时才会更新，不会占满存储空间
+- **输入：** 符号和大写字母能正确输入到 Windows 游戏里
+- **提示：** 缺少游戏文件时应用会告诉你，不通过 Steam 启动时，游戏自己的消息框也会显示
+- **Infinix 和 Tecno**，Android 14 或更高版本：应用应该会请你打开让 Steam 不被关闭的手机设置
+- **华为、Pixel 10 和 11** 应该会重新以 720p 启动，前提是你没有自己选过分辨率
+- 从应用里打开的**模拟器**和其他程序应该不会再自己关闭
+- 设备自带屏幕上的 1080p 会变成 720p，骁龙除外。电视和显示器保持不变
+- **《生化危机 村庄》**的阴影缓存（Shadow Cache）如果是关的，应用也会打开一次，和《生化危机 4》《生化危机 2》一样
+- **《艾尔登法环》**在天玑 9400 和 9400+ 上不再使用月蚀（Eclipse），因为它在那里会降低帧数。在内存 10 到 16 GB 的设备上，如果智能内存是关的，应用会把它打开一次，你可以在游戏页面上撤销
+- **《女神异闻录 3 Reload》**可能会稍微流畅一点，我只试了试玩版
+- **《巫师 3》**在 Mali-G925、G720 和 G615 上可能会稍微快一点
+- **《只狼》**在天玑 9400 上应该会自动使用月蚀（Eclipse）
+- **《守望先锋》、《传送门》、《半条命 2》、《求生之路 2》、《零 ～红蝶～ REMAKE》和《寂静岭 f》**的一些修复以前只用于少数芯片，现在更多 Mali GPU 应该也能用上
+- **更多你自己添加的游戏**应该能用上和 Steam 版一样的修复，例如《看门狗》、《神秘海域》、《荒野大镖客：救赎 2》、《最终幻想 VII 重制版》和 Apollo Justice
+- **更多内存优化。** 内存不足时，智能内存现在应该对每个游戏都有帮助
+- 大的 Windows 组件下载时有停止按钮，使用移动数据时应该会等到连上 Wi-Fi
+- 启动游戏前，如果内存快满了或设备很热，应用应该会告诉你
+- Steam 获取 Proton 时，应用应该会告诉你正在等什么，以及什么时候点“安装”
+- 如果 Steam 的帧率上限停在 60 fps 以下，游戏页面应该会显示出来，并可以让你取消
+- 设置搜索能找到月蚀（Eclipse）、ZeroFG 和 Performance Plus
+- 初次设置应该会更快。应用会一次下载完整的 Steam，所以 Steam 应该不需要中途自己更新和重启
+- 第一次启动游戏时，应用应该会告诉你正在准备游戏
+- 如果某个游戏让图形芯片一直很忙，它的页面可能会建议一次 ZeroFG。不会自动开启任何东西
+- **《泰坦陨落 2》**和**《战地 4》**需要 Valve 的 Proton。如果 Steam 还没有下载它，应用应该会告诉你
+- 应该也可以用手柄回答游戏自己的消息框
+- 评分卡上的 fps 和悬浮窗里的 CPU % 应该会更准确
+- 如果你手机的驱动无法运行《生化危机：安魂曲》，应用应该会告诉你
+- 发送日志时不会包含你在 Steam 搜索里输入的文字，你输入的其他文字应该也不会包含
+- 应该可以打开电池过热提示音。默认是关闭的
+- 如果某个游戏不断让图形芯片停止工作，应用应该会关闭它并告诉你原因
+- 如果你的某项设置和我为这款游戏选的不一样，游戏页面应该会显示出来，点一下就能改
+- 如果《生化危机 2》的阴影设为最高，而你的设备内存不到 9 GB，游戏页面应该会提供调低的按钮
+- 移动游戏文件夹后，它的设置和存档应该会保留
+- 1 月 6 日之前，如果你没有自己选过启动影片，会播放圣诞影片来代替 Steam 自带的。应用会告诉你一次，点一下就能换回来
+- 打开应用时会显示 MaliBridge 标志。节日过后，加载画面应该会保留，只是不再下雪
 
 </details>
 
@@ -376,7 +473,7 @@ ZeroFG 的作者是 hy300leosquizz 和 ZeroFG 贡献者，去 [GitHub](https://g
 <details>
 <summary><b>来自 DroidDeck（他们的成果，大部分我还没在 Mali 上试过）</b></summary>
 
-- **Nexus Mods**：可以安装模组，模组加载器会随游戏一起启动。如果更新后游戏启动不了，就在那里移除加载器
+- **Nexus Mods**：可以给游戏安装模组。SKSE、F4SE、NVSE 和 SMAPI 会随游戏一起启动。《只狼》和《艾尔登法环》的模组也可以随游戏一起启动，使用你存档的副本，你自己的存档保持不变，会多占用约 1 GB 存储空间（《只狼》），《艾尔登法环》加三个模组约 1.5 GB。《艾尔登法环》使用模组时请只离线游玩。也可以给《黑暗之魂 3》安装模组，但我还没有试过。请只离线使用，联网可能会导致账号被封禁。如果更新后游戏启动不了，就在那里移除加载器
 - 新商店：**Battle.net**、**Humble Bundle**、**itch.io**。玩家们已经运行过《魔兽世界》、《守望先锋》和《星际争霸》
 - **安卓游戏**和你的**非 Steam 游戏**都在库里
 - **Epic** 游戏可以在应用里更新
@@ -871,7 +968,7 @@ Mali-G71、G72 和 G51 的手机也有人试过，但我还没看到有游戏在
 <summary><b>全部设置和建议</b></summary>
 
 - **一键最佳设置：** 在 **MaliBridge** 页面打开游戏，点 **应用设置**，就会用上和你相近的设备上跑得最好的设置，随时都能撤销。其他玩家分享的设置只能改图形选项。
-- **Proton：** 不需要手动切换。应用会自己选一个能用的 DroidDeck-Proton（默认是 DroidDeck-Proton 11-11.10），也不会自己把你的游戏换到更新的版本。列表中 Valve 官方的 “Proton (ARM64)” 和 “Steam Linux Runtime” 在 DroidDeck 里无法启动。同时有 Linux 版本的游戏（《传送门2》《半条命2》等）需要手动选一个 DroidDeck-Proton。
+- **Proton：** 不需要手动切换，应用会自己选一个。如果你还没有 DroidDeck 的 Proton，应用应该会自动下载它（约 630 MB）。如果下载不成功，应用会使用 Valve 的。如果你已经有 DroidDeck 的，请保留它。如果要手动选，请选带“(兼容)”标记的条目。同时有 Linux 版本的游戏（《传送门2》《半条命2》等）需要手动选一个带这个标记的 Proton。
 - **先用安全模式（默认）。** 它的兼容性最好。**性能模式**（安全模式：关）在 Mali 桥接按钮下面；在我的平板上差别不大。等游戏已经能正常运行后再试，如果出问题，先切回安全模式再反馈。
 - **性能开关**（默认开启）在**性能**页面，单个游戏在该游戏的 **组件** 页面。它能让一些游戏玩起来更快。如果某个游戏开启后变差，就为那个游戏关掉，并发送日志。
 - **DXVK：自动**（默认）会为你的手机选择合适的版本。
@@ -888,7 +985,7 @@ Mali-G71、G72 和 G51 的手机也有人试过，但我还没看到有游戏在
 - **给设备降温。** 手机发热后会自己降频；我在两台平板上都看到过玩一阵后帧率下降。取下保护壳，不要边快充边玩，长时间游玩时把帧率上限调低一些。
 - **先关掉其他应用。** 内存不足时安卓会关闭游戏，较重的游戏需要更多内存：较轻的游戏 8 GB 够用，大型游戏需要 12 GB 或以上。可用内存很少的手机，同一款游戏会慢很多。
 - **第一次启动会比较慢。** 第一次打开 Steam，以及第一次启动每个游戏时，都会编译着色器，画面会卡顿。Steam 显示 “Processing Vulkan shaders” 时，等它处理完。之后会流畅很多。
-- **留够存储空间。** 游戏之外需要 8-10 GB，再加上每个游戏本身的大小，以及随游玩增长的几百 MB 缓存。**存储**页面可以清理 Proton 日志和每个游戏的着色器缓存。
+- **留够存储空间。** 游戏之外需要 8-10 GB，再加上每个游戏本身的大小，以及随游玩增长的几百 MB 缓存。**存储**页面可以清理 Proton 日志和每个游戏的着色器缓存，应该还会有一个按钮，用来清理一个月没有玩过的游戏的临时文件。
 - **如果 Steam 一直要求登录，或者停在加载画面，** 先登录一次，然后把 Steam 切到离线模式（Steam 菜单里的 Go Offline）。已安装的游戏仍然可以启动；下载和更新需要联网。
 - **如果游戏关闭或画面不对，** 先停止会话，然后点 **将日志发送给 MaliBridge**（见下）。每次会话只启动一次游戏，这样日志里只会有一次尝试。
 - **游戏跑得不好，就到 [Discord](https://discord.gg/9xC67qTjDq) 问一下**；其他玩家会在那里分享自己的设置。
@@ -936,14 +1033,76 @@ Mali-G71、G72 和 G51 的手机也有人试过，但我还没看到有游戏在
 
 ## 还没修好的问题
 
+- 在 Valve 的 Proton 上，《对马岛之魂》（DirectX 12）和《生化危机 5》很可能还无法启动
 - EA、Rockstar 和育碧的游戏可能需要开发者选项
 - 设备发热时，大型游戏会变慢
 - 《艾尔登法环》可能会在启动时关闭，再启动一次
 - 《寂静岭 f》玩一阵后可能会关闭
+- 《女神异闻录 3 Reload》在某些地方，画面上仍可能有一瞬间闪过一团彩色
 - 开启“不使用 proot 运行”时，Steam 打开更慢
 
 <details>
 <summary><b>全部已知问题</b></summary>
+
+**使用 v0.5.9.1 的新手机：**
+
+- 如果你还没有 DroidDeck 的 Proton，应用现在应该又能自动装好它。DroidDeck 自己的页面上目前没有 11-11.10，所以会从我的发布页下载。这是 DroidDeck 的原版文件，没有改动。如果下载不成功，应用会使用 Valve 的 Proton。如果你已经有 DroidDeck 的 Proton，什么都不会变
+- 在 Valve 的 Proton 上，《对马岛之魂》（DirectX 12）和《生化危机 5》很可能还无法启动
+- 有些大型 DirectX 12 游戏在那里暂时还缺少我的几项修复
+- 在 Valve 的 Proton 上，有些游戏里的视频无法播放。《废墟图书馆》可能会一直是灰色画面
+
+**v0.5.9.1 起应该会更好，但我还没亲眼看到问题消失：**
+
+- 天玑 8400 上的**《生化危机 4》**，图形错误应该没有了
+- **《歧路旅人 0》**读取存档时关闭
+- 有些 DirectX 11 游戏缺少文字或贴图，例如 **F1 Manager 24**
+- 使用较新驱动的天玑 8400 和 8500 上变黑或变绿的视频，例如**《丝之歌》**和 **Drunken Goddess Reflux**
+- 使用会关闭 TSO 的 FEX 预设（例如 Extreme-gn）时，**《只狼》**在标题画面后关闭
+- **《往日不再》**在 Mali-G615 上运行几分钟后关闭，以及 Steam 版**《战地 4》**无法启动
+- 使用最新驱动的 Mali-G52 上的 DirectX 9 到 11 游戏
+- **《战争雷霆》**里的黑色世界，以及**《皇家骑士团：重生》**里的黑色背景
+- 部分较新的华为手机上 **Steam** 一打开就关闭
+- 天玑 8400 上的**《生化危机 7》**，第一次启动时的图形错误应该没有了
+- 天玑 9500 上**《Warframe》**大约一分钟后关闭
+- Mali-G57 上**《FIFA 19》**无法启动
+- **《刺客信条》Black Flag Resynced** 无法完成启动
+- **《匹诺曹的谎言》**在天玑 8400、8500 和 9500 上加载时卡住
+- **《最终幻想 VII 重制版》**在天玑 9400 上世界变黑
+- **《极限竞速：地平线4》**在天玑 8400 和 8500 上编译着色器时关闭
+- **《荒野大镖客：救赎 2》**在我的平板以外的 Mali GPU 上关闭
+- **《瑞奇与叮当：时空跳转》**在 Mali-G720 上显示标志时关闭
+- **BeamNG.drive** 无法启动
+- **《对马岛之魂》**的图形错误
+- Mali-G615 上**《神秘海域》**和**《看门狗》**的图形错误或关闭
+- Mali-G57 上 **He is Coming** 没有地图
+- 使用 FEX 预设 Performance 时，**《生化危机》系列**玩几分钟后卡死
+- 退出 **tModLoader** 时卡住
+- 选了旧版 DXVK 后，DirectX 12 游戏一直黑屏
+- Pixel 10 上 Steam 关闭，以及华为手机上 Steam 登录页面闪烁
+- 画面和平板屏幕一样大时，点击按钮没有反应
+- 桌面模式有一半仍然是英文
+- 自己添加、不通过 Steam 启动的**《古墓丽影：暗影》**、**《古墓丽影：崛起》**和**《刺客信条 III》**在显示画面前关闭。第二次启动会换一种方式
+- 部分手机上**《漫威蜘蛛侠：重制版》**、**《对马岛之魂》**和 **Tetris Effect** 第一次启动时缺少部分画面
+- **《鬼泣 4：特别版》**比应有的速度慢
+- 内存不到 14 GB 的设备上，DirectX 12 的 **Apollo Justice** 和**《生化危机 3》**占用太多内存
+- **GTA V**（Legacy）和**《黑暗之魂 III》**在游玩时占用的内存越来越多
+- 在我的平板以外的 Mali GPU 上，内存 10 GB 或更多的设备运行 **GTA V** 时提示显存不足
+- 在我的平板以外的 Mali GPU 上，**《艾尔登法环》**和**《寂静岭 2》**占用很多内存
+- 带模组的**《艾尔登法环》**启动时一直黑屏
+- Mali-G610 上 DirectX 11 的**《生化危机 2》**非常慢。应用要在启动过一次之后才会做出改变
+- 更多 Mali GPU（例如 G610 和 G1-Ultra）上**《生化危机 3》、《生化危机 4》、《生化危机 村庄》和《生化危机：安魂曲》**的图形错误
+- **Haydee 2** 看不到游戏世界
+- **KOTOR II** 的 Windows 版在最初几个画面后关闭
+- 从桌面打开 **Bannerlord** 时找不到自己的文件
+- 无法从战网打开**《魔兽世界》**
+- 游戏随着自己的启动器一起关闭
+- 在较慢的 GPU（例如 Mali-G68）上，游戏在编译着色器时停止
+- 使用 Extreme 类 FEX 预设时游戏一直黑屏。下一次启动会换一种方式
+- 在有四个快核心和四个慢核心的手机上，游戏被处理器拖慢。应用可以在下一次启动时试用全部八个核心
+- 部分较旧的手机上，贴图设置在 DirectX 9 到 11 游戏里不起作用
+- 部分从 Android 11 升级到 12 的手机上 Steam 打不开
+- Steam 自己的页面占用游戏需要的内存
+- 在 Windows 游戏里输入中文
 
 **v0.5.9 新增：**
 
@@ -987,8 +1146,8 @@ Mali-G71、G72 和 G51 的手机也有人试过，但我还没看到有游戏在
 - **《生化危机4》**：到新地方编译着色器时卡顿很多，第一次启动黑屏时间很长，最高画质可能会内存不足。在 Galaxy Tab S11 Ultra 上玩一段时间后可能会闪退。
 - **《生化危机 4》** 以前在一些手机上可能出现破碎的灰色方块（有玩家在 Mali-G615 和 Mali-G720 上反馈过）。这个版本应该能改善，但我没法在那些手机上测试，所以日志很有帮助。
 - **《生化危机 2》** 用 DirectX 12 时，以前在 Mali-G615 上可能出现同样的方块，在 Mali-G720 上也有可能。这个版本应该也能改善。如果你还是遇到了，请用它的 DirectX 11 版本。
-- **月蚀**（Eclipse）会让手机更热，有些游戏（比如 G925 上的《艾尔登法环》）关掉反而帧数更高。
-- **《生化危机5》** 需要 DroidDeck-Proton 11-11.10，应用会自动帮它选好；如果你在 Steam 里给它选了别的 Proton，会保留你的选择，结束画面会提示你换过来。如果开场动画卡住，按 Back 或 Select 可以跳过。
+- **月蚀**（Eclipse）会让手机更热，有些游戏（比如 G925 上的《艾尔登法环》）关掉反而帧数更高。在天玑 9400 和 9400+ 上玩《艾尔登法环》时，应用现在会自动不使用它。
+- **《生化危机5》** 需要 DroidDeck-Proton 11-11.10。应用应该会自动安装它并帮它选好；如果你在 Steam 里给它选了别的 Proton，会保留你的选择，结束画面会提示你换过来。如果开场动画卡住，按 Back 或 Select 可以跳过。
 - 部分手机上 **《极限竞速：地平线6》** 启动时仍然会关闭。
 - 部分手机上**从 Epic 添加的《无主之地2》** 可能在启动时关闭。
 - **《半条命》** 打开手电筒后可能会明显变慢。
@@ -1061,7 +1220,7 @@ MaliBridge 采用 GPL-3.0-or-later 许可，并在第 7 节附加了两条条款
 
 **关于名称。** 欢迎在许可范围内 fork，但 “MaliBridge” 这个名字只指本项目；请给你的 fork 起一个自己的名字。
 
-DroidDeck Mali 基于 [DroidDeck](https://github.com/Droid-Deck/DroidDeck)（GPL-3.0），但不是官方 DroidDeck 的一部分。帧生成是 [ZeroFG](https://github.com/ZeroFGLabs/ZeroFG)，作者 hy300leosquizz 和 ZeroFG 贡献者，以 Apache-2.0 许可使用，带有我的一些小改动，应用的声明里写明了。它还带有 MLD3D，也就是我构建的 [vkd3d-proton](https://github.com/HansKristian-Work/vkd3d-proton)（LGPL-2.1），和 [dxil-spirv](https://github.com/HansKristian-Work/dxil-spirv)（MIT），从 v0.5.7 起还带有给《守望先锋 2》用、从 v0.5.8 起也给更多游戏用的 [DXVK](https://github.com/doitsujin/dxvk)（zlib）和 [dxbc-spirv](https://github.com/doitsujin/dxbc-spirv)（MIT）。
+DroidDeck Mali 基于 [DroidDeck](https://gitlab.com/droiddeck/DroidDeck)（GPL-3.0），但不是官方 DroidDeck 的一部分。帧生成是 [ZeroFG](https://github.com/ZeroFGLabs/ZeroFG)，作者 hy300leosquizz 和 ZeroFG 贡献者，以 Apache-2.0 许可使用，带有我的一些小改动，应用的声明里写明了。它还带有 MLD3D，也就是我构建的 [vkd3d-proton](https://github.com/HansKristian-Work/vkd3d-proton)（LGPL-2.1），和 [dxil-spirv](https://github.com/HansKristian-Work/dxil-spirv)（MIT），从 v0.5.7 起还带有给《守望先锋 2》用、从 v0.5.8 起也给更多游戏用的 [DXVK](https://github.com/doitsujin/dxvk)（zlib）和 [dxbc-spirv](https://github.com/doitsujin/dxbc-spirv)（MIT）。
 
 第三方代码和致谢名单见[英文 README](README.md#credits-and-licence)。
 
@@ -1074,11 +1233,15 @@ DroidDeck Mali 基于 [DroidDeck](https://github.com/Droid-Deck/DroidDeck)（GPL
 
 带我的改动的源代码在 [Releases 页面](https://github.com/ASEbrahim/MaliBridge/releases)：应用和 MaliBridge 的 v0.5.8 源代码随 v0.5.9 一起发布。
 
-v0.5.9 应用的源代码会在几天内公开，图形服务器的源代码随下一个版本公开。
+v0.5.9.1 的应用和图形服务器的源代码可以索取。新建一个 [issue](https://github.com/ASEbrahim/MaliBridge/issues)，写上应用的版本。
+
+v0.5.9 的应用和图形服务器的源代码可以索取。新建一个 [issue](https://github.com/ASEbrahim/MaliBridge/issues)，写上应用的版本。
 
 v0.5.8 的 MaliBridge 源代码不包含 `layer/`、测试和开发笔记；应用里没有任何部分由它们构建。如有需要，请联系我。
 
-v0.5.8 和 v0.5.9 的 MLD3D、Wine 和 PRoot 的源代码可以索取：新建一个 [issue](https://github.com/ASEbrahim/MaliBridge/issues)，写上应用的版本。
+DroidDeck 的 Proton 11-11.10 由自由软件组成，主要是 Wine（LGPL-2.1）以及使用各自许可证的其他项目。它的源代码在同一发布页的 `DroidDeck-Proton-11-11.10-source.tar` 里，其中的 SOURCES.txt 列出了每个部分。
+
+v0.5.8、v0.5.9 和 v0.5.9.1 的 MLD3D、Wine 和 PRoot 的源代码可以索取：新建一个 [issue](https://github.com/ASEbrahim/MaliBridge/issues)，写上应用的版本。
 
 </details>
 

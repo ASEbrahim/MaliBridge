@@ -12,12 +12,12 @@ Many of the heavy ones run on MLD3D, our own DirectX 12 for Mali.</p>
 
 <p align="center">
   <img src="docs/img/malibridge-logo.png" alt="MaliBridge logo" height="44" align="middle">&nbsp;&nbsp;
-  <b>Built on <a href="https://github.com/Droid-Deck/DroidDeck">DroidDeck</a></b>&nbsp;&nbsp;
-  <a href="https://github.com/Droid-Deck/DroidDeck"><img src="docs/img/droiddeck-logo.png" alt="DroidDeck logo" height="44" align="middle"></a>
+  <b>Built on <a href="https://gitlab.com/droiddeck/DroidDeck">DroidDeck</a></b>&nbsp;&nbsp;
+  <a href="https://gitlab.com/droiddeck/DroidDeck"><img src="docs/img/droiddeck-logo.png" alt="DroidDeck logo" height="44" align="middle"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ASEbrahim/MaliBridge/releases/latest"><img alt="Download" src="https://img.shields.io/badge/Download-v0.5.9-2ea44f?style=for-the-badge&logo=android&logoColor=white"></a>
+  <a href="https://github.com/ASEbrahim/MaliBridge/releases/latest"><img alt="Download" src="https://img.shields.io/badge/Download-v0.5.9.1-2ea44f?style=for-the-badge&logo=android&logoColor=white"></a>
   <a href="https://github.com/ASEbrahim/MaliBridge/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/ASEbrahim/MaliBridge/total?style=for-the-badge&label=downloads&color=blue"></a>
   <a href="https://discord.gg/9xC67qTjDq"><img alt="Discord" src="https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
   <a href="#support-and-community"><img alt="Support" src="https://img.shields.io/badge/Support-early%20access-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white"></a>
@@ -32,6 +32,22 @@ Many of the heavy ones run on MLD3D, our own DirectX 12 for Mali.</p>
   <a href="README.zh-CN.md"><b>中文说明</b></a>
 </p>
 
+<p align="center"><b>New in v0.5.9.1</b><br>
+New phones get through setup again and should get DroidDeck's Proton by themselves. Mods from Nexus Mods can start right from the app in more games, and in Sekiro you can switch each one off and on. Battle.net opens again, some games you added from your device's storage may run faster, and Resident Evil 2 and 4 can run a bit faster. If your setup got stuck, install it over the old version and tap Play Steam once. Please call it MaliBridge or DroidDeck MaliBridge. <a href="https://github.com/ASEbrahim/MaliBridge/releases/tag/v0.5.9.1">Everything new</a></p>
+
+<p align="center"><a href="https://youtu.be/OGmHXUAus38"><img src="docs/img/update-059-video.jpg" alt="Video: MaliBridge v0.5.9 Update" width="800"></a></p>
+<p align="center"><b>All settings from the film:</b> <a href="https://malibridge.com/settings">malibridge.com/settings</a></p>
+<table align="center">
+<tr>
+<td align="center" valign="top" width="50%"><a href="https://youtu.be/LQ5mBSlpeP0"><img src="docs/img/eldenring-runs-video.jpg" alt="Video: Elden Ring" width="400"></a><br><i>Elden Ring<br>on my Samsung tablet</i></td>
+<td align="center" valign="top" width="50%"><a href="https://youtu.be/GD2e6PFCIiY"><img src="docs/img/sekiro-mods-video.jpg" alt="Video: Sekiro with mods" width="400"></a><br><i>Sekiro with mods<br>on my Samsung tablet</i></td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><a href="https://youtu.be/JUoHC59XowE"><img src="docs/img/reddead2-video.jpg" alt="Video: Red Dead Redemption 2" width="400"></a><br><i>Red Dead Redemption 2<br>on my Samsung tablet</i></td>
+<td align="center" valign="top" width="50%"><a href="https://youtu.be/IFwgoIdgQW0"><img src="docs/img/requiem-12gb-video.jpg" alt="Video: Resident Evil Requiem, 12 GB" width="400"></a><br><i>Resident Evil Requiem<br>on a 12 GB Samsung tablet</i></td>
+</tr>
+</table>
+
 ## [0.5.9 highlights](#whats-new-in-v059)
 
 - **Red Dead Redemption 2**: playable now, smooth with ZeroFG
@@ -45,8 +61,6 @@ Many of the heavy ones run on MLD3D, our own DirectX 12 for Mali.</p>
 
 **Tip:** FSR and frame generation help more than low settings.
 
-<p align="center"><a href="https://youtu.be/OGmHXUAus38"><img src="docs/img/update-059-video.jpg" alt="Video: MaliBridge v0.5.9 Update" width="800"></a></p>
-<p align="center"><b>All settings from the film:</b> <a href="https://malibridge.com/settings">malibridge.com/settings</a></p>
 <table align="center">
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://youtu.be/4jYCvr9dT1o"><img src="docs/img/cyberpunk-059-video.jpg" alt="Video: Cyberpunk 2077" width="400"></a><br><i>Cyberpunk 2077</i></td>
@@ -55,19 +69,13 @@ Many of the heavy ones run on MLD3D, our own DirectX 12 for Mali.</p>
 <td align="center" valign="top" width="25%"><a href="https://youtu.be/W3yL-D3JH8U"><img src="docs/img/eldenring-059-video.jpg" alt="Video: Elden Ring" width="400"></a><br><i>Elden Ring</i></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://youtu.be/YDlDy54BrlE"><img src="docs/img/gta-059-video.jpg" alt="Video: GTA V" width="400"></a><br><i>GTA V</i></td>
 <td align="center" valign="top" width="25%"><a href="https://youtu.be/ZDUZUPgXY7Y"><img src="docs/img/re3-059-video.jpg" alt="Video: Resident Evil 3" width="400"></a><br><i>Resident Evil 3</i></td>
-<td align="center" valign="top" width="25%"><a href="https://youtu.be/UIVXuWU2cLc"><img src="docs/img/re2-059-video.jpg" alt="Video: Resident Evil 2" width="400"></a><br><i>Resident Evil 2</i></td>
 <td align="center" valign="top" width="25%"><a href="https://youtu.be/VA-uAaDr2Is"><img src="docs/img/nier-059-video.jpg" alt="Video: NieR:Automata" width="400"></a><br><i>NieR:Automata</i></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="25%"><a href="https://youtu.be/_OE-jRiKDU8"><img src="docs/img/liesofp-059-video.jpg" alt="Video: Lies of P" width="400"></a><br><i>Lies of P</i></td>
-<td align="center" valign="top" width="25%"><a href="https://youtu.be/7CCO-5GQ0p8"><img src="docs/img/sekiro-058-video.jpg" alt="Video: Sekiro" width="400"></a><br><i>Sekiro</i></td>
 <td align="center" valign="top" width="25%"><a href="https://youtu.be/8Ib5GmSTJYg"><img src="docs/img/update-058-video.jpg" alt="Video: 10 games in one video, v0.5.8" width="400"></a><br><i>10 games in one video, v0.5.8</i></td>
 <td align="center" valign="top" width="25%"><a href="https://youtu.be/j32-ADueh7g"><img src="docs/img/whatis-video.jpg" alt="Video: What is MaliBridge?" width="400"></a><br><i>What is MaliBridge?</i></td>
 </tr>
 </table>
-<p align="center">All on my Galaxy Tab S11 Ultra and Tab S10+. The new ones were filmed on test and early access builds, before v0.5.9 was finished.<br>
+<p align="center">All on my Galaxy Tab S11 Ultra and Tab S10+. The v0.5.9 ones were filmed on test and early access builds, before v0.5.9 was finished.<br>
 More videos: <a href="https://youtu.be/9x2eQnHzUZk">Clair Obscur (spoilers)</a> · <a href="https://youtu.be/_Ds2skRPqbs">Silent Hill 2</a> · <a href="https://youtu.be/EeXuRGuZ9dI">Ghostrunner</a> · <a href="https://youtu.be/XMgH4qHb-xc">Resident Evil Village</a> · <a href="https://youtu.be/mUKfpkeGiMo">The Witcher 3</a><br>
 <a href="https://www.youtube.com/@malibridge">All videos</a> · <a href="https://space.bilibili.com/3747573858831484">Bilibili</a></p>
 
@@ -144,6 +152,95 @@ From my own play with v0.5.8 and v0.5.9 builds, mostly in other places than in t
 | Elden Ring | 18-27 fps, about 35 inside the Divine Tower | 15-20 fps |
 | Clair Obscur: Expedition 33 | 20-26 fps, fights |  |
 | Cyberpunk 2077 | 19-26 fps, fights and driving |  |
+
+</details>
+
+## What's new in v0.5.9.1
+
+A smaller update after v0.5.9. I could only try the games on my own devices, so tell me how yours do. Every line is on the [release page](https://github.com/ASEbrahim/MaliBridge/releases/tag/v0.5.9.1).
+
+- **Setup:** new phones get through it again and should get DroidDeck's Proton by themselves
+- **Nexus Mods:** install mods in the app. Only play offline with them. In Sekiro, Elden Ring and Dark Souls III each mod has its own switch
+  - Sekiro: I played it with one mod, on a copy of the save
+  - Elden Ring: mods load, I haven't played with them from the app yet
+  - Dark Souls III: should work the same way, I haven't tried it
+  - Skyrim, Fallout 3, New Vegas and 4, and Stardew Valley: files should land in the right folder. Many mods also need a loader like SKSE or SMAPI from the same page. I haven't tried these
+  - Other games: a mod can land in the wrong folder or need a loader that doesn't start yet. Seamless Co-op doesn't work yet
+- **Added games:** Resident Evil 4 added from the device's storage should be a lot faster. I recreated the problem on my Tab S10+ in a test, and there it went from about 4.5 to about 27 fps. Only the game's file checks went to the device's storage in that test, not the whole game. Other games added from there may run faster too, if looking for files was slowing them down
+- **Works again:** Battle.net, Steam games started without Steam, Stardew Valley's Linux version, Windows parts like DirectX 9 and .NET, and the add-ons for GOG, Epic, Ubisoft, Rockstar and Xbox (I haven't tried signing in with those yet). Steam opens on Android 11, I saw it up to the sign-in page
+
+<details>
+<summary><b>Dimensity 8000 series in v0.5.9.1</b></summary>
+
+A lot in this update is for the Dimensity 8000 to 8500. I don't have one of these phones and I haven't seen v0.5.9.1 on one yet, so please tell me how it goes and send me your logs.
+
+- **Resident Evil 4 added from your device's storage.** A few players' logs show it as low as 3 to 6 fps on the 8400. The fix that helped in my test should help on these phones too
+- **Resident Evil 4** on the 8400 and 8500 should lose its graphics errors. v0.5.9 had Performance Plus off for it there, now it's on again. The errors were gone on two 8400 phones where players turned it on themselves
+- **Resident Evil 7** on the 8400 and 8500 should start without graphics errors the first time, too
+- **Setup.** New phones get through it again
+- **Days Gone** on the 8300 may no longer close after a few minutes
+- **Resident Evil 3, Village and Cyberpunk 2077** on the 8400 and 8500 may lose fewer parts of the picture
+- **Resident Evil 2, 3, 4 and Requiem** on the 8000, 8100 and 8200 may lose their black world
+- **Lies of P** should get past its loading on the 8000, 8100, 8200, 8400 and 8500
+- **Octopath Traveler 0** may no longer close when you load a save
+- **Final Fantasy VII Remake** may show fewer graphics errors
+- **Forza Horizon 4 and Rift Apart** may close less on the 8400 and 8500. Forza's first start takes longer
+- **Silksong and Drunken Goddess Reflux** should show their videos on the 8400 and 8500 with a newer driver
+- **Watch Dogs, Uncharted and Spider-Man Remastered** on the 8300 may close less or show fewer errors
+- **War Thunder** through Proton may lose its black world from the second start on
+- **Persona 3 Reload** should be a little smoother
+- **Resident Evil 4, Requiem and Village** use less memory under 13 GB, and Resident Evil 4 also has less work for the processor
+- **Overwatch** should stutter less and **Elden Ring** should use less memory on the 8000, 8100, 8200 and 8300
+- **GTA V** should no longer warn about graphics memory on the 8000, 8100, 8200 and 8300 with 10 GB of memory or more
+
+</details>
+
+<details>
+<summary><b>More in v0.5.9.1</b></summary>
+
+- **Resident Evil 2** (DirectX 12): faster with 14 GB of memory or more and DroidDeck's Proton
+- **Resident Evil 4:** less memory under 13 GB, and faster if its Shadow Cache was off
+- **Resident Evil Requiem:** starts on Valve's Proton too, less memory under 13 GB, and one tap turns its own Frame Generation off
+- **Resident Evil Village:** the demo's missing walls are back
+- **Resident Evil 3:** no flashing at the ladder
+- **Cyberpunk 2077:** no dark bars on the ground at night
+- **RPG Maker VX Ace** games can start, I tried one
+- **Storage:** old files of a game are deleted when you start it. When less than 5 GB is free, temporary files of games you haven't played for a week should go too. The **Storage** page should have a button for those you haven't played for a month. Your saves stay
+- **GE-Proton and Proton-CachyOS** should only update when you tap them, so they don't fill your storage
+- **Typing:** symbols and capital letters arrive in Windows games
+- **Messages:** the app tells you when a game file is missing, and a game's own message boxes show up without Steam
+- **Infinix and Tecno**, Android 14 or newer: the app should ask for the phone setting that keeps Steam open
+- **Huawei, Pixel 10 and 11** should start at 720p again if you never picked a resolution
+- **Emulators** and other programs you open from the app should stay open again
+- 1080p becomes 720p on the device's own screen, except on Snapdragon. TVs and monitors stay as they were
+- **Resident Evil Village** also gets its Shadow Cache turned on once if it was off, like Resident Evil 4 and 2
+- **Elden Ring** doesn't use Eclipse on the Dimensity 9400 and 9400+ anymore, because it cost fps there. On devices with 10 to 16 GB of memory the app turns Smart memory on once if it was off, and you can undo it on the game's page
+- **Persona 3 Reload** may be a little smoother, I only tried the demo
+- **The Witcher 3** may run a bit faster on the Mali-G925, G720 and G615
+- **Sekiro** should use Eclipse by itself on the Dimensity 9400
+- **Overwatch, Portal, Half-Life 2, Left 4 Dead 2, Fatal Frame II and Silent Hill f** had fixes for a few chips only. More Mali GPUs should get them now
+- **More games you added yourself** should get the same fixes as their Steam versions, like Watch Dogs, Uncharted, Red Dead Redemption 2, Final Fantasy VII Remake and Apollo Justice
+- **More memory optimization.** Smart memory should help in every game now when memory runs low
+- Big Windows parts show a Stop button, and should wait for Wi-Fi when you're on mobile data
+- The app should tell you before a start when memory is almost full or your device is very hot
+- While Steam gets Proton, the app should tell you what it's waiting for and when to press Install
+- If Steam's frame limit is stuck under 60 fps, the game's page should say so and let you remove it
+- Settings search finds Eclipse, ZeroFG and Performance Plus
+- The first setup should be faster. The app gets all of Steam at once, so Steam shouldn't need its own update and restart in the middle of it
+- On a game's first start the app should tell you that it's getting the game ready
+- If a game keeps your graphics chip busy, its page may suggest ZeroFG once. Nothing turns on by itself
+- **Titanfall 2** and **Battlefield 4** need Valve's Proton. The app should tell you when Steam hasn't downloaded it yet
+- You should be able to answer a game's own message box with a controller, too
+- The fps on the rating card and the CPU % in the overlay should be more accurate
+- If your phone's driver can't run Resident Evil Requiem, the app should say so
+- Send logs leaves out what you typed into Steam's search. Other text you type should stay out, too
+- You should be able to turn on a sound for when the battery gets hot. It's off unless you want it
+- If a game keeps stopping your graphics chip, the app should close it and tell you why
+- When a setting of yours is different from what I'd pick for a game, its page should say so, with one tap to change it
+- Resident Evil 2's page should offer lower shadows if they're on Max and your device has less than 9 GB
+- If you move a game's folder, its settings and saves should stay with it
+- Until January 6 the Christmas film plays in place of Steam's own start film, if you never picked one. The app tells you once, and one tap brings Steam's back
+- The MaliBridge logo shows when the app opens. After the holidays the loading page should stay, only the snow goes
 
 </details>
 
@@ -374,7 +471,7 @@ ZeroFG is made by hy300leosquizz and the ZeroFG contributors, go check it out on
 <details>
 <summary><b>From DroidDeck (their work, I haven't tried most of it on Mali)</b></summary>
 
-- **Nexus Mods**: install mods, and mod loaders start with the game. If a game won't start after an update, remove the loader there
+- **Nexus Mods**: install mods for your games. SKSE, F4SE, NVSE and SMAPI start with the game. Mods for Sekiro and Elden Ring can start with the game too, on a copy of your save, and your own save stays as it is. That takes about 1 GB more storage in Sekiro, about 1.5 GB in Elden Ring with three mods. Only play offline with mods in Elden Ring. You can install mods for Dark Souls III too, but I haven't tried one yet. Only play offline with them, going online can get your account banned. If a game won't start after an update, remove the loader there
 - New stores: **Battle.net**, **Humble Bundle**, **itch.io**. Players already ran World of Warcraft, Overwatch and StarCraft
 - **Android games** and your **non-Steam games** in the Library
 - **Epic** games update in the app
@@ -899,10 +996,10 @@ More player results, by device and game, are on the [MaliBridge Library](https:/
 - **Best settings in one tap:** open a game in the **MaliBridge** tab and tap **Apply settings** to use
   what ran best on a device like yours.
   You can undo it any time. Settings shared by other players can only set graphics options.
-- **Proton:** you don't need to switch. The app picks a working DroidDeck-Proton by itself (the
-  default is DroidDeck-Proton 11-11.10), and it doesn't move your games to a newer one on its own.
-  Valve's own "Proton (ARM64)" and "Steam Linux Runtime" can't start inside DroidDeck. Games with a
-  Linux version too (Portal 2, Half-Life 2 and others) need a DroidDeck-Proton set by hand.
+- **Proton:** you don't need to switch, the app picks one by itself. If you don't have
+  DroidDeck's Proton yet, the app should get it by itself (about 630 MB). If that doesn't work, it uses Valve's. If you already have DroidDeck's, keep it. If you pick one by
+  hand, take an entry marked "(Compatible)". Games with a Linux version too (Portal 2, Half-Life 2 and others)
+  need one of those set by hand.
 - **Start with Safe mode (the default).** It is the most compatible setting. **Performance mode**
   (Safe mode: off) is an option under the Mali bridge button; on my tablets it made little
   difference. Try it once a game works fine, and if anything breaks, switch back to Safe mode before
@@ -945,7 +1042,7 @@ Safe mode, DXVK and Steam menus are in **Settings > Overview**, under the Mali b
   it finish. It gets smoother the more you play.
 - **Keep storage free.** You need 8-10 GB before any games, plus each game's size and a few
   hundred MB of cache that grows as you play. The **Storage** page can clear the Proton logs and each
-  game's shader cache.
+  game's shader cache. It should also have a button for temporary files of games you haven't played for a month.
 - **If Steam keeps asking you to sign in or never gets past its loading screen,** sign in once,
   then switch Steam to offline mode (Steam menu, Go Offline). Installed games still start.
   Downloads and updates need you to be online.
@@ -1006,14 +1103,76 @@ The [install guide](INSTALL.md#if-something-goes-wrong) has more detail.
 
 ## Still not fixed
 
+- On Valve's Proton, Ghost of Tsushima (DirectX 12) and Resident Evil 5 probably don't start yet
 - EA, Rockstar and Ubisoft games may need developer options
 - Heavy games slow down when the device is hot
 - Elden Ring can close at the start, start it again
 - Silent Hill f can close after a while
+- Persona 3 Reload can still flash a cloud of colour over the picture for a moment in some places
 - Steam opens slower with "Run without proot" on
 
 <details>
 <summary><b>All known issues</b></summary>
+
+**On new phones with v0.5.9.1:**
+
+- If you don't have DroidDeck's Proton yet, the app should get it by itself again. DroidDeck's own pages don't have 11-11.10 right now, so it comes from my release page. It's DroidDeck's own file, unchanged. If the download doesn't work, the app uses Valve's Proton. If you already have DroidDeck's Proton, nothing changes
+- On Valve's Proton, Ghost of Tsushima (DirectX 12) and Resident Evil 5 probably don't start yet
+- Some big DirectX 12 games miss a few of my fixes there for now
+- Some videos inside games don't play on Valve's Proton. Library of Ruina can stay grey
+
+**Should be better since v0.5.9.1, but I haven't seen it fixed myself:**
+
+- **Resident Evil 4** on the Dimensity 8400, without the graphics errors
+- **Octopath Traveler 0** closing when you load a save
+- Missing letters or textures in some DirectX 11 games, like **F1 Manager 24**
+- Black or green videos on the Dimensity 8400 and 8500 with a newer driver, like in **Silksong** and **Drunken Goddess Reflux**
+- **Sekiro** closing after the title, if you use a FEX preset that turns TSO off, like Extreme-gn
+- **Days Gone** closing after a few minutes on the Mali-G615, and **Battlefield 4** from Steam not starting
+- DirectX 9 to 11 games on the Mali-G52 with its newest driver
+- **War Thunder** with a black world, and black backgrounds in **Tactics Ogre: Reborn**
+- **Steam** closing right away on some newer Huawei phones
+- **Resident Evil 7** on the Dimensity 8400, without the graphics errors at its first start
+- **Warframe** closing after about a minute on the Dimensity 9500
+- **FIFA 19** not starting on the Mali-G57
+- **Assassin's Creed Black Flag Resynced** not getting past its start
+- **Lies of P** getting stuck while loading on the Dimensity 8400, 8500 and 9500
+- **Final Fantasy VII Remake** with a black world on the Dimensity 9400
+- **Forza Horizon 4** closing while it builds its shaders on the Dimensity 8400 and 8500
+- **Red Dead Redemption 2** closing on Mali GPUs other than the ones in my tablets
+- **Rift Apart** closing at its logo on the Mali-G720
+- **BeamNG.drive** not starting
+- **Ghost of Tsushima** with graphics errors
+- **Uncharted** and **Watch Dogs** with graphics errors or closing on the Mali-G615
+- **He is Coming** without its map on the Mali-G57
+- **The Resident Evil games** freezing after a few minutes with the FEX preset Performance
+- **tModLoader** hanging when you quit
+- DirectX 12 games that stay black because you picked an old DXVK
+- Steam closing on the Pixel 10, and its sign-in page flickering on Huawei phones
+- Taps that miss the button when the picture is as big as a tablet's screen
+- Desktop mode staying half in English
+- **Shadow of the Tomb Raider**, **Rise of the Tomb Raider** and **Assassin's Creed III** closing before you see anything, if you added them yourself and start them without Steam. The second start goes another way
+- **Spider-Man Remastered**, **Ghost of Tsushima** and **Tetris Effect** missing parts of the picture in their first start on some phones
+- **Devil May Cry 4 Special Edition** running slower than it should
+- **Apollo Justice** and **Resident Evil 3** in DirectX 12 using too much memory on devices under 14 GB
+- **GTA V** (Legacy) and **Dark Souls III** using more and more memory while you play
+- **GTA V** warning about graphics memory on devices with 10 GB of memory or more, on Mali GPUs other than the ones in my tablets
+- **Elden Ring** and **Silent Hill 2** using a lot of memory on Mali GPUs other than the ones in my tablets
+- **Elden Ring** with mods staying black at the start
+- **Resident Evil 2** in DirectX 11 being very slow on the Mali-G610. It takes one start before the app changes something
+- **Resident Evil 3, 4, Village and Requiem** with graphics errors on more Mali GPUs, like the G610 and G1-Ultra
+- **Haydee 2** without its world
+- **KOTOR II**, the Windows version, closing after its first pictures
+- **Bannerlord** not finding its files when you open it from the desktop
+- **World of Warcraft** not opening from Battle.net
+- Games closing together with their launcher
+- Games stopping while they build their shaders on slower GPUs, like the Mali-G68
+- Games staying black with one of the Extreme FEX presets. The next start tries it another way
+- Games held back by the processor on phones with four fast and four slow cores. The app can try all eight at the next start
+- Older phones where the texture setting did nothing in DirectX 9 to 11 games
+- Steam not opening on some phones that were updated from Android 11 to 12
+- Steam's own pages taking memory away from your game
+- Chinese typing in Windows games
 
 **New in v0.5.9:**
 
@@ -1063,8 +1222,8 @@ The [install guide](INSTALL.md#if-something-goes-wrong) has more detail.
   it can crash after a while.
 - **Resident Evil 4** could show broken grey squares on some phones (reported on the Mali-G615 and Mali-G720). This version should help, but I couldn't test it on those phones, so logs help a lot.
 - **Resident Evil 2** on DirectX 12 could show the same squares on the Mali-G615, and maybe on the Mali-G720. This version should help there, too. If you still see them, use its DirectX 11 version.
-- **Eclipse** makes the phone hotter, and in some games (Elden Ring on the G925) Off gives more fps.
-- **Resident Evil 5** needs DroidDeck-Proton 11-11.10. The app picks it for the game by itself; if you
+- **Eclipse** makes the phone hotter, and in some games (Elden Ring on the G925) Off gives more fps. In Elden Ring on the Dimensity 9400 and 9400+ the app leaves it off by itself now.
+- **Resident Evil 5** needs DroidDeck-Proton 11-11.10. The app should install it and pick it for the game by itself; if you
   chose another Proton for it in Steam, your choice stays and the end screen tells you to switch. If
   its opening movie ever sticks, Back or Select skips it.
 - **Forza Horizon 6** still closes at start on some phones.
@@ -1140,7 +1299,7 @@ Source files carry an SPDX licence header and a copyright line.
 **The name.** Forks are welcome under the licence, but "MaliBridge" names this project only; please
 give a fork its own name.
 
-**DroidDeck Mali** is based on [DroidDeck](https://github.com/Droid-Deck/DroidDeck) (GPL-3.0), which
+**DroidDeck Mali** is based on [DroidDeck](https://gitlab.com/droiddeck/DroidDeck) (GPL-3.0), which
 runs the Steam client and PC games on Android. It is not part of the official DroidDeck.
 
 **Third-party code** (licences kept in the files and in `third_party/`):
@@ -1180,11 +1339,15 @@ The licence notices are in the app.
 
 The source with my changes is on the [Releases page](https://github.com/ASEbrahim/MaliBridge/releases): v0.5.8's source of the app and of MaliBridge comes with v0.5.9.
 
-The source of v0.5.9's app follows in the next few days, the graphics server's with the next version.
+The source of v0.5.9.1's app and graphics server is available on request. Open an [issue](https://github.com/ASEbrahim/MaliBridge/issues) and name the version of the app.
+
+The source of v0.5.9's app and graphics server is available on request. Open an [issue](https://github.com/ASEbrahim/MaliBridge/issues) and name the version of the app.
 
 Not included in v0.5.8's bridge source: `layer/`, tests and development notes; nothing in the app is built from them. Ask me if you need them.
 
-MLD3D's, Wine's and PRoot's source, for v0.5.8 and v0.5.9, is there on request: open an [issue](https://github.com/ASEbrahim/MaliBridge/issues) and name the version of the app.
+DroidDeck's Proton 11-11.10 is made of free software, mainly Wine (LGPL-2.1), and other projects under their own licences. Its source is in `DroidDeck-Proton-11-11.10-source.tar` on the same release page. SOURCES.txt inside lists every part.
+
+MLD3D's, Wine's and PRoot's source, for v0.5.8, v0.5.9 and v0.5.9.1, is there on request: open an [issue](https://github.com/ASEbrahim/MaliBridge/issues) and name the version of the app.
 
 </details>
 

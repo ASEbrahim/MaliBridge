@@ -3,14 +3,14 @@
 MaliBridge runs inside **DroidDeck Mali**, a version of the DroidDeck app (it runs the Steam client
 and PC games on Android) with MaliBridge built in. Get it from the
 [Releases page](https://github.com/ASEbrahim/MaliBridge/releases/latest). It installs as its own app,
-next to the official DroidDeck if you have it. The current version is v0.5.9, built on DroidDeck 0.9.0.
+next to the official DroidDeck if you have it. The current version is v0.5.9.1, built on DroidDeck 0.9.0.
 
 It runs well on my Galaxy Tab S10+ and S11 Ultra, and players run it on lots of other Mali phones and
 tablets. Not sure about your device? Check the [Does my device work?](README.md#does-my-device-work)
 table and the results on [MaliBridge.com](https://malibridge.com/).
 
 **Quick version:** install, start a Steam session (the Mali bridge is on by default) and start a game.
-The app picks a working DroidDeck-Proton for each game by itself. The steps below have the details.
+The app picks a Proton for each game by itself. The steps below have the details.
 
 ## What you need
 
@@ -29,14 +29,15 @@ The app picks a working DroidDeck-Proton for each game by itself. The steps belo
 1. You can keep the official DroidDeck. DroidDeck Mali installs next to it as a separate app,
    with its own Steam login and games. If you have an older MaliBridge build (before v0.5.1, shown
    as plain "DroidDeck"), you can uninstall it once the new one works.
-2. Download the `DroidDeck-MaliBridge-v0.5.9.apk` file from the newest release and open it. Android asks
+2. Download the `DroidDeck-MaliBridge-v0.5.9.1.apk` file from the newest release and open it. Android asks
    you to allow installs from your browser or file manager. Allow it.
 3. Open **DroidDeck Mali** and check **Settings > Overview**: **Mali bridge** should read **on** (it is on by default in DroidDeck Mali; tap it if it says off).
    The button is only shown on Mali devices, and only while no session is running.
    Below it, leave **Safe mode: on** for now (see [Safe mode and performance mode](#safe-mode-and-performance-mode)).
-4. Start a **Steam session**. The first start downloads the Linux runtime and the Steam client,
-   which takes a few minutes.
-5. Sign in to Steam.
+4. Start a **Steam session**. The first start should download the Linux runtime,
+   DroidDeck's Proton (about 630 MB) and Steam, which takes a few minutes. Keep the app open. If you have less than 10 GB free or use mobile data, the app asks first.
+5. Sign in to Steam. If Steam asks to install Proton, press **Install** each time and wait until Steam
+   restarts. After that your games should start.
 6. If the app asks to try games without developer options, tap **Try**. If a game has trouble, turn off
    **Run without proot** in Settings > Performance > Advanced compatibility > Compatibility settings (tap **Open**).
 
@@ -47,14 +48,18 @@ The app picks a working DroidDeck-Proton for each game by itself. The steps belo
    delete your games.
 3. Your games, settings and Steam login stay. The first start can take a few minutes.
 
+**Stuck while setting up?** Install v0.5.9.1 over it and tap **Play Steam** once. If you have less than 10 GB
+free, the app asks about space first. If that's okay for you, tap **Play anyway**.
+
 ## Settings to check
 
-- **Compatibility tool.** The app picks a working DroidDeck-Proton for each game by itself. If you
-  pick one yourself in Steam (a game's Properties → Compatibility), your pick stays. Valve's own
-  "Proton (ARM64)" entries and "Steam Linux Runtime" also appear in the list, but they can't start
-  inside DroidDeck: they need a sandbox that Android doesn't allow.
+- **Compatibility tool.** The app picks a Proton for each game by itself. If you
+  pick one yourself in Steam (a game's Properties → Compatibility), your pick stays. If you don't
+  have DroidDeck's Proton yet, the app should get it by itself (about 630 MB). If that doesn't work, it
+  uses Valve's Proton. If you already have DroidDeck's, keep it. Pick only entries marked "(Compatible)", like "Proton Experimental ARM64
+  (Compatible)". Valve's entries without the mark and "Steam Linux Runtime" can't start here.
 - **Games with a Linux version too** (Portal 2, Half-Life 2 and others): if Steam picks the Linux
-  version, it doesn't start here yet. Set these to a DroidDeck-Proton by hand, as above.
+  version, it may not start here. Set these to a Proton marked "(Compatible)" by hand, as above.
 - **In-game graphics settings.** Most games in the tables run on their default settings. The ones
   I changed:
 
@@ -166,10 +171,9 @@ removes DroidDeck Mali's Steam login and games. Builds before v0.5.1 showed up a
 install over each other as normal.
 
 **Which Proton should I pick?**
-None: the app picks a working DroidDeck-Proton for each game by itself. Valve's own
-"Proton (ARM64)" and "Steam Linux Runtime" entries can't start inside DroidDeck. For games that
-also have a Linux version (Portal 2, Half-Life 2, ...), set a DroidDeck-Proton by hand if Steam
-picks the Linux version.
+None, the app picks one for each game by itself. If you want to pick one anyway, take an entry marked
+"(Compatible)". For games that also have a Linux version (Portal 2, Half-Life 2, ...), set one of those
+by hand if Steam picks the Linux version.
 
 **A game closes right after I press Play. What now?**
 Check the compatibility tool first (the question above). If that is right, stop the session and
