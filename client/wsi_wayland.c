@@ -264,7 +264,7 @@ typedef struct wl_state {
     int built;                     /* the swapchain is up: a mode change retires it */
     uint32_t shm_formats[MAX_FMTS];
     int nshm;
-    struct { uint32_t format; uint64_t modifier; } dmabuf_mods[256];
+    struct { uint32_t format; uint64_t modifier; } dmabuf_mods[2048];
     int nmods;
     uint32_t dmabuf_formats[MAX_FMTS];
     int nformats;
@@ -395,10 +395,15 @@ static void dmabuf_modifier(void *data, struct wl_proxy *d, uint32_t format, uin
 {
     (void)d;
     wl_state *s = data;
-    if (s->nmods < 256) {
+    if (s->nmods < (int)(sizeof(s->dmabuf_mods) / sizeof(s->dmabuf_mods[0]))) {
         s->dmabuf_mods[s->nmods].format = format;
         s->dmabuf_mods[s->nmods].modifier = ((uint64_t)hi << 32) | lo;
         s->nmods++;
+    } else {
+        static int told;
+        if (__atomic_fetch_add(&told, 1, __ATOMIC_RELAXED) == 0)
+            VKB_WARN("Wayland: dma-buf format/modifier table full (%u entries); later pairs dropped",
+                     (unsigned)(sizeof(s->dmabuf_mods) / sizeof(s->dmabuf_mods[0])));
     }
 }
 
