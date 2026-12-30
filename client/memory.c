@@ -558,14 +558,17 @@ VKAPI_ATTR void VKAPI_CALL vkb_ep_vkDestroyImage(VkDevice device, VkImage image,
 
 static void fix_reqs(vkb_device *dev, VkMemoryRequirements *r, int allow_shared)
 {
-    r->memoryTypeBits = vkb_mem_bits_to_client(dev->pd, r->memoryTypeBits, allow_shared);
+    /* Shared LINEAR images may have no host-visible type that the client can map; use the
+     * mappable-resource fallback only for images recorded as shareable, as for buffers. */
+    r->memoryTypeBits = allow_shared ? vkb_mem_mappable_bits_to_client(dev->pd, r->memoryTypeBits, 1)
+                                     : vkb_mem_bits_to_client(dev->pd, r->memoryTypeBits, 0);
 }
 
-/* Buffers: vkb_mem_buffer_bits_to_client (physdev.c) adds the shared types where the driver's
- * mask has host-visible types but none of those (the XRing O3). */
+/* Buffers and shared LINEAR images: vkb_mem_mappable_bits_to_client (physdev.c) adds the shared
+ * types where the driver's mask has host-visible types but none of those (the XRing O3). */
 static void fix_buf_reqs(vkb_device *dev, VkMemoryRequirements *r, int allow_shared)
 {
-    r->memoryTypeBits = vkb_mem_buffer_bits_to_client(dev->pd, r->memoryTypeBits, allow_shared);
+    r->memoryTypeBits = vkb_mem_mappable_bits_to_client(dev->pd, r->memoryTypeBits, allow_shared);
 }
 
 static int buffer_shareable(vkb_device *dev, VkBuffer b)
