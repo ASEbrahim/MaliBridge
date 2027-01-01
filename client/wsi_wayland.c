@@ -940,6 +940,25 @@ static void host_withdraw(wl_state *s)
 
 /* ------------------------------------------------------------------ backend */
 
+/* Surface queries must read the compositor's events even before the application reaches its own
+ * event loop. A standard Vulkan program waits for xdg_surface.configure by dispatching the
+ * default queue only (wl_display_dispatch_pending); the configure event arrives in that queue
+ * only once someone has flushed the commit and read the socket. Mesa's Wayland WSI does a
+ * round-trip on its own queue from the surface queries; do the same here on a throwaway queue.
+ * The round-trip dispatches just its own sync callback: events for the application's default
+ * queue (configure and the rest) stay queued and the application's own dispatch_pending() calls
+ * their listeners. No application callback is invoked from inside a Vulkan call. */
+VkResult vkb_wl_surface_pump(vkb_surface *surface)
+{
+    struct wl_display *display = surface ? surface->wl_display : NULL;
+    if (!display || !wl.display_roundtrip_queue || !wl.display_create_queue) return VK_SUCCESS;
+    struct wl_event_queue *queue = wl.display_create_queue(display);
+    if (!queue) return VK_SUCCESS;
+    int ret = wl.display_roundtrip_queue(display, queue);
+    if (wl.event_queue_destroy) wl.event_queue_destroy(queue);
+    return ret < 0 ? VK_ERROR_SURFACE_LOST_KHR : VK_SUCCESS;
+}
+
 VkResult vkb_wl_surface_extent(vkb_surface *s, VkExtent2D *e)
 {
     (void)s;

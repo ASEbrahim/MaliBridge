@@ -64,6 +64,9 @@ VKAPI_ATTR VkResult VKAPI_CALL vkb_ep_vkCreateWaylandSurfaceKHR(VkInstance insta
     if (r == VK_SUCCESS) {
         s->wl_display = pCreateInfo->display;
         s->wl_surface = pCreateInfo->surface;
+        /* Often the first Vulkan call after the application's xdg_surface commit: read the
+         * compositor's answer so its own event loop finds configure already queued. */
+        (void)vkb_wl_surface_pump(s);
     }
     return r;
 }
@@ -149,7 +152,11 @@ VKAPI_ATTR VkBool32 VKAPI_CALL vkb_ep_vkGetPhysicalDeviceXlibPresentationSupport
 VKAPI_ATTR VkResult VKAPI_CALL vkb_ep_vkGetPhysicalDeviceSurfaceSupportKHR(VkPhysicalDevice physicalDevice, uint32_t queueFamilyIndex,
                                                                           VkSurfaceKHR surface, VkBool32 *pSupported)
 {
-    (void)surface;
+    vkb_surface *s = surface ? surf(surface) : NULL;
+    if (s && s->kind == VKB_SURF_WAYLAND) {
+        VkResult r = vkb_wl_surface_pump(s);
+        if (r != VK_SUCCESS) return r;
+    }
     /* Presentation is a copy or a hand-over after the queue's work: any queue that can do
      * graphics or compute (or transfer) can present. */
     uint32_t n = 0;
@@ -187,6 +194,10 @@ VKAPI_ATTR VkResult VKAPI_CALL vkb_ep_vkGetPhysicalDeviceSurfaceCapabilitiesKHR(
                                                                                VkSurfaceCapabilitiesKHR *c)
 {
     vkb_surface *s = surf(surface);
+    if (s && s->kind == VKB_SURF_WAYLAND) {
+        VkResult r = vkb_wl_surface_pump(s);
+        if (r != VK_SUCCESS) return r;
+    }
     memset(c, 0, sizeof(*c));
     VkResult r = surface_extent(s, &c->currentExtent);
     if (r != VK_SUCCESS) return r;
@@ -229,7 +240,11 @@ VKAPI_ATTR VkResult VKAPI_CALL vkb_ep_vkGetPhysicalDeviceSurfaceFormatsKHR(VkPhy
                                                                           uint32_t *pCount, VkSurfaceFormatKHR *pFormats)
 {
     (void)physicalDevice;
-    (void)surface;
+    vkb_surface *s = surface ? surf(surface) : NULL;
+    if (s && s->kind == VKB_SURF_WAYLAND) {
+        VkResult r = vkb_wl_surface_pump(s);
+        if (r != VK_SUCCESS) return r;
+    }
     if (!pFormats) {
         *pCount = vkb_wsi_format_count;
         return VK_SUCCESS;
@@ -245,7 +260,11 @@ VKAPI_ATTR VkResult VKAPI_CALL vkb_ep_vkGetPhysicalDeviceSurfaceFormats2KHR(VkPh
                                                                            VkSurfaceFormat2KHR *pFormats)
 {
     (void)physicalDevice;
-    (void)pInfo;
+    vkb_surface *s = pInfo && pInfo->surface ? surf(pInfo->surface) : NULL;
+    if (s && s->kind == VKB_SURF_WAYLAND) {
+        VkResult r = vkb_wl_surface_pump(s);
+        if (r != VK_SUCCESS) return r;
+    }
     if (!pFormats) {
         *pCount = vkb_wsi_format_count;
         return VK_SUCCESS;
@@ -262,7 +281,11 @@ VKAPI_ATTR VkResult VKAPI_CALL vkb_ep_vkGetPhysicalDeviceSurfacePresentModesKHR(
                                                                                uint32_t *pCount, VkPresentModeKHR *pModes)
 {
     (void)physicalDevice;
-    (void)surface;
+    vkb_surface *s = surface ? surf(surface) : NULL;
+    if (s && s->kind == VKB_SURF_WAYLAND) {
+        VkResult r = vkb_wl_surface_pump(s);
+        if (r != VK_SUCCESS) return r;
+    }
     uint32_t total = 3;
     if (!pModes) {
         *pCount = total;
@@ -278,6 +301,11 @@ VKAPI_ATTR VkResult VKAPI_CALL vkb_ep_vkGetPhysicalDevicePresentRectanglesKHR(Vk
                                                                              uint32_t *pRectCount, VkRect2D *pRects)
 {
     (void)physicalDevice;
+    vkb_surface *s = surface ? surf(surface) : NULL;
+    if (s && s->kind == VKB_SURF_WAYLAND) {
+        VkResult r = vkb_wl_surface_pump(s);
+        if (r != VK_SUCCESS) return r;
+    }
     if (!pRects) {
         *pRectCount = 1;
         return VK_SUCCESS;
@@ -304,7 +332,11 @@ VKAPI_ATTR VkResult VKAPI_CALL vkb_ep_vkGetDeviceGroupSurfacePresentModesKHR(VkD
                                                                             VkDeviceGroupPresentModeFlagsKHR *pModes)
 {
     (void)device;
-    (void)surface;
+    vkb_surface *s = surface ? surf(surface) : NULL;
+    if (s && s->kind == VKB_SURF_WAYLAND) {
+        VkResult r = vkb_wl_surface_pump(s);
+        if (r != VK_SUCCESS) return r;
+    }
     *pModes = VK_DEVICE_GROUP_PRESENT_MODE_LOCAL_BIT_KHR;
     return VK_SUCCESS;
 }
