@@ -122,6 +122,9 @@ extern const uint32_t vkb_wsi_format_count;
 extern const vkb_wsi_backend vkb_wsi_wayland_backend;
 int vkb_wl_load(void);
 VkResult vkb_wl_surface_extent(vkb_surface *s, VkExtent2D *e);
+/* Reads the compositor's pending events (flush + socket read) for a surface query, queueing the
+ * application's events for its own wl_display_dispatch_pending(). Dispatches no app callback. */
+VkResult vkb_wl_surface_pump(vkb_surface *s);
 /* Connects the swapchain to the compositor ahead of its images (sc->bdata); 1 if they should be
  * gralloc buffers: the compositor advertises banner_ahb_v1 and wants them now (its mode event). */
 int vkb_wl_ahb_wanted(vkb_swapchain *sc);
